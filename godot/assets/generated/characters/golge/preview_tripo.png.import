@@ -2,19 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bkdre3qsed7go"
-path="res://.godot/imported/behzat_behzat_rm.png-4727d7e45671d2cee1879c750a230de9.ctex"
+uid="uid://c2lsjrqq5g1so"
+path="res://.godot/imported/preview_tripo.png-0cccfd8ab992721ab53f36064f5cbedb.ctex"
 metadata={
 "vram_texture": false
-}
-generator_parameters={
-"md5": "c4567d50bd5414835cca307ca10d9ed6"
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/behzat/behzat_behzat_rm.png"
-dest_files=["res://.godot/imported/behzat_behzat_rm.png-4727d7e45671d2cee1879c750a230de9.ctex"]
+source_file="res://assets/generated/characters/golge/preview_tripo.png"
+dest_files=["res://.godot/imported/preview_tripo.png-0cccfd8ab992721ab53f36064f5cbedb.ctex"]
 
 [params]
 
@@ -26,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

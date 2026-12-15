@@ -116,7 +116,7 @@ func _build() -> void:
 	root.add_child(credits.get_meta("shell"))
 	credits.add_child(UiStyle.label("JENERİK", 13, UiStyle.LAMP, true))
 	credits.add_child(UiStyle.label("BÜRO: DOSYA NO 06", 28, UiStyle.INK))
-	var roll := UiStyle.label("Cinayet Büro gece vardiyası.\n\nBaşkomiser Behzat\nAkbaba — olay yeri\nHayalet — istihbarat\nAyşe — arşiv\nSavcı Nilgün Erdem\n\nOfis, masa lambası.\nDosyalar rafta durur.", 16, UiStyle.MUTED)
+	var roll := UiStyle.label("Cinayet Büro gece vardiyası.\n\nBaşkomiser Ferit\nBaykuş — olay yeri\nGölge — istihbarat\nAyşe — arşiv\nSavcı Nilgün Erdem\n\nOfis, masa lambası.\nDosyalar rafta durur.", 16, UiStyle.MUTED)
 	credits.add_child(roll)
 	credits.add_child(_item("Geri", _show.bind("home")))
 

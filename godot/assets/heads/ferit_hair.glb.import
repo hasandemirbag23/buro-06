@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://be5j1hc2j734p"
-path="res://.godot/imported/hayalet_hair.glb-764d702ea2a7c52aaa330fa2ec315e75.scn"
+uid="uid://l5t0fjc8gki3"
+path="res://.godot/imported/ferit_hair.glb-2dbbd18e60e889579ebd5daeba53d006.scn"
 
 [deps]
 
-source_file="res://assets/heads/hayalet_hair.glb"
-dest_files=["res://.godot/imported/hayalet_hair.glb-764d702ea2a7c52aaa330fa2ec315e75.scn"]
+source_file="res://assets/heads/ferit_hair.glb"
+dest_files=["res://.godot/imported/ferit_hair.glb-2dbbd18e60e889579ebd5daeba53d006.scn"]
 
 [params]
 

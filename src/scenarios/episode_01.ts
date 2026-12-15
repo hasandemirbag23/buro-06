@@ -17,8 +17,8 @@ export const ARREST_CLUE_IDS = [
 
 export const CHARACTERS: {
   player: CharacterModelConfig;
-  cevdet: CharacterModelConfig;
-  akbaba: CharacterModelConfig;
+  riza: CharacterModelConfig;
+  baykus: CharacterModelConfig;
 } = {
   player: {
     id: 'char_player',
@@ -31,9 +31,9 @@ export const CHARACTERS: {
     currentAnimState: 'IDLE',
     heartRateBpm: 78,
   },
-  cevdet: {
-    id: 'char_cevdet',
-    name: 'Başkomiser Cevdet',
+  riza: {
+    id: 'char_riza',
+    name: 'Başkomiser Rıza',
     role: 'Amir',
     modelType: 'POLICE',
     primaryColor: '#6e2430',
@@ -42,9 +42,9 @@ export const CHARACTERS: {
     currentAnimState: 'IDLE',
     heartRateBpm: 84,
   },
-  akbaba: {
-    id: 'char_akbaba',
-    name: 'Akbaba',
+  baykus: {
+    id: 'char_baykus',
+    name: 'Baykuş',
     role: 'Olay Yeri',
     modelType: 'FORENSIC',
     primaryColor: '#c4552a',
@@ -88,7 +88,7 @@ const hotspots: SceneHotspot[] = [
     icon: '📱',
     unlocksClueId: 'clue_victim_phone',
     inspectorDialogue: {
-      speaker: 'Akbaba',
+      speaker: 'Baykuş',
       text: 'Ekran kırık, kasa sağlam. Poşete koy. Şifresi şantiye ofisinde bir yerde duruyordur.',
     },
   },
@@ -112,7 +112,7 @@ const hotspots: SceneHotspot[] = [
     icon: '🧱',
     unlocksClueId: 'clue_cracked_column',
     inspectorDialogue: {
-      speaker: 'Akbaba',
+      speaker: 'Baykuş',
       text: 'Bu kolon C35 gibi durmuyor. Demir eksik, çatlak taze. Numuneyi aldım.',
     },
   },
@@ -124,7 +124,7 @@ const hotspots: SceneHotspot[] = [
     icon: '🚙',
     unlocksClueId: 'clue_suv_photo',
     inspectorDialogue: {
-      speaker: 'Başkomiser Cevdet',
+      speaker: 'Başkomiser Rıza',
       text: 'Kalın lastik, siyah SUV. Kamerada plaka 06 KZY 44. Bunu E-Sorgu’ya sok.',
     },
   },
@@ -148,7 +148,7 @@ const clues: ClueDef[] = [
   {
     id: 'clue_cracked_column',
     title: 'Çatlak kolon',
-    summary: 'Demiri eksik, çatlağı taze beton kolon. Akbaba numune aldı.',
+    summary: 'Demiri eksik, çatlağı taze beton kolon. Baykuş numune aldı.',
     source: 'scene',
     icon: '🧱',
   },
@@ -212,42 +212,42 @@ const clues: ClueDef[] = [
 
 const chat: ChatMessage[] = [
   {
-    id: 'cevdet-1',
-    sender: 'Cevdet',
+    id: 'riza-1',
+    sender: 'Rıza',
     at: '00:40',
     text: 'Vadi Kule. Mühendis gece düşmüş. İntihar tutanağına inanmıyorum. Şantiyeyi sen gör.',
   },
   {
-    id: 'akbaba-1',
-    sender: 'Akbaba',
+    id: 'baykus-1',
+    sender: 'Baykuş',
     at: '01:20',
     requiresClueId: 'clue_cracked_column',
     text: 'Kolon numunesi bende. Bu beton döküm günü çatlamaz. Karışım çürük.',
   },
   {
-    id: 'hayalet-1',
-    sender: 'Hayalet',
+    id: 'golge-1',
+    sender: 'Gölge',
     at: '01:28',
     requiresClueId: 'clue_suv_photo',
     text: 'Plaka 06 KZY 44. E-Sorgu’da PTS’ye yaz. Kule kamerası geceyi tutmuş.',
   },
   {
-    id: 'hayalet-2',
-    sender: 'Hayalet',
+    id: 'golge-2',
+    sender: 'Gölge',
     at: '01:36',
     requiresClueId: 'clue_bank_500k',
     text: 'Dekont Kuzey Hafriyat. Şirketi GBT’den geçir, yetkili kim bak.',
   },
   {
-    id: 'cevdet-2',
-    sender: 'Cevdet',
+    id: 'riza-2',
+    sender: 'Rıza',
     at: '01:44',
     requiresClueId: 'clue_zafer_sms',
     text: 'Zafer 01:00’de yukarı çağırmış. Şefi sorguya al, la bebe.',
   },
   {
-    id: 'cevdet-3',
-    sender: 'Cevdet',
+    id: 'riza-3',
+    sender: 'Rıza',
     at: '01:55',
     requiresClueId: 'clue_hts_tarik',
     text: 'Tarık’ın hattı şantiyede. İkisi de odada. Dosyayı kapat.',
@@ -339,7 +339,7 @@ const suspects: SuspectDef[] = [
 export const EPISODE = {
   pin: '1903',
   briefing:
-    'La bebe, Vadi Kule şantiyesi. Mühendis gece 14. kattan düşmüş. İntihar diye yazmışlar. Akbaba ikna olmadı. Git, yerinde gör. Telefonu, kolonu, lastiği boş geçme.',
+    'La bebe, Vadi Kule şantiyesi. Mühendis gece 14. kattan düşmüş. İntihar diye yazmışlar. Baykuş ikna olmadı. Git, yerinde gör. Telefonu, kolonu, lastiği boş geçme.',
   hotspots,
   clues,
   chat,

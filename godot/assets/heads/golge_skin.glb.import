@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://k4c2wt1dhe8"
-path="res://.godot/imported/akbaba_skin.glb-f01f43b7bb6be0e2fdd027480d74da26.scn"
+uid="uid://b7hqmrny77upa"
+path="res://.godot/imported/golge_skin.glb-4a3908dca04fabfa434fcac038a0a9e2.scn"
 
 [deps]
 
-source_file="res://assets/heads/akbaba_skin.glb"
-dest_files=["res://.godot/imported/akbaba_skin.glb-f01f43b7bb6be0e2fdd027480d74da26.scn"]
+source_file="res://assets/heads/golge_skin.glb"
+dest_files=["res://.godot/imported/golge_skin.glb-4a3908dca04fabfa434fcac038a0a9e2.scn"]
 
 [params]
 

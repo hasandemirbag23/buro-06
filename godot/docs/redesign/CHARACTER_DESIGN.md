@@ -6,12 +6,12 @@ Ayrıntılar: `CHARACTER_DESIGN_MAIN.md` (5 ana karakter), `CHARACTER_DESIGN_SEC
 
 | Kademe | Karakterler | Üretim | Neden |
 |---|---|---|---|
-| Ana | Behzat, Hayalet, Akbaba, Savcı, Cevdet | **Tripo** tam gövde (v3.1, detaylı doku) + Tripo humanoid rig | Gövde, kıyafet ve kumaş kalitesi Quaternius ile elde edilemez |
+| Ana | Ferit, Gölge, Baykuş, Savcı, Rıza | **Tripo** tam gövde (v3.1, detaylı doku) + Tripo humanoid rig | Gövde, kıyafet ve kumaş kalitesi Quaternius ile elde edilemez |
 | İkincil | Player, Ayşe, Tarık, Zafer, Mert, Haldun, Nevzat, İdris + eksik 4 şüpheli | **Prosedürel kafa** (`tools/headgen`, 0 kredi) + mevcut gövde + Godot kumaş malzemeleri | Kredi bütçesi 12 ayrı Tripo karakterini taşımaz; kafa sistemi yüz animasyonunu zaten destekliyor |
 
 ## Ana karakterlerde yüz sorunu ve test
 
-Tripo yüzleri dokuya boyanmış gözlerle tek mesh gelir. Sonuç iki seçenekten biri olacak; Behzat testi karar verecek:
+Tripo yüzleri dokuya boyanmış gözlerle tek mesh gelir. Sonuç iki seçenekten biri olacak; Ferit testi karar verecek:
 
 - **A — Tam Tripo:** Gövde + yüz Tripo. Çene/kaş/ağız deformasyonu `FACE_GLSL` ile Tripo kafasına uygulanır (göz ve ağız koordinatları elle ölçülüp `head.json` benzeri dosyaya yazılır). **Göz kırpma olmaz.** Yüz kalitesi Tripo'ya bağlı.
 - **B — Melez:** Tripo gövde, boyundan yukarısı prosedürel kafa (`character_styler.apply` bugün de böyle çalışıyor). Kırpma ve tüm ifadeler çalışır; risk, gövde ile kafa arasında kalite/stil farkı.
@@ -27,5 +27,5 @@ Tripo humanoid rig (`rig_type=biped`) → GLB. Godot içe aktarmada `BoneMap` il
 ## Ortak kurallar
 
 - Gerçek oyuncu yüzü yok; karakter kimliği kişilikten ve kıyafetten gelir.
-- Her ana karakterin siluet testi: siyah dolgu hâlinde bile ayırt edilebilmeli (Behzat kambur + deri ceket, Hayalet uzun-ince + kapüşon, Savcı blazer + dik duruş, Cevdet düz omuz + kısa saç, Akbaba tulum/yelek + kamera).
+- Her ana karakterin siluet testi: siyah dolgu hâlinde bile ayırt edilebilmeli (Ferit kambur + deri ceket, Gölge uzun-ince + kapüşon, Savcı blazer + dik duruş, Rıza düz omuz + kısa saç, Baykuş tulum/yelek + kamera).
 - A-poz, ayaklar yerde, kollar 45°; Tripo promptlarında açıkça istenir (rig için şart).

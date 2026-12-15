@@ -5,7 +5,7 @@ extends Control
 const Kit := preload("res://scenes/ui/tablet/tablet_kit.gd")
 const UiStyle := preload("res://scenes/ui_style.gd")
 
-var contact := "Behzat"
+var contact := "Ferit"
 var typing := false
 var sent: Array = []
 var thread: VBoxContainer
@@ -16,7 +16,7 @@ var stamp_case := ""
 func render() -> void:
 	if stamp_case != Scenario.case_id:
 		stamp_case = Scenario.case_id
-		contact = "Behzat"
+		contact = "Ferit"
 		typing = false
 		sent = []
 		stamp = ""
@@ -62,7 +62,7 @@ func _contacts(narrow: bool) -> Control:
 	box.add_theme_constant_override("separation", 4)
 	if not narrow:
 		box.custom_minimum_size = Vector2(168, 0)
-	for who in ["Behzat", "Akbaba", "Hayalet"]:
+	for who in ["Ferit", "Baykuş", "Gölge"]:
 		var button := UiStyle.button("%s   %d" % [who, _count(who)])
 		button.custom_minimum_size = Vector2(0, 36)
 		button.add_theme_font_size_override("font_size", 14)

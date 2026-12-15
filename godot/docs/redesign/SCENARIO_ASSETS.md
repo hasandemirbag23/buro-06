@@ -11,7 +11,7 @@ Seçim kuralı: senaryoda **görülen** ve en az bir sahnede kullanılan nesne. 
 | B1 | Eski ahşap kaplama ofis masası | büro (×6) | detaylı | 30 | 8 000 |
 | B2 | 4 çekmeceli metal dosya dolabı | büro, eczane | std | 20 | 4 000 |
 | B3 | 2000'ler masaüstü bilgisayar + klavye | büro | std | 20 | 5 000 |
-| B6 | İnce belli çay bardağı, tabak, çaydanlık seti | büro, sorgu (Behzat'ın çayı) | std | 20 | 3 000 |
+| B6 | İnce belli çay bardağı, tabak, çaydanlık seti | büro, sorgu (Ferit'in çayı) | std | 20 | 3 000 |
 | Q1 | Vidalı metal sorgu masası | sorgu | std | 20 | 4 000 |
 | Q2 | Metal sorgu sandalyesi | sorgu (×3) | std | 20 | 3 000 |
 | N1 | Şeffaf delil torbası (etiketli boş alan) | tüm bölümler, delil düşürme | std | 20 | 2 000 |

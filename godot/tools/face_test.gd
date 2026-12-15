@@ -1,6 +1,6 @@
 extends Node3D
 ## Yüz deformasyonu denetimi: her durumu sabitleyip yakın plan kaydeder.
-## godot --path . --resolution 640x640 res://tools/face_test.tscn -- behzat zafer
+## godot --path . --resolution 640x640 res://tools/face_test.tscn -- ferit zafer
 ## Çıktı: /tmp/face_<id>_<durum>.png
 
 const Styler := preload("res://scenes/character_styler.gd")
@@ -46,15 +46,15 @@ func _ready() -> void:
 	var args := Array(OS.get_cmdline_user_args())
 	if args.has("neck"):
 		args.erase("neck")
-		await _neck(str(args[0]) if not args.is_empty() else "behzat", cam)
+		await _neck(str(args[0]) if not args.is_empty() else "ferit", cam)
 		get_tree().quit()
 		return
 	if args.has("live"):
 		args.erase("live")
-		await _live(str(args[0]) if not args.is_empty() else "behzat", cam)
+		await _live(str(args[0]) if not args.is_empty() else "ferit", cam)
 		get_tree().quit()
 		return
-	for id in (args if not args.is_empty() else ["behzat"]):
+	for id in (args if not args.is_empty() else ["ferit"]):
 		var head := Styler.build_head(id)
 		add_child(head)
 		var mats: Array = head.get_meta("face_mats", [])

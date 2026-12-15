@@ -19,7 +19,7 @@ Hedef dosya: `godot/scenes/material_library.gd` (henüz yazılmadı) — her mal
 | Fayans / seramik | ➕ `tiles` | 0,3 | evet | mutfak, eczane |
 | Mermer | ➕ `marble` | 0,2 | hafif | apartman girişi |
 | Toprak/çamur | ✅ `brown_mud_leaves_01`, `mud_cracked_dry_03` | 0,95 | evet | şantiye |
-| Deri | prosedürel (`character_styler.FABRICS.leather`) | 0,42 | gürültü | Behzat ceketi |
+| Deri | prosedürel (`character_styler.FABRICS.leather`) | 0,42 | gürültü | Ferit ceketi |
 | Kumaş (yün, pamuk, kot, takım) | prosedürel (`FABRICS`) | 0,8–0,95 | gürültü | karakterler |
 | Plastik | düz | 0,5 | — | konteyner, sandalye |
 

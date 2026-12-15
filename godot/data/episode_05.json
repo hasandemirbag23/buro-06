@@ -11,7 +11,7 @@
   "phoneClueId": "clue_e5_phone",
   "contradiction": "clue_e5_log|clue_e5_sms_yavuz",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Kemal Sönmez, 52, zabıta amiri. Kendi otoparkında, vanın yanında. Göğüs, tek el ateşi. Mühür yerde, sapında 0671. Telefon koltukta. Kulüp dosyası vanın içinde. Nöbet defterini ve kapı fişini de al."
   },
   "briefing": "Saat 01:40. Ulus, zabıta otoparkı. Ambulans içeri girememiş, bariyer yarıda. Kemal Sönmez bu gece Geceler Gazinosu'nun ruhsatını mühürleyecekti. Mühür yerde, dosya vanın paspasında, para yok, silah yok. Bu bir soygun değil, bir erteleme. Telefonu al. Şifre mühürün sapında, 0671. Nöbet defterindeki silinen satıra ve kapı fişine bak. Kulüp bu sefer sahne değil. Ölüm kendi garajlarında.",
@@ -26,7 +26,7 @@
     "clue_e5_bank"
   ],
   "call": {
-    "from": "Başkomiser Behzat",
+    "from": "Başkomiser Ferit Tunç",
     "text": "Ulus zabıta otoparkı. Amir kendi garajında vurulmuş. Mühür yerde. Kulübe gitme, önce vanın içine bak. Şifre mühürde. Defteri atlama."
   },
   "characters": {
@@ -37,22 +37,22 @@
       "accessory": "BADGE",
       "model": "POLICE"
     },
-    "behzat": {
-      "name": "Başkomiser Behzat",
+    "ferit": {
+      "name": "Başkomiser Ferit Tunç",
       "primary": "#6e2430",
       "secondary": "#2a2420",
       "accessory": "TEA_GLASS",
       "model": "POLICE"
     },
-    "akbaba": {
-      "name": "Akbaba",
+    "baykus": {
+      "name": "Baykuş",
       "primary": "#c4552a",
       "secondary": "#242424",
       "accessory": "CAMERA",
       "model": "FORENSIC"
     },
-    "hayalet": {
-      "name": "Hayalet",
+    "golge": {
+      "name": "Gölge",
       "primary": "#243044",
       "secondary": "#8a939c",
       "accessory": "BADGE",
@@ -78,7 +78,7 @@
       "id": "hotspot_van",
       "title": "Vandaki telefon",
       "unlocksClueId": "clue_e5_phone",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Beyaz van, kapı açık, telefon yolcu koltuğunda. Kilit duruyor. Kemal'in rozeti paspasta, kan yok. Mühür yerde, sapında 0671 kazılı. Dört hane bu. Telefonu poşete al, vanın içini elleme, kan izi kapı pervazında."
     },
     {
@@ -92,14 +92,14 @@
       "id": "hotspot_file",
       "title": "Kulüp dosyası",
       "unlocksClueId": "clue_e5_file",
-      "speaker": "Başkomiser Behzat",
+      "speaker": "Başkomiser Ferit Tunç",
       "text": "Vanın paspasında kırmızı dosya. Geceler Gazinosu ruhsatı. Üstüne kırmızı kalem: 'bu gece mühür'. Altında ikinci el, kurşun kalem: '15 gün ertele, Adil tamam'. Adil bu belediyenin ruhsat şefi. Dosyayı olduğu gibi al. Kalem izi silinmesin."
     },
     {
       "id": "hotspot_log",
       "title": "Nöbet defteri",
       "unlocksClueId": "clue_e5_log",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Kulübe masasında nöbet defteri. 00:50 satırı kazınmış. Alttan kurşun çıkıyor: 'Yavuz Erten girdi, vanın yanına gitti, Kemal amir içeride değildi.' Bir alt satır 01:20 'ambulans'. Kazıyan acele etmiş, saat sütununu bırakmış. Sayfayı söktürme. Defterin kendisini al."
     },
     {
@@ -231,62 +231,62 @@
   "chat": [
     {
       "id": "e5-b1",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "01:42",
       "text": "Ulus garajı. Amir kendi yerinde. Kulübe koşma. Önce mühür, dosya, defter."
     },
     {
       "id": "e5-a1",
-      "sender": "Akbaba",
+      "sender": "Baykuş",
       "at": "01:55",
       "requiresClueId": "clue_e5_seal",
       "text": "Mühür bu gece basılmamış. Sap kırık. 0671. Ayakkabı zabıta botu değil."
     },
     {
       "id": "e5-h1",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "02:08",
       "requiresClueId": "clue_e5_file",
       "text": "Dosyadaki ikinci el Adil Korkmaz. Ruhsat şefi. 15 gün istiyor. E-Sorgu'ya adını yaz."
     },
     {
       "id": "e5-h2",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "02:20",
       "requiresClueId": "clue_e5_pts",
       "text": "06 RK 190, 00:41'de vanın yanına yanaşmış. Araç Yavuz Erten. Gece müdürü. Çıkışı yok."
     },
     {
       "id": "e5-b2",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "02:33",
       "requiresClueId": "clue_e5_sms_yavuz",
       "text": "Yavuz 'mührü basma' demiş. Saat 00:36. Ölümden yarım saat önce. Onu garajdan al."
     },
     {
       "id": "e5-a2",
-      "sender": "Akbaba",
+      "sender": "Baykuş",
       "at": "02:40",
       "requiresClueId": "clue_e5_otopsi",
       "text": "Otopsi: göğüsten tek el, bitişik-yakın mesafe. Gömlekte namlu yanığı var. Savunma yarası yok, adam karşısındakini tanıyormuş. Ölüm 01:05-01:20."
     },
     {
       "id": "e5-h3",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "02:47",
       "requiresClueId": "clue_e5_log",
       "text": "Nöbet defterinde 01:00-02:00 arası hiç satır yok. Sayfa yırtılmamış, o saat hiç yazılmamış. Defteri tutmayan bekçi ya korkmuştur ya tutturulmamıştır."
     },
     {
       "id": "e5-b3",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "02:55",
       "requiresClueId": "clue_e5_ticket",
       "text": "Vanın paspasında otopark fişi, giriş 00:38. Yavuz yarın karşımda 'ben gelmedim' diyecek. Fiş diyor ki geldi. Fişle tartışamaz."
     },
     {
       "id": "e5-a3",
-      "sender": "Akbaba",
+      "sender": "Baykuş",
       "at": "03:02",
       "type": "photo",
       "requiresClueId": "clue_e5_photo",
@@ -294,49 +294,49 @@
     },
     {
       "id": "e5-h4",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "03:10",
       "requiresClueId": "clue_e5_bank",
       "text": "Adil Korkmaz'ın hesabına üç gün önce kırk bin nakit girmiş. Ruhsat şefi maaşını nakit almaz, nakit alan şey başka bir şeydir."
     },
     {
       "id": "e5-b4",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "03:18",
       "requiresClueId": "clue_e5_audio",
       "text": "Kayıtta Adil 'mühür bu gece basılmayacak' diyor, Kemal 'basılacak' diyor. Kayıt dün 19:40. Tartışmayı kaybeden taraf bu gece kazandı."
     },
     {
       "id": "e5-h5",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "03:25",
       "requiresClueId": "clue_e5_kasa",
       "text": "Geceler'in kasa defterinde Adil'e aylık 'temizlik' kalemi var. Kulübün temizlediği şey zemin değil, ruhsat dosyası."
     },
     {
       "id": "e5-b5",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "03:33",
       "requiresClueId": "clue_e5_wit_bekci",
       "text": "Bekçi İlyas bariyeri 00:35'te kaldırmış, gerekçesi 'amir söyledi'. Adam kendi katilini kendi garajına aldırmış. Tanıdık olmasa bariyer kalkmazdı."
     },
     {
       "id": "e5-a4",
-      "sender": "Akbaba",
+      "sender": "Baykuş",
       "at": "03:40",
       "requiresClueId": "clue_e5_wit_sofor",
       "text": "Şoför Şerif 01:10'da tek patlama duymuş, 'egzoz sandım' diyor. O saatte garajda çalışan araç yok. Egzoz değil, tek el ateş."
     },
     {
       "id": "e5-h6",
-      "sender": "Hayalet",
+      "sender": "Gölge",
       "at": "03:48",
       "requiresClueId": "clue_e5_phone",
       "text": "Telefon koltukta, kilitli. Mühür sapındaki 0671 kurum sicil numarası. Adam şifresini elinde taşıyormuş, katil onu almayı akıl etmemiş."
     },
     {
       "id": "e5-b6",
-      "sender": "Behzat",
+      "sender": "Ferit",
       "at": "03:56",
       "requiresClueId": "clue_e5_file",
       "text": "Dosya vanın içinde, mühür yerde. Katil dosyayı almaya gelmemiş; mührün basılmasını engellemeye gelmiş. Aradaki fark, cinayetin sebebidir."
@@ -445,23 +445,23 @@
     "clue_e5_otopsi"
   ],
   "replies": {
-    "Behzat": [
+    "Ferit": [
       {
         "text": "Kulübe gideyim mi?",
         "reply": "Hayır. Ölüm burada. Dosya vanın içinde."
       },
       {
         "text": "Ekip?",
-        "reply": "Akbaba mühürde. Hayalet ikinci plakada."
+        "reply": "Baykuş mühürde. Gölge ikinci plakada."
       }
     ],
-    "Akbaba": [
+    "Baykuş": [
       {
         "text": "Atış?",
         "reply": "Tek, yakın, göğüs. Barut kapıda."
       }
     ],
-    "Hayalet": [
+    "Gölge": [
       {
         "text": "Adil kim?",
         "reply": "Ruhsat şefi. 15 gün yazmış. Parayı Yavuz'a atmış."
@@ -526,7 +526,7 @@
               "stress": 12,
               "requires": "clue_e5_sms_yavuz",
               "anim": "NERVOUS",
-              "behzat": "Dizini tuttu."
+              "ferit": "Dizini tuttu."
             },
             {
               "text": "Kapı fişinde adın var, çıkış yok.",
@@ -534,7 +534,7 @@
               "stress": 15,
               "requires": "clue_e5_ticket",
               "anim": "DEFENSIVE",
-              "behzat": "Fişe bakmadı."
+              "ferit": "Fişe bakmadı."
             },
             {
               "text": "Bekçi seni vanın kapısında gördü.",
@@ -542,7 +542,7 @@
               "stress": 16,
               "requires": "clue_e5_wit_bekci",
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Boğazı kurudu."
+              "ferit": "Boğazı kurudu."
             }
           ]
         },
@@ -630,7 +630,7 @@
               "stress": 14,
               "requires": "clue_e5_audio",
               "anim": "ANGRY",
-              "behzat": "Ceketini ilikledi."
+              "ferit": "Ceketini ilikledi."
             },
             {
               "text": "180 bin Yavuz'un hesabında.",
@@ -638,7 +638,7 @@
               "stress": 16,
               "requires": "clue_e5_bank",
               "anim": "DEFENSIVE",
-              "behzat": "Saatine baktı."
+              "ferit": "Saatine baktı."
             },
             {
               "text": "Dosyada 'Adil tamam' yazıyor.",
@@ -646,7 +646,7 @@
               "stress": 16,
               "requires": "clue_e5_file",
               "anim": "ANGRY",
-              "behzat": "Kalemini cebine attı."
+              "ferit": "Kalemini cebine attı."
             }
           ]
         },

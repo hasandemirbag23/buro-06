@@ -8,7 +8,7 @@ Ortak prompt eki: `full body, standing in A-pose, arms 45 degrees from body, fee
 
 ---
 
-## 1. Behzat — Başkomiser
+## 1. Ferit — Başkomiser
 
 **Özet:** 42–50 yaş, ~180 cm, zayıf-kemikli, hafif kambur. Uzun köşeli yüz, çökük yanak, belirgin elmacık, köşeli çene, kalın hafif çatık kaşlar, derin yerleşimli koyu gözler, ağır üst kapaklar, göz altı yorgunluğu, hafif kemerli burun, belirgin asimetri. Dağınık orta boy koyu kahve saç, kalın koyu bıyık (ortada yoğun, uçlara incelen, hafif aşağı), kirli sakal. Eskimiş siyah deri ceket, koyu gömlek, koyu pantolon, sade kemer, eskimiş koyu deri bot.
 
@@ -16,17 +16,17 @@ Ortak prompt eki: `full body, standing in A-pose, arms 45 degrees from body, fee
 
 **Kabul:** Bıyık normal kamerada ayrı kıl kütlesi olarak okunuyor; ceket deri gibi parlıyor/kırışıyor; yüzde yorgunluk var; rig sonrası omuz ve dirsek kırılmıyor.
 
-## 2. Hayalet — İstihbarat
+## 2. Gölge — İstihbarat
 
-**Özet:** Yetişkin erkek, Behzat'tan uzun ve ince. Dar çene, ince uzun yüz, belirgin göz çevresi, sessiz gözlemci bakış. Koyu saç, kısa düzgün sakal (bugünkü kafayla uyumlu: gür kara sakal). Kontrollü duruş. Siyah/antrasit/koyu gri: koyu kapüşonlu sweat üstüne antrasit mont, koyu kot, koyu spor ayakkabı.
+**Özet:** Yetişkin erkek, Ferit'ten uzun ve ince. Dar çene, ince uzun yüz, belirgin göz çevresi, sessiz gözlemci bakış. Koyu saç, kısa düzgün sakal (bugünkü kafayla uyumlu: gür kara sakal). Kontrollü duruş. Siyah/antrasit/koyu gri: koyu kapüşonlu sweat üstüne antrasit mont, koyu kot, koyu spor ayakkabı.
 
 **Prompt:** `Turkish plainclothes intelligence officer, man aged 34, tall and slender, long narrow face, narrow pointed chin, sunken cheeks, deep-set watchful dark eyes, calm reserved expression, short dark swept-back hair, full short black beard, dark charcoal hooded sweatshirt under an anthracite bomber jacket, dark jeans, black sneakers, controlled upright posture` + ortak ek.
 
-**Kabul:** Siluette Behzat'la karışmıyor (uzun-ince, deri ceket yok, bıyık-sakal farklı).
+**Kabul:** Siluette Ferit'le karışmıyor (uzun-ince, deri ceket yok, bıyık-sakal farklı).
 
-## 3. Akbaba — Olay Yeri İnceleme
+## 3. Baykuş — Olay Yeri İnceleme
 
-> **Onay bekliyor:** Oyunda Akbaba kadın (`female: true`, kadın sesi/hitap). Prompt erkek diyor. İki tasarım hazır; kullanıcı seçecek. Varsayılan: **oyundaki hâliyle kadın** (senaryoyu bozmamak için).
+> **Onay bekliyor:** Oyunda Baykuş kadın (`female: true`, kadın sesi/hitap). Prompt erkek diyor. İki tasarım hazır; kullanıcı seçecek. Varsayılan: **oyundaki hâliyle kadın** (senaryoyu bozmamak için).
 
 **Özet (kadın, mevcut):** 42 yaş, kemikli keskin yüz, kısa toplu saç, odaklı bakış. Lacivert olay yeri tulumu, beyaz/gri yelek, mavi nitril eldiven, boyunda fotoğraf makinesi.
 
@@ -42,12 +42,12 @@ Ortak prompt eki: `full body, standing in A-pose, arms 45 degrees from body, fee
 
 **Kabul:** Abartılı vücut oranı, ağır makyaj yok; gözlük çerçevesi kırık/erimiş değil (Tripo'da ince çerçeve riskli → kötü çıkarsa gözlüksüz üretilip Godot'taki gözlük nesnesi takılır, `character_styler._glasses`).
 
-## 5. Cevdet — Genç Komiser
+## 5. Rıza — Genç Komiser
 
-> **Oyunda yok.** Model tasarlanıp üretilebilir, ama görünmesi için bir bölüme yazılması gerekir. Önerim: sorgu ve büro sahnelerinde Behzat'ın yanında ikinci komiser olarak; senaryo işi ayrıca planlanmalı.
+> **Oyunda yok.** Model tasarlanıp üretilebilir, ama görünmesi için bir bölüme yazılması gerekir. Önerim: sorgu ve büro sahnelerinde Ferit'in yanında ikinci komiser olarak; senaryo işi ayrıca planlanmalı.
 
 **Özet:** Genç yetişkin (27–30), düzenli yüz, az yaş çizgisi, orantılı çene, dinç görünüm, düzenli kısa saç, temiz tıraş. Koyu lacivert kısa mont, açık mavi gömlek, koyu pantolon, koyu günlük ayakkabı, belde rozet.
 
 **Prompt:** `Turkish young police detective, man aged 28, fit athletic build, regular symmetrical face, proportional jaw, alert clear eyes, neat short dark hair with a side part, clean shaven, dark navy short padded jacket, light blue shirt, dark trousers, dark casual leather shoes, police badge clipped on the belt, confident straight posture` + ortak ek.
 
-**Kabul:** Behzat'ın deri ceketi ve bıyığından tamamen ayrı; yüzden yaş farkı okunuyor.
+**Kabul:** Ferit'in deri ceketi ve bıyığından tamamen ayrı; yüzden yaş farkı okunuyor.

@@ -5,9 +5,9 @@ extends Node3D
 
 const CS := preload("res://characters/base/character_state.gd")
 const SCENES := {
-	"behzat": "res://characters/chief_detective/chief_detective.tscn",
-	"akbaba": "res://characters/forensic_expert/forensic_expert.tscn",
-	"hayalet": "res://characters/young_officer/young_officer.tscn",
+	"ferit": "res://characters/chief_detective/chief_detective.tscn",
+	"baykus": "res://characters/forensic_expert/forensic_expert.tscn",
+	"golge": "res://characters/young_officer/young_officer.tscn",
 	"savci": "res://characters/prosecutor/prosecutor.tscn",
 	"tarik": "res://characters/tarik_soylu/tarik_soylu.tscn",
 }
@@ -27,7 +27,7 @@ func check(ok: bool, label: String) -> void:
 func _ready() -> void:
 	Scenario.load_case("episode_01")
 	_stage()
-	var spots := {"behzat": Vector3(-4, 0, -3), "akbaba": Vector3(-3, 0, 2.5), "hayalet": Vector3(0, 0, 4), "savci": Vector3(3, 0, -3), "tarik": Vector3(4, 0, 2.5)}
+	var spots := {"ferit": Vector3(-4, 0, -3), "baykus": Vector3(-3, 0, 2.5), "golge": Vector3(0, 0, 4), "savci": Vector3(3, 0, -3), "tarik": Vector3(4, 0, 2.5)}
 	for id in SCENES:
 		var node: CharacterBody3D = load(SCENES[id]).instantiate()
 		node.position = spots[id]
@@ -109,7 +109,7 @@ func _identity() -> void:
 
 
 func _states() -> void:
-	var c: CharacterBody3D = chars["behzat"]
+	var c: CharacterBody3D = chars["ferit"]
 	check(c.state == CS.State.IDLE, "başlangıç IDLE")
 	check(c.request_state(CS.State.SITTING) and c.sitting, "IDLE -> SITTING")
 	check(c.request_state(CS.State.WALKING) and c.state == CS.State.WALKING and not c.sitting, "SITTING -> WALKING (otomatik ayağa kalkar)")
@@ -128,9 +128,9 @@ func _anim_of(c: CharacterBody3D) -> String:
 
 
 func _animations() -> void:
-	chars["behzat"].controller.sit()
-	chars["akbaba"].request_state(CS.State.INVESTIGATING)
-	chars["hayalet"].controller.move_to(Vector3(-5, 0, -4), false)
+	chars["ferit"].controller.sit()
+	chars["baykus"].request_state(CS.State.INVESTIGATING)
+	chars["golge"].controller.move_to(Vector3(-5, 0, -4), false)
 	chars["savci"].request_state(CS.State.TALKING)
 	chars["tarik"].request_state(CS.State.STANDING)
 	chars["tarik"].emotion.set_emotion("angry", 0.8, 5.0)
@@ -140,26 +140,26 @@ func _animations() -> void:
 		seen[_anim_of(chars[id])] = true
 		print("  anim %s -> %s (%s)" % [id, _anim_of(chars[id]), chars[id].state_name()])
 	check(seen.size() >= 3, "en az 3 farklı animasyon aynı anda (%d)" % seen.size())
-	check(chars["hayalet"].movement_state() == "walking", "hareket durumu walking")
-	chars["hayalet"].controller.stop()
+	check(chars["golge"].movement_state() == "walking", "hareket durumu walking")
+	chars["golge"].controller.stop()
 	if DisplayServer.get_name() != "headless":
 		get_viewport().get_texture().get_image().save_png("/tmp/characters_lab.png")
 
 
 func _emotion() -> void:
-	var low: CharacterBody3D = chars["hayalet"]
+	var low: CharacterBody3D = chars["golge"]
 	var high: CharacterBody3D = chars["savci"]
 	low.emotion.stress = 0.0
 	high.emotion.stress = 0.0
 	low.emotion.add_stress(50.0)
 	high.emotion.add_stress(50.0)
 	check(low.emotion.stress > high.emotion.stress, "stres direnci: %.1f > %.1f" % [low.emotion.stress, high.emotion.stress])
-	var ag: CharacterBody3D = chars["behzat"]
+	var ag: CharacterBody3D = chars["ferit"]
 	ag.emotion.stress = 0.0
 	ag.emotion.add_stress(60.0)
 	check(ag.emotion_name() == "angry", "agresif karakter öfkelenir (%s)" % ag.emotion_name())
-	chars["hayalet"].emotion.add_stress(40.0)
-	check(chars["hayalet"].emotion_name() in ["nervous", "afraid"], "düşük agresyon gerilir/korkar (%s)" % chars["hayalet"].emotion_name())
+	chars["golge"].emotion.add_stress(40.0)
+	check(chars["golge"].emotion_name() in ["nervous", "afraid"], "düşük agresyon gerilir/korkar (%s)" % chars["golge"].emotion_name())
 	for id in chars:
 		chars[id].emotion.stress = 0.0
 		chars[id].emotion.set_emotion("neutral", 0.0, 0.0)
@@ -169,7 +169,7 @@ func _interaction() -> void:
 	for id in chars:
 		chars[id].request_state(CS.State.IDLE) if chars[id].state != CS.State.SITTING else chars[id].request_state(CS.State.STANDING)
 		chars[id].controller.stop()
-	var a: CharacterBody3D = chars["akbaba"]
+	var a: CharacterBody3D = chars["baykus"]
 	var b: CharacterBody3D = chars["savci"]
 	a.global_position = Vector3(-3, 0, 3)
 	b.global_position = Vector3(-2, 0, 3)
@@ -189,7 +189,7 @@ func _inside_table(p: Vector3) -> bool:
 
 
 func _physics() -> void:
-	var a: CharacterBody3D = chars["akbaba"]
+	var a: CharacterBody3D = chars["baykus"]
 	var b: CharacterBody3D = chars["tarik"]
 	a.global_position = Vector3(-3, 0, 0)
 	b.global_position = Vector3(3, 0, 0)

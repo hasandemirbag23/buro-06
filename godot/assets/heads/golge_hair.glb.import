@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b7hqmrny77upa"
-path="res://.godot/imported/hayalet_skin.glb-af61ee200d71b61917201e76ab53042d.scn"
+uid="uid://be5j1hc2j734p"
+path="res://.godot/imported/golge_hair.glb-88b4e6f1d4be1e41a70aa232bda8f02b.scn"
 
 [deps]
 
-source_file="res://assets/heads/hayalet_skin.glb"
-dest_files=["res://.godot/imported/hayalet_skin.glb-af61ee200d71b61917201e76ab53042d.scn"]
+source_file="res://assets/heads/golge_hair.glb"
+dest_files=["res://.godot/imported/golge_hair.glb-88b4e6f1d4be1e41a70aa232bda8f02b.scn"]
 
 [params]
 

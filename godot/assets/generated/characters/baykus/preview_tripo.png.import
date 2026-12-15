@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3kmiiil73dcp"
-path="res://.godot/imported/preview_tripo.png-739d30515bd665dbff1a84847911efa1.ctex"
+uid="uid://8jubgbk3ugvx"
+path="res://.godot/imported/preview_tripo.png-97bd67c71ef8287245db1dd0b924a388.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/cevdet/preview_tripo.png"
-dest_files=["res://.godot/imported/preview_tripo.png-739d30515bd665dbff1a84847911efa1.ctex"]
+source_file="res://assets/generated/characters/baykus/preview_tripo.png"
+dest_files=["res://.godot/imported/preview_tripo.png-97bd67c71ef8287245db1dd0b924a388.ctex"]
 
 [params]
 

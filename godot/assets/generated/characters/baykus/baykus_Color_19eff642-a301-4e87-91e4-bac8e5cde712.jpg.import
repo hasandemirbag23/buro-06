@@ -2,19 +2,19 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d1eu4ga8xqldw"
-path="res://.godot/imported/behzat_behzat_normal.jpg-c24fd055a1fb5358d780f19b4dbfbe63.ctex"
+uid="uid://dcfssxitjdv2"
+path="res://.godot/imported/baykus_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg-60f64e351e36effbe8abbaea8baacd0b.ctex"
 metadata={
 "vram_texture": false
 }
 generator_parameters={
-"md5": "db04ba441be05a9fa1acc613169990f9"
+"md5": "d7527abd6a7848ea78083e6b707e1fe4"
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/behzat/behzat_behzat_normal.jpg"
-dest_files=["res://.godot/imported/behzat_behzat_normal.jpg-c24fd055a1fb5358d780f19b4dbfbe63.ctex"]
+source_file="res://assets/generated/characters/baykus/baykus_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg"
+dest_files=["res://.godot/imported/baykus_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg-60f64e351e36effbe8abbaea8baacd0b.ctex"]
 
 [params]
 

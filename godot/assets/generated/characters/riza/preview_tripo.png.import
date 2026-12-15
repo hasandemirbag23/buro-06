@@ -2,19 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dcfssxitjdv2"
-path="res://.godot/imported/akbaba_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg-0daab1c5c63ee047ddf5a96185f1e09b.ctex"
+uid="uid://3kmiiil73dcp"
+path="res://.godot/imported/preview_tripo.png-9a23fa48e45d1f28a7eb856dc8c5a711.ctex"
 metadata={
 "vram_texture": false
-}
-generator_parameters={
-"md5": "d7527abd6a7848ea78083e6b707e1fe4"
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/akbaba/akbaba_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg"
-dest_files=["res://.godot/imported/akbaba_Color_19eff642-a301-4e87-91e4-bac8e5cde712.jpg-0daab1c5c63ee047ddf5a96185f1e09b.ctex"]
+source_file="res://assets/generated/characters/riza/preview_tripo.png"
+dest_files=["res://.godot/imported/preview_tripo.png-9a23fa48e45d1f28a7eb856dc8c5a711.ctex"]
 
 [params]
 
@@ -26,7 +23,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=true
+mipmaps/generate=false
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d41ny3lv8ja5"
-path="res://.godot/imported/akbaba_hair.glb-efb109c6a9d047bc10fec0414c5894b5.scn"
+path="res://.godot/imported/baykus_hair.glb-fa810b1085fdf89433fb2765ad0b2f71.scn"
 
 [deps]
 
-source_file="res://assets/heads/akbaba_hair.glb"
-dest_files=["res://.godot/imported/akbaba_hair.glb-efb109c6a9d047bc10fec0414c5894b5.scn"]
+source_file="res://assets/heads/baykus_hair.glb"
+dest_files=["res://.godot/imported/baykus_hair.glb-fa810b1085fdf89433fb2765ad0b2f71.scn"]
 
 [params]
 

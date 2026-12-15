@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://cuyxatqjgj4iq"
-path="res://.godot/imported/cevdet.glb-c23748790ae9b12b8aa33183566f434d.scn"
+uid="uid://be2qb5dvwoite"
+path="res://.godot/imported/golge.glb-72892587a23fed1f23edf0585115f29a.scn"
 
 [deps]
 
-source_file="res://assets/generated/characters/cevdet/cevdet.glb"
-dest_files=["res://.godot/imported/cevdet.glb-c23748790ae9b12b8aa33183566f434d.scn"]
+source_file="res://assets/generated/characters/golge/golge.glb"
+dest_files=["res://.godot/imported/golge.glb-72892587a23fed1f23edf0585115f29a.scn"]
 
 [params]
 
@@ -19,7 +19,7 @@ nodes/root_script=null
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
-nodes/root_scale=1.8
+nodes/root_scale=1.84
 nodes/import_as_skeleton_bones=false
 nodes/use_name_suffixes=true
 nodes/use_node_type_suffixes=true

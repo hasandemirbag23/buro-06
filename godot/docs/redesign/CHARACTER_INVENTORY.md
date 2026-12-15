@@ -7,15 +7,15 @@ Kaynak: `data/episode_0[1-5].json`, `data/character_templates.json`, `data/chara
 
 | id | Oyundaki adı | Rol | Görüldüğü yer | Kafa | Gövde | Plan kademesi |
 |---|---|---|---|---|---|---|
-| behzat | Başkomiser Behzat | Ekip amiri, sorguda yanında | büro, olay yeri, sorgu | var | man_Casual2 | **Ana** |
-| hayalet | Hayalet | İstihbarat | büro, olay yeri | var | man_Casual | **Ana** |
-| akbaba | Akbaba | Olay yeri inceleme, kamera | olay yeri (her bölüm açılış repliği) | var | woman_Worker | **Ana** |
+| ferit | Başkomiser Ferit | Ekip amiri, sorguda yanında | büro, olay yeri, sorgu | var | man_Casual2 | **Ana** |
+| golge | Gölge | İstihbarat | büro, olay yeri | var | man_Casual | **Ana** |
+| baykus | Baykuş | Olay yeri inceleme, kamera | olay yeri (her bölüm açılış repliği) | var | woman_Worker | **Ana** |
 | savci | Savcı Nilgün Erdem | Soruşturma savcısı | büro, telefon | var | woman_Suit | **Ana** |
-| — | **Cevdet** | Kullanıcının istediği ana karakter | **oyunda yok** | yok | yok | **Ana (yeni)** |
+| — | **Rıza** | Kullanıcının istediği ana karakter | **oyunda yok** | yok | yok | **Ana (yeni)** |
 | player | Komiser (oyuncu) | Oyuncu karakteri | her yer | var | man_Suit | İkincil, kontrol uyumu korunur |
 | arsiv | Ayşe | Arşiv / e-sorgu | büro | var | woman_Formal | İkincil |
 
-> **Akbaba notu:** Mevcut verilerde Akbaba **kadın** bir olay yeri uzmanı (`woman_Worker`, şablonda `female: true`) olarak tanımlı. Tasarım promptu "Erkek, yetişkin" diyor. Bu bir çelişki; değiştirmek tüm bölümlerdeki replik ve hitapları etkileyebilir. Kullanıcı onayı bekleniyor (bkz. `DEVELOPMENT_PROGRESS.md`).
+> **Baykuş notu:** Mevcut verilerde Baykuş **kadın** bir olay yeri uzmanı (`woman_Worker`, şablonda `female: true`) olarak tanımlı. Tasarım promptu "Erkek, yetişkin" diyor. Bu bir çelişki; değiştirmek tüm bölümlerdeki replik ve hitapları etkileyebilir. Kullanıcı onayı bekleniyor (bkz. `DEVELOPMENT_PROGRESS.md`).
 
 ## Şüpheliler (bölüme özgü)
 

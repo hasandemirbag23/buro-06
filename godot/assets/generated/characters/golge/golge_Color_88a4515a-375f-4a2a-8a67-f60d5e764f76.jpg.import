@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bcqrqsgln33up"
-path="res://.godot/imported/hayalet_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg-f7e1819e86dd1e935d7455150341c0b8.ctex"
+path="res://.godot/imported/golge_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg-c57d9a88ac38947edc2c01ea63c2426e.ctex"
 metadata={
 "vram_texture": false
 }
@@ -13,8 +13,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://assets/generated/characters/hayalet/hayalet_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg"
-dest_files=["res://.godot/imported/hayalet_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg-f7e1819e86dd1e935d7455150341c0b8.ctex"]
+source_file="res://assets/generated/characters/golge/golge_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg"
+dest_files=["res://.godot/imported/golge_Color_88a4515a-375f-4a2a-8a67-f60d5e764f76.jpg-c57d9a88ac38947edc2c01ea63c2426e.ctex"]
 
 [params]
 
