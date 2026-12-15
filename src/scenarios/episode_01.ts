@@ -17,7 +17,7 @@ export const ARREST_CLUE_IDS = [
 
 export const CHARACTERS: {
   player: CharacterModelConfig;
-  riza: CharacterModelConfig;
+  orhan: CharacterModelConfig;
   baykus: CharacterModelConfig;
 } = {
   player: {
@@ -31,9 +31,9 @@ export const CHARACTERS: {
     currentAnimState: 'IDLE',
     heartRateBpm: 78,
   },
-  riza: {
-    id: 'char_riza',
-    name: 'Başkomiser Rıza',
+  orhan: {
+    id: 'char_orhan',
+    name: 'Başkomiser Orhan',
     role: 'Amir',
     modelType: 'POLICE',
     primaryColor: '#6e2430',
@@ -124,7 +124,7 @@ const hotspots: SceneHotspot[] = [
     icon: '🚙',
     unlocksClueId: 'clue_suv_photo',
     inspectorDialogue: {
-      speaker: 'Başkomiser Rıza',
+      speaker: 'Başkomiser Orhan',
       text: 'Kalın lastik, siyah SUV. Kamerada plaka 06 KZY 44. Bunu E-Sorgu’ya sok.',
     },
   },
@@ -212,8 +212,8 @@ const clues: ClueDef[] = [
 
 const chat: ChatMessage[] = [
   {
-    id: 'riza-1',
-    sender: 'Rıza',
+    id: 'orhan-1',
+    sender: 'Orhan',
     at: '00:40',
     text: 'Vadi Kule. Mühendis gece düşmüş. İntihar tutanağına inanmıyorum. Şantiyeyi sen gör.',
   },
@@ -239,15 +239,15 @@ const chat: ChatMessage[] = [
     text: 'Dekont Kuzey Hafriyat. Şirketi GBT’den geçir, yetkili kim bak.',
   },
   {
-    id: 'riza-2',
-    sender: 'Rıza',
+    id: 'orhan-2',
+    sender: 'Orhan',
     at: '01:44',
     requiresClueId: 'clue_zafer_sms',
     text: 'Zafer 01:00’de yukarı çağırmış. Şefi sorguya al, la bebe.',
   },
   {
-    id: 'riza-3',
-    sender: 'Rıza',
+    id: 'orhan-3',
+    sender: 'Orhan',
     at: '01:55',
     requiresClueId: 'clue_hts_tarik',
     text: 'Tarık’ın hattı şantiyede. İkisi de odada. Dosyayı kapat.',

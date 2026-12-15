@@ -34,7 +34,7 @@ Tarih: 10 Kasım 2026 · Dal: `yuz-duzeltme-ve-animasyon` · Godot 4.7.2 (Forwar
 ## 4. Kritik bulgular
 
 1. **Tripo API bakiyesi 0.** `tripo doctor` ve `tripo balance` → `{"balance":0,"frozen":0}` (bölge ov). Planlanan 950 kredi bu hesapta görünmüyor. Tripo'da web stüdyo aboneliği kredileri ile API platformu kredileri **ayrı bakiyelerdir**; API'den yalnız platform bakiyesi harcanabilir. Test üretimi bu yüzden yapılamadı.
-2. **Rıza oyunda yok.** Beş bölümün kadrosunda, sorgu ağaçlarında ve diyaloglarda geçmiyor. Tasarlanabilir ama oyuna girmesi için senaryoya eklenmesi gerekir (anlatı işi, bu planın dışında).
+2. **Orhan oyunda yok.** Beş bölümün kadrosunda, sorgu ağaçlarında ve diyaloglarda geçmiyor. Tasarlanabilir ama oyuna girmesi için senaryoya eklenmesi gerekir (anlatı işi, bu planın dışında).
 3. **Dört şüphelinin kafası yok.** Rıza, Selim (bölüm 04), Yavuz, Adil (bölüm 05) `character_templates.json`'da tanımlı değil; varsayılan gövdeyle ve özel kafa olmadan çıkıyorlar.
 4. **Tripo'nun yapabildikleri ile bu projenin ihtiyacı.** Tripo tek parça, dokulu mesh üretir; döşenebilir (tileable) bina cephesi modülü, kesintisiz yol/kaldırım parçası ya da birbirine kenetlenen mimari ızgara üretmekte zayıftır. Bu yüzden mimari Godot'ta modüler kurulacak, Tripo nesne ve kahraman varlıklar için kullanılacak (bkz. `ENVIRONMENT_DESIGN.md`).
 5. **Tripo karakterlerinde yüz animasyonu sınırı.** Tripo yüzü dokuya boyanmış gözlerle tek mesh olarak verir; ayrı göz küresi ve göz kapağı yoktur. Bugünkü gölgelendirici yüz sistemi (`FACE_GLSL`) çene, kaş ve ağız deformasyonunu bir Tripo kafasına da uygulayabilir (anatomi koordinatları verilirse), **ama göz kırpma uygulanamaz.** Ferit testi bu ödünleşimi ölçmek için tasarlandı.

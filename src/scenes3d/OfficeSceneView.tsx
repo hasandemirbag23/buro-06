@@ -12,7 +12,7 @@ export function OfficeSceneView() {
   const travel = useGameStore((state) => state.travel);
   const openTablet = useGameStore((state) => state.openTablet);
   const dialogue = useGameStore((state) => state.dialogue);
-  const rizaAnim = useGameStore((state) => state.rizaAnim);
+  const orhanAnim = useGameStore((state) => state.orhanAnim);
   const unlocked = useGameStore((state) => state.unlockedClueIds);
   const [mapOpen, setMapOpen] = useState(false);
   const arrest = arrestUnlocked(unlocked);
@@ -40,13 +40,13 @@ export function OfficeSceneView() {
         <View style={styles.desk} />
         <View style={[styles.desk, styles.deskActive]} />
       </View>
-      <Pressable accessibilityLabel="Rıza'nın masası" onPress={brief} style={styles.rizaRow}>
+      <Pressable accessibilityLabel="Orhan'ın masası" onPress={brief} style={styles.orhanRow}>
         <CharacterAvatarRig
-          config={CHARACTERS.riza}
-          anim={rizaAnim}
+          config={CHARACTERS.orhan}
+          anim={orhanAnim}
           pose="sit"
           size={96}
-          label="Rıza"
+          label="Orhan"
         />
         <View style={styles.teaNote}>
           <Text style={styles.teaTitle}>Başkomiserin masası</Text>
@@ -104,7 +104,7 @@ const styles = StyleSheet.create({
   desks: { flexDirection: 'row', gap: 6 },
   desk: { flex: 1, height: 18, backgroundColor: '#5c4634', borderTopWidth: 3, borderTopColor: '#8a7058' },
   deskActive: { borderTopColor: colors.lamp },
-  rizaRow: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#241910', padding: 8 },
+  orhanRow: { flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: '#241910', padding: 8 },
   teaNote: { flex: 1, gap: 4 },
   teaTitle: { color: colors.ink, fontFamily: fontDisplay, fontSize: 16 },
   teaSub: { color: colors.muted, fontSize: 12 },

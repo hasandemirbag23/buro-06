@@ -2,16 +2,19 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3kmiiil73dcp"
-path="res://.godot/imported/preview_tripo.png-9a23fa48e45d1f28a7eb856dc8c5a711.ctex"
+uid="uid://lka3he3tibyt"
+path="res://.godot/imported/orhan_Color_a39bb25d-149a-42af-a08d-a6fdf2fd0313.jpg-0455462db971fa3b5ba5300ac39f550f.ctex"
 metadata={
 "vram_texture": false
+}
+generator_parameters={
+"md5": "797541f9ef311374ee61063a15da1a85"
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/riza/preview_tripo.png"
-dest_files=["res://.godot/imported/preview_tripo.png-9a23fa48e45d1f28a7eb856dc8c5a711.ctex"]
+source_file="res://assets/generated/characters/orhan/orhan_Color_a39bb25d-149a-42af-a08d-a6fdf2fd0313.jpg"
+dest_files=["res://.godot/imported/orhan_Color_a39bb25d-149a-42af-a08d-a6fdf2fd0313.jpg-0455462db971fa3b5ba5300ac39f550f.ctex"]
 
 [params]
 
@@ -23,7 +26,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

@@ -22,7 +22,7 @@ export interface SceneHotspot {
   requiredClueId?: string;
   unlocksClueId: string;
   inspectorDialogue: {
-    speaker: 'Başkomiser Rıza' | 'Baykuş' | 'Komiser';
+    speaker: 'Başkomiser Orhan' | 'Baykuş' | 'Komiser';
     text: string;
   };
 }
@@ -49,7 +49,7 @@ export interface ClueDef {
 
 export interface ChatMessage {
   id: string;
-  sender: 'Rıza' | 'Baykuş' | 'Gölge' | 'Komiser';
+  sender: 'Orhan' | 'Baykuş' | 'Gölge' | 'Komiser';
   text: string;
   at: string;
   requiresClueId?: string;

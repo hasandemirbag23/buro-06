@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://cuyxatqjgj4iq"
-path="res://.godot/imported/riza.glb-3481bae53f69bb5c90ae95e6d2c1b3ef.scn"
+path="res://.godot/imported/orhan.glb-2b9c45e71452454aca6772f88ae8bbf0.scn"
 
 [deps]
 
-source_file="res://assets/generated/characters/riza/riza.glb"
-dest_files=["res://.godot/imported/riza.glb-3481bae53f69bb5c90ae95e6d2c1b3ef.scn"]
+source_file="res://assets/generated/characters/orhan/orhan.glb"
+dest_files=["res://.godot/imported/orhan.glb-2b9c45e71452454aca6772f88ae8bbf0.scn"]
 
 [params]
 

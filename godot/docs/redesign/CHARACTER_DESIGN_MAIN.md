@@ -42,7 +42,7 @@ Ortak prompt eki: `full body, standing in A-pose, arms 45 degrees from body, fee
 
 **Kabul:** Abartılı vücut oranı, ağır makyaj yok; gözlük çerçevesi kırık/erimiş değil (Tripo'da ince çerçeve riskli → kötü çıkarsa gözlüksüz üretilip Godot'taki gözlük nesnesi takılır, `character_styler._glasses`).
 
-## 5. Rıza — Genç Komiser
+## 5. Orhan — Genç Komiser
 
 > **Oyunda yok.** Model tasarlanıp üretilebilir, ama görünmesi için bir bölüme yazılması gerekir. Önerim: sorgu ve büro sahnelerinde Ferit'in yanında ikinci komiser olarak; senaryo işi ayrıca planlanmalı.
 

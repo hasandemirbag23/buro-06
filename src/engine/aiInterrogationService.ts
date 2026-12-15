@@ -33,7 +33,7 @@ export interface SlamResult {
   anim: CharacterAnimState;
   confessed: boolean;
   line: string;
-  rizaLine: string;
+  orhanLine: string;
 }
 
 export function resolveSlam(input: SlamInput): SlamResult {
@@ -54,7 +54,7 @@ export function resolveSlam(input: SlamInput): SlamResult {
       : accepted
         ? suspect.lines.hit
         : suspect.lines.miss;
-  const rizaLine = confessed
+  const orhanLine = confessed
     ? 'İşte bu. Tutanağa geç.'
     : accepted
       ? 'Sıkıştır. Elini masadan çekmesin.'
@@ -66,6 +66,6 @@ export function resolveSlam(input: SlamInput): SlamResult {
     anim,
     confessed,
     line,
-    rizaLine,
+    orhanLine,
   };
 }

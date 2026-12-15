@@ -11,7 +11,7 @@ Kaynak: `data/episode_0[1-5].json`, `data/character_templates.json`, `data/chara
 | golge | Gölge | İstihbarat | büro, olay yeri | var | man_Casual | **Ana** |
 | baykus | Baykuş | Olay yeri inceleme, kamera | olay yeri (her bölüm açılış repliği) | var | woman_Worker | **Ana** |
 | savci | Savcı Nilgün Erdem | Soruşturma savcısı | büro, telefon | var | woman_Suit | **Ana** |
-| — | **Rıza** | Kullanıcının istediği ana karakter | **oyunda yok** | yok | yok | **Ana (yeni)** |
+| — | **Orhan** | Kullanıcının istediği ana karakter | **oyunda yok** | yok | yok | **Ana (yeni)** |
 | player | Komiser (oyuncu) | Oyuncu karakteri | her yer | var | man_Suit | İkincil, kontrol uyumu korunur |
 | arsiv | Ayşe | Arşiv / e-sorgu | büro | var | woman_Formal | İkincil |
 

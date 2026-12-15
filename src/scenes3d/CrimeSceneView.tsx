@@ -29,8 +29,8 @@ export function CrimeSceneView() {
     return () => clearTimeout(id);
   }, [kneel]);
 
-  const rizaAnim: CharacterAnimState =
-    dialogue?.speaker === 'Başkomiser Rıza' ? 'TALKING' : 'IDLE';
+  const orhanAnim: CharacterAnimState =
+    dialogue?.speaker === 'Başkomiser Orhan' ? 'TALKING' : 'IDLE';
   const baykusAnim: CharacterAnimState = dialogue?.speaker === 'Baykuş' ? 'TALKING' : 'IDLE';
 
   function inspect(id: string) {
@@ -67,7 +67,7 @@ export function CrimeSceneView() {
         <CharacterAvatarRig config={CHARACTERS.baykus} anim={baykusAnim} size={84} label="Baykuş" />
       </View>
       <View style={[styles.actor, { left: box.w * 0.78, top: box.h * 0.42 }]}>
-        <CharacterAvatarRig config={CHARACTERS.riza} anim={rizaAnim} size={84} label="Rıza" />
+        <CharacterAvatarRig config={CHARACTERS.orhan} anim={orhanAnim} size={84} label="Orhan" />
       </View>
       <View style={[styles.actor, { left: box.w * 0.4, top: box.h * 0.62 }]}>
         <CharacterAvatarRig

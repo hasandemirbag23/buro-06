@@ -6,7 +6,7 @@ Ayrıntılar: `CHARACTER_DESIGN_MAIN.md` (5 ana karakter), `CHARACTER_DESIGN_SEC
 
 | Kademe | Karakterler | Üretim | Neden |
 |---|---|---|---|
-| Ana | Ferit, Gölge, Baykuş, Savcı, Rıza | **Tripo** tam gövde (v3.1, detaylı doku) + Tripo humanoid rig | Gövde, kıyafet ve kumaş kalitesi Quaternius ile elde edilemez |
+| Ana | Ferit, Gölge, Baykuş, Savcı, Orhan | **Tripo** tam gövde (v3.1, detaylı doku) + Tripo humanoid rig | Gövde, kıyafet ve kumaş kalitesi Quaternius ile elde edilemez |
 | İkincil | Player, Ayşe, Tarık, Zafer, Mert, Haldun, Nevzat, İdris + eksik 4 şüpheli | **Prosedürel kafa** (`tools/headgen`, 0 kredi) + mevcut gövde + Godot kumaş malzemeleri | Kredi bütçesi 12 ayrı Tripo karakterini taşımaz; kafa sistemi yüz animasyonunu zaten destekliyor |
 
 ## Ana karakterlerde yüz sorunu ve test
@@ -27,5 +27,5 @@ Tripo humanoid rig (`rig_type=biped`) → GLB. Godot içe aktarmada `BoneMap` il
 ## Ortak kurallar
 
 - Gerçek oyuncu yüzü yok; karakter kimliği kişilikten ve kıyafetten gelir.
-- Her ana karakterin siluet testi: siyah dolgu hâlinde bile ayırt edilebilmeli (Ferit kambur + deri ceket, Gölge uzun-ince + kapüşon, Savcı blazer + dik duruş, Rıza düz omuz + kısa saç, Baykuş tulum/yelek + kamera).
+- Her ana karakterin siluet testi: siyah dolgu hâlinde bile ayırt edilebilmeli (Ferit kambur + deri ceket, Gölge uzun-ince + kapüşon, Savcı blazer + dik duruş, Orhan düz omuz + kısa saç, Baykuş tulum/yelek + kamera).
 - A-poz, ayaklar yerde, kollar 45°; Tripo promptlarında açıkça istenir (rig için şart).

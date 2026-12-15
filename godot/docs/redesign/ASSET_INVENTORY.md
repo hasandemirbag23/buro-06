@@ -33,7 +33,7 @@ Kayıt kuralı: Tripo çıktıları `godot/assets/generated/<kategori>/<ad>/` al
 | golge | characters | `5ae21818` | 65 | ok | büro, olay yerleri (tripo: true) |
 | savci | characters | `ae3b7f0d` | 65 | ok | sorgu/büro (tripo: true) |
 | baykus | characters | `6deb0ba5` | 65 | ok | büro, olay yerleri (tripo: true) |
-| riza | characters | `bca9ffaa` | 65 | ok | kullanılmıyor (senaryoda yok) |
+| orhan | characters | `bca9ffaa` | 65 | ok | kullanılmıyor (senaryoda yok) |
 | B1 | props | `7fad3128` | 30 | ok | büro masaları ×4 |
 | B2 | props | `e376cfca` | 20 | ok | büro arşiv dolabı |
 | B3 | props | `f39b560b` | 20 | ok | büro ×2 |

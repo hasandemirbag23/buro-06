@@ -6,7 +6,7 @@
 
 | Kalem | Kredi |
 |---|---:|
-| 4 ana karakter (Gölge, Savcı, Baykuş, Rıza) × 65 (görselden 3B 40 + rig 25) | 260 |
+| 4 ana karakter (Gölge, Savcı, Baykuş, Orhan) × 65 (görselden 3B 40 + rig 25) | 260 |
 | 18 nesne (B1 B2 B3 B6 Q1 Q2 N1 N3 C1 M1 M2 M3 M4 S1 S3 S4 S5 S6) | 410 |
 | T2 — sarı baret + reflektörlü yelek (Zafer, öncelik 3) | 20 |
 | C1B — branda altındaki ceset (kullanılamaz C1'in yerine) | 30 |
@@ -80,7 +80,7 @@ Sapma özeti: diğer karakterlerin %5'i çevreye aktarıldı; rig maliyeti varsa
 | 3 | 10.11.2026 | Ferit retopo | Ana karakter | Quad, 10 000 | 40 | 10 076 yüz, doku korundu | — | 150 | 2850 |
 | 4 | 10.11.2026 | Ferit rig | Ana karakter | insansı, Mixamo | 20 | 65 kemik `mixamorig:*`; Godot'ta GeneralSkeleton'a eşlendi, animasyonlar çalışıyor | — | 170 | 2830 |
 
-| 5 | 10.11.2026 | Gölge/Savcı/Baykuş/Rıza (ajan, metinden 3B) | Ana karakter | ajan durduruldu: kullanıcı referans sayfasından birebir üretimi istedi | 305 | yarım kaldı (son görev 41483f45, retopo 9796) | evet — referans görselden | 475 | 2525 |
+| 5 | 10.11.2026 | Gölge/Savcı/Baykuş/Orhan (ajan, metinden 3B) | Ana karakter | ajan durduruldu: kullanıcı referans sayfasından birebir üretimi istedi | 305 | yarım kaldı (son görev 41483f45, retopo 9796) | evet — referans görselden | 475 | 2525 |
 
 **Yön değişti (10.11):** Ana karakterler artık kullanıcının verdiği tarzdaki **karakter referans sayfasından** (ön/yan/arka + yüz) görselden/çoklu görünümden 3B ile üretilecek. Stüdyo bakiyesi: 3170.
 

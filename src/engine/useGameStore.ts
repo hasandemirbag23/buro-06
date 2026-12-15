@@ -40,8 +40,8 @@ interface GameData {
   tableClueIds: string[];
   impactNonce: number;
   dialogue: DialogueLine | null;
-  rizaLine: string | null;
-  rizaAnim: CharacterAnimState;
+  orhanLine: string | null;
+  orhanAnim: CharacterAnimState;
   clueModal: ClueDef | null;
   notification: string | null;
   incomingCall: IncomingCall | null;
@@ -94,12 +94,12 @@ function fresh(): GameData {
     tableClueIds: [],
     impactNonce: 0,
     dialogue: null,
-    rizaLine: null,
-    rizaAnim: 'IDLE',
+    orhanLine: null,
+    orhanAnim: 'IDLE',
     clueModal: null,
     notification: null,
     incomingCall: {
-      from: 'Başkomiser Rıza',
+      from: 'Başkomiser Orhan',
       text: 'Ofise gel. Vadi Kule dosyası masanda, çay demlendi.',
     },
     esorguHistory: [],
@@ -121,14 +121,14 @@ export const useGameStore = create<GameStore>((set, get) => ({
   answerCall: () =>
     set({
       incomingCall: null,
-      notification: 'Brifing Rıza’nın masasında.',
+      notification: 'Brifing Orhan’ın masasında.',
       scene: 'office',
       layer: 'world',
     }),
   declineCall: () =>
     set({
       incomingCall: null,
-      notification: 'Rıza ofiste. Masasına uğra.',
+      notification: 'Orhan ofiste. Masasına uğra.',
     }),
   travel: (scene) => {
     if (scene === 'interrogation' && !arrestUnlocked(get().unlockedClueIds)) {
@@ -141,15 +141,15 @@ export const useGameStore = create<GameStore>((set, get) => ({
       scene,
       layer: 'world',
       dialogue: null,
-      rizaLine: null,
-      rizaAnim: 'IDLE',
+      orhanLine: null,
+      orhanAnim: 'IDLE',
     });
   },
   brief: () =>
     set({
       briefingDone: true,
-      rizaAnim: 'TALKING',
-      dialogue: { speaker: 'Başkomiser Rıza', text: EPISODE.briefing },
+      orhanAnim: 'TALKING',
+      dialogue: { speaker: 'Başkomiser Orhan', text: EPISODE.briefing },
     }),
   inspectHotspot: (id) => {
     const spot = EPISODE.hotspots.find((item) => item.id === id);
@@ -239,8 +239,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
       activeSuspect: id,
       camera: 'wide',
       dialogue: { speaker: suspect.character.name, text: suspect.lines.idle },
-      rizaLine: null,
-      rizaAnim: 'IDLE',
+      orhanLine: null,
+      orhanAnim: 'IDLE',
       slamClueId: null,
     });
   },
@@ -273,8 +273,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
           : snap.usedBySuspect[suspectId],
       },
       dialogue: { speaker: suspectById(suspectId).character.name, text: result.line },
-      rizaLine: result.rizaLine,
-      rizaAnim: result.accepted ? 'IDLE' : 'TALKING',
+      orhanLine: result.orhanLine,
+      orhanAnim: result.accepted ? 'IDLE' : 'TALKING',
       slamClueId: clueId,
       tableClueIds: snap.tableClueIds.includes(clueId)
         ? snap.tableClueIds
