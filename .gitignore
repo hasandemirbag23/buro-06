@@ -48,3 +48,14 @@ godot/.godot/
 # Tripo CLI durum dosyası ve yerel kıyaslama render'ları
 godot/.tripo/
 renders_karsilastirma/
+
+# Yerel asistan/araç ayarları (repoya girmez)
+CLAUDE.md
+AGENTS.md
+.claude/
+.mcp.json
+godot/tools/tripo/tripo_mcp.py
+
+# Tripo üretim kayıtları (yerel klasör yolları içerir)
+tripo_make.err
+tripo_make.json
