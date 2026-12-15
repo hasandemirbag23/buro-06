@@ -97,6 +97,10 @@ npx expo start
 
 Mobilya, şehir ve gövde parçalarının bir kısmı [Kenney](https://kenney.nl) ve [Quaternius](https://quaternius.com) CC0 paketlerinden, PBR dokuları [Poly Haven](https://polyhaven.com)'den. Ana karakterler ve sahneye özel nesneler [Tripo](https://www.tripo3d.ai) ile üretildi.
 
+## Lisans
+
+Kod [MIT lisansı](LICENSE) ile açık. Üçüncü taraf varlıklar kendi lisanslarına tabidir.
+
 ---
 
 <div align="center"><sub>Hasan Hüseyin Demirbağ · geliştirme sürüyor</sub></div>
