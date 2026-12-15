@@ -1,4 +1,4 @@
-# Tripo Stüdyo → Godot Hattı (doğrulandı: Behzat, 10.11.2026)
+# Tripo Stüdyo → Godot Hattı (doğrulandı: Ferit, 10.11.2026)
 
 Ajanlar için çalışma tarifi. API bakiyesi 0; üretim **studio.tripo3d.ai** web stüdyosundan, uygulama içi tarayıcıyla (hesap zaten girişli) yapılır. Bütçe: 3000 stüdyo kredisi, kayıt `TRIPO_CREDIT_TRACKER.md`.
 
@@ -33,7 +33,7 @@ Metinden 3B karakterler hafif "Pixar" görünüyordu; kullanıcı **fotogerçek�
 
 ## 5. Godot (karakter)
 1. Bir kez içe aktar: `godot --headless --path . --import` arka planda; `.godot/imported/<id>.glb-*.scn` oluşunca `pkill -x godot` (süreç kendiliğinden kapanmaz).
-2. `<id>.glb.import` içinde: `nodes/root_scale` = karakter boyu (m) / model boyu (Tripo çıktısı 1,0 birim) → ör. 1.8; `_subresources` bloğu Behzat'takiyle aynı (`assets/generated/characters/behzat/behzat.glb.import` kopyala): yol anahtarı `"PATH:Node/node_0/RootNode/Armature/Skeleton3D"`, bone map `res://assets/anim/bonemap_mixamo.tres`, `fix_silhouette/enable: true` (yoksa kollar sırta döner). Yeniden içe aktar.
+2. `<id>.glb.import` içinde: `nodes/root_scale` = karakter boyu (m) / model boyu (Tripo çıktısı 1,0 birim) → ör. 1.8; `_subresources` bloğu Ferit'tekiyle aynı (`assets/generated/characters/ferit/ferit.glb.import` kopyala): yol anahtarı `"PATH:Node/node_0/RootNode/Armature/Skeleton3D"`, bone map `res://assets/anim/bonemap_mixamo.tres`, `fix_silhouette/enable: true` (yoksa kollar sırta döner). Yeniden içe aktar.
 3. `data/characters.json` → `<id>`: `legacy_model` = eski model, `model` = yeni GLB, `"tripo": true`, `tint: {}`, eski `overlay` → `legacy_overlay`, `overlay: {}`.
 4. Doğrulama: `godot --path . --resolution 1280x720 res://scenes/CharacterShowcase.tscn -- shots <id>` → `/tmp/showcase_<id>_front_sinema.png`; kollar önde, baş dik, ayaklar yerde olmalı. Sonra `tests/characters_test.tscn` (FAIL yok).
 

@@ -2,16 +2,19 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://8jubgbk3ugvx"
-path="res://.godot/imported/preview_tripo.png-255a5ef8a62c113d7db1adf310df5df1.ctex"
+uid="uid://d1eu4ga8xqldw"
+path="res://.godot/imported/ferit_ferit_normal.jpg-68d40d44cf7c172538da9fc74f0b02fe.ctex"
 metadata={
 "vram_texture": false
+}
+generator_parameters={
+"md5": "db04ba441be05a9fa1acc613169990f9"
 }
 
 [deps]
 
-source_file="res://assets/generated/characters/akbaba/preview_tripo.png"
-dest_files=["res://.godot/imported/preview_tripo.png-255a5ef8a62c113d7db1adf310df5df1.ctex"]
+source_file="res://assets/generated/characters/ferit/ferit_ferit_normal.jpg"
+dest_files=["res://.godot/imported/ferit_ferit_normal.jpg-68d40d44cf7c172538da9fc74f0b02fe.ctex"]
 
 [params]
 
@@ -23,7 +26,7 @@ compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
-mipmaps/generate=false
+mipmaps/generate=true
 mipmaps/limit=-1
 roughness/mode=0
 roughness/src_normal=""

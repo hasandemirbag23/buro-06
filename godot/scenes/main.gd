@@ -12,9 +12,9 @@ const Archive := preload("res://scenes/case_archive.gd")
 const Menu := preload("res://scenes/main_menu.gd")
 const MenuStage := preload("res://scenes/menu_stage.gd")
 const FACES := {
-	"Başkomiser Behzat": ["behzat", "CV"],
-	"Akbaba": ["akbaba", "AK"],
-	"Hayalet": ["hayalet", "HA"],
+	"Başkomiser Ferit Tunç": ["ferit", "CV"],
+	"Baykuş": ["baykus", "AK"],
+	"Gölge": ["golge", "HA"],
 	"Komiser": ["player", "KM"],
 	"Zafer": ["zafer", "ZF"],
 	"Zafer Yılmaz": ["zafer", "ZF"],
@@ -171,7 +171,7 @@ func _sync() -> void:
 				GameState.dismiss_notice()
 		)
 	var spoken := GameState.line
-	var aside := GameState.behzat_line
+	var aside := GameState.ferit_line
 	var key: String = "%s|%s|%s" % [GameState.speaker, spoken, aside]
 	if key != shown_line:
 		shown_line = key
@@ -183,7 +183,7 @@ func _sync() -> void:
 			dialogue.text = spoken
 		dialogue_aside.visible = aside != ""
 		if dialogue_aside.has_method("play"):
-			dialogue_aside.play("Behzat: %s" % aside if aside != "" else "")
+			dialogue_aside.play("Ferit: %s" % aside if aside != "" else "")
 	dialogue_plate.visible = spoken != "" or aside != ""
 	if GameState.incoming_call:
 		if Cinematic.beat_id != "call_amir":

@@ -3,13 +3,13 @@
 ## İçe aktarma
 
 - Tripo çıktısı GLB → `godot/assets/generated/<kategori>/<ad>/`. Tripo'nun CLI varsayılanı FBX'e çevirmek; **GLB istenecek** (`--then` zincirinden `convert` çıkarılır).
-- `.glb.import`: `meshes/generate_lods=true`, `meshes/create_shadow_meshes=true`, karakterlerde `retarget/bone_map` = yeni `bonemap_tripo.tres` (ilk rigli Behzat'tan iskelet adları okunarak yazılacak).
+- `.glb.import`: `meshes/generate_lods=true`, `meshes/create_shadow_meshes=true`, karakterlerde `retarget/bone_map` = yeni `bonemap_tripo.tres` (ilk rigli Ferit'ten iskelet adları okunarak yazılacak).
 - Ölçek: Tripo modelleri birim boyda gelir; içe aktarmadan sonra gerçek ölçüye (`ART_DIRECTION.md` ölçüleri) `set_base.local()` / `_prop()` `scale` parametresiyle oturtulur. Pivot: ayak/taban merkezi — gerekirse sarmalayıcı `Node3D` ile kaydırılır.
 - `godot --headless --import` işini bitirip kapanmıyor; süreç elle sonlandırılır (bkz. proje hafızası).
 
 ## Karakterler
 
-`character_rig.gd · _build()` model yolunu `data/characters.json · model`'dan okuyor. Tripo karakteri bu alana yazılır; iskelet adı `GeneralSkeleton` olduğu sürece animasyon, `PoseOverlay`, `FaceRig` (A seçeneğinde kırpmasız) ve boyun harmanlaması değişmeden çalışır. Melez (B) seçenekte `Styler.apply` Tripo kafasını gizleyip prosedürel kafayı takar (bugünkü `head_mesh.visible=false` mantığı; Tripo mesh'i kafa+gövde tek parça olduğu için **kafa bölgesinin ayrılması gerekir** — Godot'ta mesh bölmek mümkün ama zahmetli; Tripo `mesh_segment` ile ayrıştırma ayrıca kredi ister. Behzat testinde ölçülecek).
+`character_rig.gd · _build()` model yolunu `data/characters.json · model`'dan okuyor. Tripo karakteri bu alana yazılır; iskelet adı `GeneralSkeleton` olduğu sürece animasyon, `PoseOverlay`, `FaceRig` (A seçeneğinde kırpmasız) ve boyun harmanlaması değişmeden çalışır. Melez (B) seçenekte `Styler.apply` Tripo kafasını gizleyip prosedürel kafayı takar (bugünkü `head_mesh.visible=false` mantığı; Tripo mesh'i kafa+gövde tek parça olduğu için **kafa bölgesinin ayrılması gerekir** — Godot'ta mesh bölmek mümkün ama zahmetli; Tripo `mesh_segment` ile ayrıştırma ayrıca kredi ister. Ferit testinde ölçülecek).
 
 ## Poligon bütçeleri
 

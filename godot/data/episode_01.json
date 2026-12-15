@@ -11,10 +11,10 @@
   "phoneClueId": "clue_victim_phone",
   "contradiction": "clue_no_suicide|doc_suicide",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Emre Karaca, 27 yaşında, inşaat ve harita mühendisi, bu şantiyenin sorumlusu. Brandayı kaldırdım. Kafanın arkası künt cisim, düşmenin ezilmesi değil. Mont ıslak ama sırtı kuru; yağmur cesedin üstüne yağmış, ceset yağmurun altında yürümemiş. Taban lastiğinde 14. katın beyaz harcı yok, o katın tozu her çizmeye yapışır. Buraya ölüsü taşınmış. Telefon iç cepte, ekran örümcek, kasa sağlam. Şifreyi ben kırmam. Konteynerde bir tarih daire içine alınmış, ona bak. Demir yığınının kesikleri spiral testere. Nöbet defterinin bir satırı kazınmış, kâğıt incelmiş. Onları da al, ben fotoğrafı basacağım."
   },
-  "briefing": "Saat 02:40. Dikmen sırtı, Vadi Kule şantiyesi. Yağmur çiselemeye yeni başladı, çamur çizmeden çıkmıyor. Savcı Nilgün Erdem kapıda bekliyor ve dosyayı intihar diye kapatmak istiyor. Gerekçesi hazır: müteahhit Tarık Soylu hayırsever, belediye protokolünde adı var, gece yarısı bir mühendisin düşmesi manşet olmasın. Akbaba brandayı açtı, kafanın arkasındaki darbe düşmeyle uyuşmuyor. Ayakkabının tabanında 14. katın ince harcı yok. Çocuk burada ölmüş gibi bırakılmış. Cebinde kilitli bir telefon var, ekranı kırık, batarya sağlam. Al onu. Şifreyi konteynerde bir yerde bulursun. Sabah laboratuvar kasası, şirket kaydı ve baz dökümü masanda olsun. Ben savcıyı çayla oyalayacağım. Elini çabuk tut. Konteynerin yanındaki demir yığınına ve nöbet defterine de bak. Korkuluk bu gece kesilmişse, çocuk kendi ayağıyla o kata çıkmadı. Defterde silinen satır, kapıdaki kameradan daha çok konuşur. Numuneyi, lastiği ve defteri aynı poşet zincirine yaz. Sabah savcı 'intihar' diye tutanak tutmadan önce elinde üç ayrı yalan olsun.",
+  "briefing": "Saat 02:40. Dikmen sırtı, Vadi Kule şantiyesi. Yağmur çiselemeye yeni başladı, çamur çizmeden çıkmıyor. Savcı Nilgün Erdem kapıda bekliyor ve dosyayı intihar diye kapatmak istiyor. Gerekçesi hazır: müteahhit Tarık Soylu hayırsever, belediye protokolünde adı var, gece yarısı bir mühendisin düşmesi manşet olmasın. Baykuş brandayı açtı, kafanın arkasındaki darbe düşmeyle uyuşmuyor. Ayakkabının tabanında 14. katın ince harcı yok. Çocuk burada ölmüş gibi bırakılmış. Cebinde kilitli bir telefon var, ekranı kırık, batarya sağlam. Al onu. Şifreyi konteynerde bir yerde bulursun. Sabah laboratuvar kasası, şirket kaydı ve baz dökümü masanda olsun. Ben savcıyı çayla oyalayacağım. Elini çabuk tut. Konteynerin yanındaki demir yığınına ve nöbet defterine de bak. Korkuluk bu gece kesilmişse, çocuk kendi ayağıyla o kata çıkmadı. Defterde silinen satır, kapıdaki kameradan daha çok konuşur. Numuneyi, lastiği ve defteri aynı poşet zincirine yaz. Sabah savcı 'intihar' diye tutanak tutmadan önce elinde üç ayrı yalan olsun.",
   "victim": {
     "name": "Emre Karaca",
     "age": 27,
@@ -26,7 +26,7 @@
     "clue_pts_06kzy44"
   ],
   "call": {
-    "from": "Başkomiser Behzat",
+    "from": "Başkomiser Ferit Tunç",
     "text": "Dikmen'e çık, la bebe. Vadi Kule'de mühendis düşmüş diye yazmışlar. Savcı Nilgün daha savcılık koridorundayken dosyayı intihar diye mühürlemek istiyor, Tarık Bey'in adını haberde görmek istemiyormuş. Masana oturmadan şantiyeyi gör. Telefonu, kolonu, lastiği boş geçme. Çay bende, savcı da kapıda. Korkuluğa ve bekçi defterine ayrı bak. Kesik taze ise bu gece biri o katı sahne diye kurmuş."
   },
   "characters": {
@@ -37,22 +37,22 @@
       "accessory": "BADGE",
       "model": "POLICE"
     },
-    "behzat": {
-      "name": "Başkomiser Behzat",
+    "ferit": {
+      "name": "Başkomiser Ferit Tunç",
       "primary": "#6e2430",
       "secondary": "#2a2420",
       "accessory": "TEA_GLASS",
       "model": "POLICE"
     },
-    "akbaba": {
-      "name": "Akbaba",
+    "baykus": {
+      "name": "Baykuş",
       "primary": "#c4552a",
       "secondary": "#242424",
       "accessory": "CAMERA",
       "model": "FORENSIC"
     },
-    "hayalet": {
-      "name": "Hayalet",
+    "golge": {
+      "name": "Gölge",
       "primary": "#243044",
       "secondary": "#8a939c",
       "accessory": "BADGE",
@@ -78,7 +78,7 @@
       "id": "hotspot_phone",
       "title": "Ceset ve telefon",
       "unlocksClueId": "clue_victim_phone",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Montun iç cebi. Telefon soğuk ama batarya yüzde kırk. Ekran çatlak, parmak izi camın kenarında silinmiş, ortası değil; birisi kapatmayı denemiş, açamamış. Kafadaki yara ense hizasından sola kayıyor, demir borunun köşesi gibi. Ayakkabının taban oluğunda çamur var, 14. katın beyaz çimento tozu yok. Bu çocuk o kattan yürümedi. Telefonu poşete koy. Şifre dört hane. Konteynerdeki takvime bakmadan deneme. İkinci kez bak: izler birbirini tutmuyorsa tutanağa 'taşınmış ceset' yaz, 'düşme' yazma."
     },
     {
@@ -92,21 +92,21 @@
       "id": "hotspot_column",
       "title": "Çatlak kolon",
       "unlocksClueId": "clue_cracked_column",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Taşıyıcı kolon. Elle ovunca kum gibi dökülüyor, C35 böyle dağılmaz. Etiket C35 diyor, karışım sulandırılmış C16 gibi. Demir aralığı projeden geniş, pas yeni değil, dökümden beri ıslak. Çatlağın içi yağmurla yıkanmamış, yani çatlak bu gece açılmadı, örtülmüş. Numuneyi iki yerden aldım: kabuk ve çekirdek. Laboratuvar yalan söylerse çekirdek söylemez. Poşeti mühürle. İkinci kez bak: izler birbirini tutmuyorsa tutanağa 'taşınmış ceset' yaz, 'düşme' yazma."
     },
     {
       "id": "hotspot_suv",
       "title": "SUV lastik izi",
       "unlocksClueId": "clue_suv_photo",
-      "speaker": "Başkomiser Behzat",
+      "speaker": "Başkomiser Ferit Tunç",
       "text": "Arka toprak yol. Lastik izi binek kamyon değil, geniş tabanlı lüks bir araç. İz içeri 01 civarı girmiş, çıkışta patinaj var, acele. Yerde siyah tampon plastiği, boya kodu metalik siyah, kırık taze. Kamera direği ıslak ama lensi silinmiş. Plaka okunuyor: 06 KZY 44. Parçayı ve izi çek. E-Sorgu'ya plakayı, sonra hattı yaz. Araç girmişse içinde bir telefon da girmiştir. İkinci kez bak: izler birbirini tutmuyorsa tutanağa 'taşınmış ceset' yaz, 'düşme' yazma."
     },
     {
       "id": "hotspot_rebar",
       "title": "Kesik korkuluk",
       "unlocksClueId": "clue_cut_rail",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Kolonun dibindeki demir yığını korkuluk parçası. Kesik ağız spiral testere, el testeresi değil: diş aralığı sık, çapak hâlâ parlak, yağmur onu matlaştırmamış. Kesik bu gece, en fazla iki saat. Boya kodu kulenin 14. kat korkuluğuyla aynı sarı. Parçada kumaş tiftiği var, lacivert mont, maktulün montu kahverengi. Yani kesen kişi başka bir mont giyiyormuş. Demiri poşete koy, kesik ağzı üste gelsin, çapak dökülmesin. Bu parça 'kendi atladı' cümlesini tutanakta tutmaz."
     },
     {
@@ -135,7 +135,7 @@
     {
       "id": "clue_cracked_column",
       "title": "Çatlak kolon",
-      "summary": "Demiri eksik, çatlağı taze beton kolon. Akbaba numune aldı.",
+      "summary": "Demiri eksik, çatlağı taze beton kolon. Baykuş numune aldı.",
       "source": "scene",
       "icon": "KOLON"
     },
@@ -240,72 +240,72 @@
   ],
   "chat": [
     {
-      "id": "behzat-1",
-      "sender": "Behzat",
+      "id": "ferit-1",
+      "sender": "Ferit",
       "at": "00:40",
       "text": "Vadi Kule. Mühendis gece düşmüş. İntihar tutanağına inanmıyorum. Şantiyeyi sen gör."
     },
     {
-      "id": "akbaba-1",
-      "sender": "Akbaba",
+      "id": "baykus-1",
+      "sender": "Baykuş",
       "at": "01:20",
       "requiresClueId": "clue_cracked_column",
       "text": "Kolon numunesi bende. Bu beton döküm günü çatlamaz. Karışım çürük."
     },
     {
-      "id": "akbaba-2",
-      "sender": "Akbaba",
+      "id": "baykus-2",
+      "sender": "Baykuş",
       "at": "01:22",
       "type": "photo",
       "requiresClueId": "clue_cracked_column",
       "text": "Kolon çatlağı, yakın plan. Sarı işaret 3."
     },
     {
-      "id": "hayalet-1",
-      "sender": "Hayalet",
+      "id": "golge-1",
+      "sender": "Gölge",
       "at": "01:28",
       "requiresClueId": "clue_suv_photo",
       "text": "Plaka 06 KZY 44. E-Sorgu'da PTS'ye yaz. Kule kamerası geceyi tutmuş."
     },
     {
-      "id": "hayalet-3",
-      "sender": "Hayalet",
+      "id": "golge-3",
+      "sender": "Gölge",
       "at": "01:31",
       "type": "voice",
       "requiresClueId": "clue_suv_photo",
       "text": "Ses kaydı: plaka okunuyor, 06 KZY 44. 12 sn."
     },
     {
-      "id": "hayalet-2",
-      "sender": "Hayalet",
+      "id": "golge-2",
+      "sender": "Gölge",
       "at": "01:36",
       "requiresClueId": "clue_bank_500k",
       "text": "Dekont Kuzey Hafriyat. Şirketi GBT'den geçir, yetkili kim bak."
     },
     {
-      "id": "behzat-2",
-      "sender": "Behzat",
+      "id": "ferit-2",
+      "sender": "Ferit",
       "at": "01:44",
       "requiresClueId": "clue_zafer_sms",
       "text": "Zafer 01:00'de yukarı çağırmış. Şefi sorguya al, la bebe."
     },
     {
-      "id": "behzat-3",
-      "sender": "Behzat",
+      "id": "ferit-3",
+      "sender": "Ferit",
       "at": "01:55",
       "requiresClueId": "clue_hts_tarik",
       "text": "Tarık'ın hattı şantiyede. İkisi de odada. Dosyayı kapat."
     },
     {
-      "id": "akbaba-3",
-      "sender": "Akbaba",
+      "id": "baykus-3",
+      "sender": "Baykuş",
       "at": "02:10",
       "requiresClueId": "clue_victim_phone",
       "text": "Ön otopsi: midede Diazem. Kahveye katılmış. Çocuk uykudan düşmemiş, uyutulup 14. kata taşınmış. E-Sorgu'ya otopsi yaz."
     },
     {
-      "id": "behzat-4",
-      "sender": "Behzat",
+      "id": "ferit-4",
+      "sender": "Ferit",
       "at": "02:20",
       "requiresClueId": "clue_bank_500k",
       "text": "Savcı Nilgün hâlâ kapatmak için arıyor. Tarık Bey hayırsever, deliliniz varsa masaya koyun, yoksa açığa alırım diyor. Elini çabuk tut."
@@ -318,36 +318,36 @@
       "text": "Kuzey Hafriyat'ın icrası ruhsata bağlı. Bina durursa Tarık batıyor. Beş yüz bin, bir ruhsatın yanında kâğıt para."
     },
     {
-      "id": "hayalet-4",
-      "sender": "Hayalet",
+      "id": "golge-4",
+      "sender": "Gölge",
       "at": "02:36",
       "requiresClueId": "clue_pts_06kzy44",
       "text": "K-03 kamerası 01:12 giriş, 01:55 çıkış. Arada 43 dakika şantiye içi. O sürede bir insan 14. kata çıkar, iner."
     },
     {
-      "id": "akbaba-4",
-      "sender": "Akbaba",
+      "id": "baykus-4",
+      "sender": "Baykuş",
       "at": "02:44",
       "requiresClueId": "clue_autopsy_report",
       "text": "Diazem ezilmiş tablet. Kahveye katılmış, yutulmuş. Uyku ilacı düşüren birinin ilacı değildir. Bunu E-Sorgu'da otopsi diye aç, tutanağa işle."
     },
     {
-      "id": "behzat-5",
-      "sender": "Behzat",
+      "id": "ferit-5",
+      "sender": "Ferit",
       "at": "02:55",
       "requiresClueId": "clue_zafer_gbt",
       "text": "Zafer'in sicili mühür bozma. Cezayı Tarık'ın avukatı erteletmiş. Bu gece ilk pisliği değil. İkisini de odaya alın."
     },
     {
-      "id": "behzat-6",
-      "sender": "Behzat",
+      "id": "ferit-6",
+      "sender": "Ferit",
       "at": "03:10",
       "requiresClueId": "clue_no_suicide",
       "text": "Zeynep'le tiyatro mesajını savcıya okudum. İntihar cümlesi kuran adam sabah arşivine 'seni seviyorum' yazmaz. Dosya kapanmayacak. Kanıtı masaya vur."
     },
     {
-      "id": "c1-hayalet-tanik",
-      "sender": "Hayalet",
+      "id": "c1-golge-tanik",
+      "sender": "Gölge",
       "at": "05:40",
       "requiresClueId": "clue_pts_06kzy44",
       "text": "Kapı kulübesinde nöbetçi var: Cemal Çelik. Tarık'ın şoförü Murat Kaya da izindeymiş. İkisini de E-Sorgu'ya yaz, la bebe."
@@ -513,7 +513,7 @@
               "requires": "clue_wit_guard",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Gözü kaydı."
+              "ferit": "Gözü kaydı."
             },
             {
               "text": "Defter 00:40'ta seni içeride yazıyor.",
@@ -521,7 +521,7 @@
               "requires": "clue_guard_log",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -535,7 +535,7 @@
               "requires": "clue_zafer_sms",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Bak nasıl yutkundu."
+              "ferit": "Bak nasıl yutkundu."
             },
             {
               "text": "Peki. Çayına dönelim.",
@@ -584,7 +584,7 @@
               "next": "pressure",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Sıkıştır."
+              "ferit": "Sıkıştır."
             },
             {
               "text": "Sakin ol. Devam et.",
@@ -621,7 +621,7 @@
             {
               "text": "Oradaydın. Kanıtı masaya koyuyorum.",
               "next": "pressure",
-              "behzat": "Kanıt Göster'e bas, konuşsun."
+              "ferit": "Kanıt Göster'e bas, konuşsun."
             },
             {
               "text": "Baştan alalım.",
@@ -646,7 +646,7 @@
               "next": "pipe",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "İşte şimdi konuşuyor."
+              "ferit": "İşte şimdi konuşuyor."
             },
             {
               "text": "Kanıt masaya.",
@@ -660,7 +660,7 @@
             {
               "text": "Bunu tutanağa geçir.",
               "next": "pressure",
-              "behzat": "SMS, rapor, kolon. Üçü de masada olsun."
+              "ferit": "SMS, rapor, kolon. Üçü de masada olsun."
             },
             {
               "text": "Baştan alalım.",
@@ -721,7 +721,7 @@
               "next": "log2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -791,7 +791,7 @@
               "requires": "clue_wit_driver",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Çenesi gerildi."
+              "ferit": "Çenesi gerildi."
             },
             {
               "text": "Korkuluğu bu gece kim kesti?",
@@ -799,7 +799,7 @@
               "requires": "clue_cut_rail",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -813,7 +813,7 @@
               "requires": "clue_bank_500k",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Yüzüne bak."
+              "ferit": "Yüzüne bak."
             },
             {
               "text": "Danışmanlık mı? Mühendise?",
@@ -882,7 +882,7 @@
             {
               "text": "Biz tutuyoruz.",
               "next": "start",
-              "behzat": "PTS ve HTS'yi masaya koy."
+              "ferit": "PTS ve HTS'yi masaya koy."
             }
           ]
         },
@@ -896,7 +896,7 @@
               "requires": "clue_hts_tarik",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "İşte bu."
+              "ferit": "İşte bu."
             },
             {
               "text": "Şoförün adı?",
@@ -951,7 +951,7 @@
             {
               "text": "Etme. Kanıt konuşur.",
               "next": "pressure",
-              "behzat": "Kanıt Göster. Hepsini sırayla."
+              "ferit": "Kanıt Göster. Hepsini sırayla."
             },
             {
               "text": "Baştan alalım.",
@@ -1039,7 +1039,7 @@
               "next": "rail2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -1061,17 +1061,17 @@
   ],
   "report": "T.C. ANKARA EMNİYET MÜDÜRLÜĞÜ\nDOSYA KAPANDI  ·  2026/06-412  ·  Kuledeki Sır\n\nMaktul Emre Karaca, 27, Vadi Kule şantiye sorumlusu. 18 Mart gecesi konteynerde kahvesine diazepam katılarak uyutulmuş, 14. kata taşınmış, kafasına demir boruyla vurulmuş ve düşmüş gibi bırakılmıştır. Ayakkabı tabanında 14. kat harcı yoktur.\n\nŞantiye şefi Zafer Yılmaz çağrı mesajını atmış, kahveye ilacı katmış, mühür bozma geçmişini Tarık Soylu'nun avukatları örtmüştür. Tarık Soylu, Kuzey Hafriyat üzerinden 500.000 TL sus payı göndermiş, maktul parayı iade taslağı yazmış ve bakanlığa götüreceği sahte C35 raporunu teslim edememiştir. 06 KZY 44 plakalı araç ve 0532 190 30 06 hattı 01:12–01:55 arasında şantiye hücresindedir.\n\nMotif: sulandırılmış betonun ortaya çıkması, ruhsatın ve icranın Tarık Soylu'nun üstüne yıkılması. Savcı Nilgün Erdem tutanağı imzaya almıştır. İki şüpheli nezarettedir.",
   "replies": {
-    "Behzat": [
+    "Ferit": [
       {
         "text": "Şantiyeye çıkıyorum.",
         "reply": "Acele et. İntihar tutanağına imza atma."
       },
       {
         "text": "Ekip yolda mı?",
-        "reply": "Akbaba numunede. Hayalet plakada."
+        "reply": "Baykuş numunede. Gölge plakada."
       }
     ],
-    "Akbaba": [
+    "Baykuş": [
       {
         "text": "Numune sonucu ne?",
         "reply": "C35 değil. Not telefonda, notlara bak."
@@ -1081,7 +1081,7 @@
         "reply": "Çatlak taze. Sarı işaret 3, dosyada."
       }
     ],
-    "Hayalet": [
+    "Gölge": [
       {
         "text": "Plakayı sorguladım.",
         "reply": "PTS geceyi tutuyor. Şirketi de geçir."

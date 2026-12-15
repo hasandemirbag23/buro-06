@@ -20,7 +20,7 @@ var table_clues: Array[String] = []
 var impact_nonce := 0
 var speaker := ""
 var line := ""
-var behzat_line := ""
+var ferit_line := ""
 var pending_clue_id := ""
 var queued_speaker := ""
 var queued_line := ""
@@ -67,7 +67,7 @@ func reset_case() -> void:
 	impact_nonce = 0
 	speaker = ""
 	line = ""
-	behzat_line = ""
+	ferit_line = ""
 	pending_clue_id = ""
 	queued_speaker = ""
 	queued_line = ""
@@ -109,7 +109,7 @@ func snapshot() -> Dictionary:
 		"table_clues": table_clues.duplicate(),
 		"speaker": speaker,
 		"line": line,
-		"behzat_line": behzat_line,
+		"ferit_line": ferit_line,
 		"incoming_call": incoming_call,
 		"esorgu_history": esorgu_history.duplicate(true),
 		"briefing_done": briefing_done,
@@ -139,7 +139,7 @@ func apply_snapshot(snap: Dictionary) -> void:
 	table_clues = _as_strings(snap.get("table_clues", []))
 	speaker = str(snap.get("speaker", ""))
 	line = str(snap.get("line", ""))
-	behzat_line = str(snap.get("behzat_line", ""))
+	ferit_line = str(snap.get("ferit_line", ""))
 	pending_clue_id = ""
 	queued_speaker = ""
 	queued_line = ""
@@ -248,14 +248,14 @@ func close_tablet() -> void:
 
 func answer_call() -> void:
 	incoming_call = false
-	notice = "Brifing Behzat'in masasında."
+	notice = "Brifing Ferit'in masasında."
 	scene_id = "office"
 	updated.emit()
 
 
 func decline_call() -> void:
 	incoming_call = false
-	notice = "Behzat ofiste. Masasına uğra."
+	notice = "Ferit ofiste. Masasına uğra."
 	updated.emit()
 
 
@@ -279,11 +279,11 @@ func dismiss_clue() -> void:
 
 ## Diyalog plakasını kapat (olay yerinde yürümeye başlarken).
 func clear_dialogue() -> void:
-	if speaker == "" and line == "" and behzat_line == "":
+	if speaker == "" and line == "" and ferit_line == "":
 		return
 	speaker = ""
 	line = ""
-	behzat_line = ""
+	ferit_line = ""
 	updated.emit()
 
 
@@ -308,7 +308,7 @@ func travel(next_scene: String) -> bool:
 	tablet_open = false
 	speaker = ""
 	line = ""
-	behzat_line = ""
+	ferit_line = ""
 	shot = "wide"
 	Cinematic.play("travel_" + next_scene)
 	updated.emit()
@@ -325,14 +325,14 @@ func read_files() -> void:
 
 
 func open_records() -> void:
-	speaker = "Hayalet"
+	speaker = "Gölge"
 	line = "Eski terminal. GBT, PTS ve HTS bu makinede."
 	open_tablet("esorgu")
 
 
 func brief() -> void:
 	briefing_done = true
-	speaker = "Başkomiser Behzat"
+	speaker = "Başkomiser Ferit Tunç"
 	line = Scenario.data.get("briefing", "")
 	updated.emit()
 
@@ -352,7 +352,7 @@ func inspect_hotspot(id: String) -> void:
 		queued_line = str(spot["text"])
 		speaker = ""
 		line = ""
-		behzat_line = ""
+		ferit_line = ""
 		_reveal(clue_id)
 	else:
 		speaker = spot["speaker"]
@@ -448,7 +448,7 @@ func select_suspect(id: String) -> void:
 	slam_clue_id = ""
 	speaker = person["character"]["name"]
 	line = Scenario.dialogue_node(id, dialogue_node[id]).get("text", person["lines"]["idle"])
-	behzat_line = ""
+	ferit_line = ""
 	Cinematic.clear_lie()
 	updated.emit()
 
@@ -498,7 +498,7 @@ func choose_option(index: int) -> void:
 	anims[suspect_id] = forced if forced != "" else Scenario.anim_for_stress(suspect_id, int(stress[suspect_id]), confessed[suspect_id])
 	speaker = Scenario.suspect(suspect_id)["character"]["name"]
 	line = node.get("text", "")
-	behzat_line = option.get("behzat", "")
+	ferit_line = option.get("ferit", "")
 	var lying := bool(node.get("lie", false))
 	if lying:
 		Cinematic.mark_lie(suspect_id)
@@ -549,7 +549,7 @@ func slam_evidence(clue_id: String) -> void:
 	slam_clue_id = clue_id
 	speaker = Scenario.suspect(suspect_id)["character"]["name"]
 	line = result["line"]
-	behzat_line = result["behzatLine"]
+	ferit_line = result["feritLine"]
 	shot = "closeup"
 	if result["confessed"]:
 		dialogue_node[suspect_id] = "confessed"

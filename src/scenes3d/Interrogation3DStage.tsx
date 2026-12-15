@@ -27,9 +27,9 @@ export function Interrogation3DStage() {
   const anim = useGameStore((state) => state.anim);
   const bpm = useGameStore((state) => state.bpm);
   const stress = useGameStore((state) => state.stress);
-  const cevdetAnim = useGameStore((state) => state.cevdetAnim);
+  const rizaAnim = useGameStore((state) => state.rizaAnim);
   const dialogue = useGameStore((state) => state.dialogue);
-  const cevdetLine = useGameStore((state) => state.cevdetLine);
+  const rizaLine = useGameStore((state) => state.rizaLine);
   const slamClueId = useGameStore((state) => state.slamClueId);
   const tableClueIds = useGameStore((state) => state.tableClueIds);
   const impactNonce = useGameStore((state) => state.impactNonce);
@@ -106,7 +106,7 @@ export function Interrogation3DStage() {
       ) : null}
       {camera === 'wide' ? (
         <View style={styles.wide}>
-          <CharacterAvatarRig config={CHARACTERS.cevdet} anim={cevdetAnim} size={78} label="Cevdet" />
+          <CharacterAvatarRig config={CHARACTERS.riza} anim={rizaAnim} size={78} label="Rıza" />
           <View style={styles.center}>
             {suspect ? (
               <CharacterAvatarRig
@@ -135,7 +135,7 @@ export function Interrogation3DStage() {
       ) : null}
       <View style={styles.lines}>
         <DialogueBar line={dialogue} />
-        {cevdetLine ? <DialogueBar line={{ speaker: 'Başkomiser Cevdet', text: cevdetLine }} /> : null}
+        {rizaLine ? <DialogueBar line={{ speaker: 'Başkomiser Rıza', text: rizaLine }} /> : null}
       </View>
     </Animated.View>
   );

@@ -1,6 +1,6 @@
 extends Node3D
 ## Kafa önizleme (rig yok): /tmp/head_<id>_<front|q|side>.png
-## godot --path . --resolution 700x700 res://tools/head_view.tscn -- behzat hayalet
+## godot --path . --resolution 700x700 res://tools/head_view.tscn -- ferit golge
 
 const Styler := preload("res://scenes/character_styler.gd")
 const MeshFactory := preload("res://scenes/mesh_factory.gd")

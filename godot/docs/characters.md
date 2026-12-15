@@ -15,9 +15,9 @@ Veri: `data/characters.json` · Rig: `scenes/character_rig.gd` · Poz katmanı: 
 
 | Karakter | Taban model (Quaternius CC0) | Tint / aksesuar | Aksiyonlar |
 |---|---|---|---|
-| Başkomiser Behzat | man_Casual2 | kahve deri-ceket tonu, kır saç, kirli sakal, kambur overlay, çay bardağı | Idle, Talking, Angry, DrinkingTea, Thinking |
-| Akbaba (Olay Yeri) | woman_Worker | lacivert tulum, beyaz yelek, mavi eldiven, kamera | Idle, Photographing, Inspecting, WritingReport |
-| Hayalet (İstihbarat) | man_Casual | haki kapüşon, koyu kot | Walking, Talking, LookingAround, Idle |
+| Başkomiser Ferit | man_Casual2 | kahve deri-ceket tonu, kır saç, kirli sakal, kambur overlay, çay bardağı | Idle, Talking, Angry, DrinkingTea, Thinking |
+| Baykuş (Olay Yeri) | woman_Worker | lacivert tulum, beyaz yelek, mavi eldiven, kamera | Idle, Photographing, Inspecting, WritingReport |
+| Gölge (İstihbarat) | man_Casual | haki kapüşon, koyu kot | Walking, Talking, LookingAround, Idle |
 | Savcı Nilgün Erdem | woman_Suit | siyah takım, dik duruş overlay | Talking, ReviewingDocuments, Angry, Thinking |
 | Tarık Soylu | man_Suit | lacivert takım, altın kravat/saat | Confident, Arrogant, Nervous, Sweat, Angry, Confession |
 
@@ -37,15 +37,15 @@ Klip eşlemesi: Idle→`Idle`, Talking→`Idle_Talking`, Walking→`Walk`, Inspe
 Ortak son ek (her prompta ekle):
 `stylized-realistic 3D game character, full body, T-pose, clean topology, PBR flat-color materials, 52 ARKit facial blend shapes, humanoid rig with Godot/Mixamo bone names, legs parented to hips, 1.85 m, Y-up, glTF binary export, neutral studio lighting, no background`
 
-### 1 — Başkomiser Behzat
+### 1 — Başkomiser Ferit
 `Turkish homicide chief detective, 48 years old, tired and hard face, deep nasolabial folds, grey-flecked stubble beard, messy salt-and-pepper hair, heavy eyelids, dark charcoal shirt with rolled sleeves under a worn brown leather jacket, dark trousers, scuffed black shoes, slightly hunched posture, stressed expression without a cigarette, small tea glass in left hand` + ortak son ek.
 Animasyonlar: Idle, Talking, Angry, DrinkingTea, Thinking.
 
-### 2 — Akbaba, Olay Yeri Uzmanı
+### 2 — Baykuş, Olay Yeri Uzmanı
 `female crime scene investigator, 37 years old, calm and focused face, very short dark hair, navy forensic coverall with white reflective vest, blue nitrile gloves, navy cap with "OLAY YERİ" text, DSLR camera on chest strap, evidence marker in hand, upright attentive stance` + ortak son ek.
 Animasyonlar: Photographing, Inspecting, WritingReport, Idle.
 
-### 3 — Hayalet, İstihbarat Ekip Üyesi
+### 3 — Gölge, İstihbarat Ekip Üyesi
 `male undercover intelligence officer, 34 years old, street-smart relaxed look, sharp observant eyes, short beard shadow, olive-khaki hoodie under a dark bomber jacket, dark denim, worn sneakers, hands in pockets, slight head turn as if scanning the street` + ortak son ek.
 Animasyonlar: Walking, Talking, LookingAround, Idle.
 

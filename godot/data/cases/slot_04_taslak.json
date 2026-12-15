@@ -11,14 +11,14 @@
   "pinHintClue": "clue_scene_note",
   "phoneClueId": "clue_phone",
   "contradiction": "clue_a|clue_b",
-  "briefing": "Behzat'in ilk cümlesi. Saat, yer, ilk bulgu, savcının baskısı.",
+  "briefing": "Ferit'in ilk cümlesi. Saat, yer, ilk bulgu, savcının baskısı.",
   "report": "Kapanış tutanağı: kim, nasıl, neden, hangi kanıt.",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Olay yerindeki ilk cümle."
   },
   "call": {
-    "from": "Başkomiser Behzat",
+    "from": "Başkomiser Ferit Tunç",
     "text": "Ofise gel."
   },
   "victim": {
@@ -57,9 +57,9 @@
   ],
   "importantClues": [],
   "replies": {
-    "Behzat": [],
-    "Akbaba": [],
-    "Hayalet": []
+    "Ferit": [],
+    "Baykuş": [],
+    "Gölge": []
   },
   "phoneItems": [],
   "suspects": [

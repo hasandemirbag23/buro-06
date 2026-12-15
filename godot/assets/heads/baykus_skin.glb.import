@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://eavjrhj4hhm6"
-path="res://.godot/imported/behzat_skin.glb-041ef1cd2f43ce05ad29ebbe4fc37e24.scn"
+uid="uid://k4c2wt1dhe8"
+path="res://.godot/imported/baykus_skin.glb-4fd39088f8ca1afa0deb3d8995d35f48.scn"
 
 [deps]
 
-source_file="res://assets/heads/behzat_skin.glb"
-dest_files=["res://.godot/imported/behzat_skin.glb-041ef1cd2f43ce05ad29ebbe4fc37e24.scn"]
+source_file="res://assets/heads/baykus_skin.glb"
+dest_files=["res://.godot/imported/baykus_skin.glb-4fd39088f8ca1afa0deb3d8995d35f48.scn"]
 
 [params]
 

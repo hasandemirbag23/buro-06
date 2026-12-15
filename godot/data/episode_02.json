@@ -11,10 +11,10 @@
   "phoneClueId": "clue_victim_phone",
   "contradiction": "clue_market_receipt|clue_burcu_sms",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Selin Aydın, 22, hukuk dördüncü sınıf, burslu. Ölüm gaz değil. Ense kökünde sivri, sert bir cisim. Bayıltılmış, sonra hortum kesilip ocak açılmış. Fail profesyonel değil. Dosyalar didik didik. Telefon yastığın altında, ekranı aramadan yanıp sönüyor. Vana sonuna kadar açık, hortum bıçakla düz kesilmiş, yırtık değil. Kapının altında katlanmış bir not var, almadan fotoğrafını çek."
   },
-  "briefing": "Saat 03:20. Cebeci, Öveç Sokak 14, kat 3, daire 8. İtfaiye kapıyı kırmasa apartman uçacakmış. İlk cümle hazırdı: kız tüpü açık unuttu, sızdı kaldı. Akbaba cesedi çevirince ense kökündeki yara çıktı. Gaz vanası kaza değil, hortum bıçakla kesilmiş. Ev arkadaşı Burcu kütüphanede diyor, alibi şimdilik tutuyor ama evde biri evrak aramış. Yatağın ucundaki telefonu al. Şifre duvardaki afişte. Bu işi hoca mı yaptırdı, asistan mı, telefon söyler. Ben savcıyı kapıda tutarım. İçeri maskeyle gir, gaz hâlâ duruyor. Mutfaktaki vanaya ve sokak kapısının altındaki nota ayrı bak. Hortum kendiliğinden yarılmaz, düz bıçak izi bırakır. Kapı altındaki kâğıt komşunun eli olabilir; saati yaz, silme. Ocak vanası tam açıksa bu bir kaza değil, sahne.",
+  "briefing": "Saat 03:20. Cebeci, Öveç Sokak 14, kat 3, daire 8. İtfaiye kapıyı kırmasa apartman uçacakmış. İlk cümle hazırdı: kız tüpü açık unuttu, sızdı kaldı. Baykuş cesedi çevirince ense kökündeki yara çıktı. Gaz vanası kaza değil, hortum bıçakla kesilmiş. Ev arkadaşı Burcu kütüphanede diyor, alibi şimdilik tutuyor ama evde biri evrak aramış. Yatağın ucundaki telefonu al. Şifre duvardaki afişte. Bu işi hoca mı yaptırdı, asistan mı, telefon söyler. Ben savcıyı kapıda tutarım. İçeri maskeyle gir, gaz hâlâ duruyor. Mutfaktaki vanaya ve sokak kapısının altındaki nota ayrı bak. Hortum kendiliğinden yarılmaz, düz bıçak izi bırakır. Kapı altındaki kâğıt komşunun eli olabilir; saati yaz, silme. Ocak vanası tam açıksa bu bir kaza değil, sahne.",
   "victim": {
     "name": "Selin Aydın",
     "age": 22,
@@ -26,8 +26,8 @@
     "clue_haldun_record"
   ],
   "call": {
-    "from": "Başkomiser Behzat",
-    "text": "Cebeci, Öveç Sokak. Öğrenci evinde gaz. İtfaiye kapıyı kırmış. Kaza diyorlar, Akbaba inanmıyor. Maskeni tak, içeri gir. Telefonu ve çöpü boş geçme. Vanayı ve kapı notunu atlama. Saat tutmuyorsa çocuk o saatte evde değildi."
+    "from": "Başkomiser Ferit Tunç",
+    "text": "Cebeci, Öveç Sokak. Öğrenci evinde gaz. İtfaiye kapıyı kırmış. Kaza diyorlar, Baykuş inanmıyor. Maskeni tak, içeri gir. Telefonu ve çöpü boş geçme. Vanayı ve kapı notunu atlama. Saat tutmuyorsa çocuk o saatte evde değildi."
   },
   "characters": {
     "player": {
@@ -37,22 +37,22 @@
       "accessory": "BADGE",
       "model": "POLICE"
     },
-    "behzat": {
-      "name": "Başkomiser Behzat",
+    "ferit": {
+      "name": "Başkomiser Ferit Tunç",
       "primary": "#6e2430",
       "secondary": "#2a2420",
       "accessory": "TEA_GLASS",
       "model": "POLICE"
     },
-    "akbaba": {
-      "name": "Akbaba",
+    "baykus": {
+      "name": "Baykuş",
       "primary": "#c4552a",
       "secondary": "#242424",
       "accessory": "CAMERA",
       "model": "FORENSIC"
     },
-    "hayalet": {
-      "name": "Hayalet",
+    "golge": {
+      "name": "Gölge",
       "primary": "#243044",
       "secondary": "#8a939c",
       "accessory": "BADGE",
@@ -78,7 +78,7 @@
       "id": "hotspot_phone",
       "title": "Yastığın altındaki telefon",
       "unlocksClueId": "clue_victim_phone",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Yastığın altında, gizlenmiş gibi. Ekran gelen aramayla yanıp sönüyor, kilit duruyor. Duvarda mezuniyet afişi: 24 Haziran, hukuk 2026. Dört hane orada. Telefonu poşete koy, afişi not et. Bu kız sabahı planlamış. Kokuyu raporla ama sebebi kokuya bağlama. Sebep ensedeki darbe."
     },
     {
@@ -92,21 +92,21 @@
       "id": "hotspot_column",
       "title": "Kesik doğalgaz hortumu",
       "unlocksClueId": "clue_cut_hose",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Ocağın arkasındaki esnek hortum. Kazaen çıkmamış. Kesik düz, enine, mutfak bıçağı. Uçta çapak yok, bir hareket. Vana sonuna kadar açık. Bu kız sızıp unutmadı. Hortum kesildi, oda doldu, kapı kilitlendi. Hortumu kriminal poşete al. Kesik raporun kendisi. Kokuyu raporla ama sebebi kokuya bağlama. Sebep ensedeki darbe."
     },
     {
       "id": "hotspot_suv",
       "title": "Market fişi ve viski",
       "unlocksClueId": "clue_market_receipt",
-      "speaker": "Başkomiser Behzat",
+      "speaker": "Başkomiser Ferit Tunç",
       "text": "Mutfak çöpünün dibi. Buruşmuş tekel fişi, bu gece 23:30. İki şişe lüks malt viski, bir cips. Burcu ifadesinde Selin'in ağzına içki koymadığını, alkol alerjisi olduğunu söyledi. Şişeler tezgâhta, yeni açılmış, bardak yok. Fişi torbaya koy. Bunu içen kim, alan kim, fiş söyler. Kokuyu raporla ama sebebi kokuya bağlama. Sebep ensedeki darbe."
     },
     {
       "id": "hotspot_stove",
       "title": "Ocak vanası",
       "unlocksClueId": "clue_stove_valve",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Ocak vanası sonuna kadar açık, plastik tapa yerinde değil, çekilmiş. Hortumun kesik ağzı düz, fiber dağılmamış: makas ya da maket bıçağı, patlama değil. Kesik ağızda parmak izi silinmiş, hortumun gövdesinde Selin'in izi duruyor. Yani hortumu o takmış, kesen başkası. Vanayı çeviren el sağ el, çünkü tırtıkların yağlı izi saat yönünün tersine tek harekette bitiyor. Vanayı poşete alma, yerinde fotoğrafla, hortumun kesik ucunu al. Bu sahne 'unuttu, gaz kaçtı' diye kapanmaz."
     },
     {
@@ -266,70 +266,70 @@
   ],
   "chat": [
     {
-      "id": "c2-behzat-1",
-      "sender": "Behzat",
+      "id": "c2-ferit-1",
+      "sender": "Ferit",
       "at": "03:25",
       "text": "Öveç Sokak 14. Gaz kokusu sokakta bile duruyor. İtfaiye kırmasa apartman giderdi. Kaza lafına kanma. Hortuma, çöpe, telefona bak."
     },
     {
-      "id": "c2-akbaba-1",
-      "sender": "Akbaba",
+      "id": "c2-baykus-1",
+      "sender": "Baykuş",
       "at": "03:40",
       "requiresClueId": "clue_cut_hose",
       "text": "Kesik düz. Mutfak bıçağı, tek hareket. Vana sonuna kadar. Bu unutulan bir ocak değil. Hortum raporu dosyada."
     },
     {
-      "id": "c2-akbaba-2",
-      "sender": "Akbaba",
+      "id": "c2-baykus-2",
+      "sender": "Baykuş",
       "at": "03:55",
       "requiresClueId": "clue_market_receipt",
       "text": "Viski şişelerinde sadece Burcu'nun parmak izi var. Burcu alkol almadığını söylüyor, Selin'in alerjisi var. Şişeler tezgâhta, bardak yok. Çelişki masaya konacak cinsten."
     },
     {
-      "id": "c2-hayalet-1",
-      "sender": "Hayalet",
+      "id": "c2-golge-1",
+      "sender": "Gölge",
       "at": "04:10",
       "requiresClueId": "clue_torn_petition",
       "text": "Dilekçedeki isim Prof. Dr. Haldun Erk. Dekan vekili. E-Sorgu'ya adını yaz. Aracı varsa plakası peşinden gelir."
     },
     {
-      "id": "c2-hayalet-2",
-      "sender": "Hayalet",
+      "id": "c2-golge-2",
+      "sender": "Gölge",
       "at": "04:28",
       "requiresClueId": "clue_haldun_record",
       "text": "Araştırdım. Haldun geçen hafta oğlu için Kuzey Kıbrıs'ta 1,5 milyon dolarlık villa kapatmış. Para temkinli. Asistanı Mert'in hesabına geçen ay özel araştırma fonu diye 400 bin yatmış. E-Sorgu'ya villa yaz."
     },
     {
-      "id": "c2-behzat-2",
-      "sender": "Behzat",
+      "id": "c2-ferit-2",
+      "sender": "Ferit",
       "at": "04:40",
       "requiresClueId": "clue_mert_sms",
       "text": "Mert ölümden 22 dakika önce kapıdayım demiş. Hoca barışmak istiyormuş. Bu bir barış ziyareti değil. Asistanı odaya al."
     },
     {
-      "id": "c2-hayalet-3",
-      "sender": "Hayalet",
+      "id": "c2-golge-3",
+      "sender": "Gölge",
       "at": "04:52",
       "requiresClueId": "clue_pts_asistan",
       "text": "06 HL 880, 23:15'ten 00:05'e kadar sokağın köşesinde. Kamerada inen kişi Mert. Hoca direksiyonda görünmüyor. Görünmemesi, emri vermediği anlamına gelmez."
     },
     {
-      "id": "c2-akbaba-3",
-      "sender": "Akbaba",
+      "id": "c2-baykus-3",
+      "sender": "Baykuş",
       "at": "05:05",
       "requiresClueId": "clue_victim_phone",
       "text": "Ense kökü. Sivri, sert, demir çubuk hizası. Gaz ciğerde var ama ölüm darbeyle. Önce bayıltmış, sonra odayı doldurmuş."
     },
     {
-      "id": "c2-behzat-3",
-      "sender": "Behzat",
+      "id": "c2-ferit-3",
+      "sender": "Ferit",
       "at": "05:20",
       "requiresClueId": "clue_burcu_sms",
       "text": "Burcu'ya yarın rektörlüğe veriyorum demiş. Adalet okuyorsak bunun için demiş. Bu cümleyi kuran kız gazı açık unutmaz. Savcı kaza diye kapatamasın diye bunu da okusun."
     },
     {
-      "id": "c2-hayalet-tanik",
-      "sender": "Hayalet",
+      "id": "c2-golge-tanik",
+      "sender": "Gölge",
       "at": "05:10",
       "requiresClueId": "clue_pts_asistan",
       "text": "Apartmanda kapıcı Şükrü Doğan, altındaki komşu Ayten Hanım, fakültede dekanlık sekreteri Gülay Hanım var. Üçünü E-Sorgu'ya yaz."
@@ -371,7 +371,7 @@
         "kibris"
       ],
       "title": "MALİ — villa ve fon",
-      "body": "Haldun Erk, oğlu Kerem Erk adına.\nKuzey Kıbrıs, Girne, villa tapusu.\nBedel: 1.500.000 ABD doları.\nÖdeme: üç parça, yurt dışı hesap, son parça geçen hafta.\nKaynak: üniversite maaşıyla uyuşmuyor.\n\nMert Aksoy hesabı:\nGeçen ay, Haldun Erk'in proje kaleminden\n+400.000 TL\nAçıklama: özel araştırma fonu\nProje kodu rektörlükte yok. Kalem uydurma.\n\nHayalet notu: para temiz görünüyor ama Mert'in hesabından geçiyor, hocanın izi silinmiş.",
+      "body": "Haldun Erk, oğlu Kerem Erk adına.\nKuzey Kıbrıs, Girne, villa tapusu.\nBedel: 1.500.000 ABD doları.\nÖdeme: üç parça, yurt dışı hesap, son parça geçen hafta.\nKaynak: üniversite maaşıyla uyuşmuyor.\n\nMert Aksoy hesabı:\nGeçen ay, Haldun Erk'in proje kaleminden\n+400.000 TL\nAçıklama: özel araştırma fonu\nProje kodu rektörlükte yok. Kalem uydurma.\n\nGölge notu: para temiz görünüyor ama Mert'in hesabından geçiyor, hocanın izi silinmiş.",
       "unlocksClueId": "clue_merti_money"
     },
     {
@@ -483,7 +483,7 @@
               "requires": "clue_wit_komsu",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Yutkundu."
+              "ferit": "Yutkundu."
             },
             {
               "text": "Kapıcı seni 23:20'de içeri girerken gördü.",
@@ -491,7 +491,7 @@
               "requires": "clue_wit_kapici",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Gözü kapıya kaydı."
+              "ferit": "Gözü kapıya kaydı."
             },
             {
               "text": "Not 23:40'ta dosyayla çıktığını yazıyor.",
@@ -499,7 +499,7 @@
               "requires": "clue_door_note",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -513,7 +513,7 @@
               "requires": "clue_pts_asistan",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Yutkundu. Bacak bacak üstüne attı."
+              "ferit": "Yutkundu. Bacak bacak üstüne attı."
             },
             {
               "text": "Peki. Makalene dönelim.",
@@ -552,7 +552,7 @@
               "next": "note2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -586,7 +586,7 @@
               "requires": "clue_exam_leak_audio",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Yüzü gitti."
+              "ferit": "Yüzü gitti."
             },
             {
               "text": "Hortum kendi kendine kesilmedi.",
@@ -623,7 +623,7 @@
               "requires": "clue_market_receipt",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "İşte tuzak bu."
+              "ferit": "İşte tuzak bu."
             },
             {
               "text": "Geri.",
@@ -640,7 +640,7 @@
               "next": "pressure",
               "stress": 15,
               "anim": "ANGRY_SLAM",
-              "behzat": "Masaya vur. Fiş, hortum, kayıt."
+              "ferit": "Masaya vur. Fiş, hortum, kayıt."
             },
             {
               "text": "Baştan alalım.",
@@ -673,7 +673,7 @@
               "text": "Roman değil. Selin o fonun kaynağını rektörlüğe götürecekti.",
               "next": "pressure",
               "stress": 10,
-              "behzat": "Kayıt ve dilekçe yanında dursun."
+              "ferit": "Kayıt ve dilekçe yanında dursun."
             },
             {
               "text": "Baştan.",
@@ -687,7 +687,7 @@
             {
               "text": "Kanıt konuşur. Sıra sende değil.",
               "next": "pressure",
-              "behzat": "PTS, kayıt, hortum, fiş. Üçü yeter, dördü kilit."
+              "ferit": "PTS, kayıt, hortum, fiş. Üçü yeter, dördü kilit."
             },
             {
               "text": "En başa.",
@@ -742,7 +742,7 @@
               "text": "Bıçak mı dedim? Sen söyledin.",
               "next": "pressure",
               "stress": 10,
-              "behzat": "Kendini ele verdi."
+              "ferit": "Kendini ele verdi."
             },
             {
               "text": "Geri dön.",
@@ -806,7 +806,7 @@
               "requires": "clue_wit_sekreter",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Gülümsemesi kaydı."
+              "ferit": "Gülümsemesi kaydı."
             },
             {
               "text": "Hortumu senin maket bıçağın keser.",
@@ -814,7 +814,7 @@
               "requires": "clue_stove_valve",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -828,7 +828,7 @@
               "requires": "clue_exam_leak_audio",
               "stress": 10,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Sesi alçaldı. Kayıt vurdu."
+              "ferit": "Sesi alçaldı. Kayıt vurdu."
             },
             {
               "text": "Disiplin kurulu neden Selin'in dosyasını açmadı?",
@@ -868,7 +868,7 @@
               "requires": "clue_haldun_office_photo",
               "stress": 10,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Gülümsemesi gitti."
+              "ferit": "Gülümsemesi gitti."
             },
             {
               "text": "Geri dön.",
@@ -901,7 +901,7 @@
               "text": "Selin bunu rektörlüğe götürecekti. Sen biliyordun.",
               "next": "pressure",
               "stress": 10,
-              "behzat": "Kayıt, dilekçe, albüm, fon. Dördü bir arada."
+              "ferit": "Kayıt, dilekçe, albüm, fon. Dördü bir arada."
             }
           ]
         },
@@ -926,7 +926,7 @@
             {
               "text": "Kanıt konuşur. Sıra sende değil.",
               "next": "pressure",
-              "behzat": "Kayıt, dilekçe, albüm, fon. Dördü kilit."
+              "ferit": "Kayıt, dilekçe, albüm, fon. Dördü kilit."
             },
             {
               "text": "En başa.",
@@ -982,7 +982,7 @@
               "next": "valve2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -1004,17 +1004,17 @@
   ],
   "report": "T.C. ANKARA EMNİYET MÜDÜRLÜĞÜ\nDOSYA KAPANDI  ·  2026/06-413  ·  Cebeci'de Son Sınav\n\nMaktul Selin Aydın, 22, hukuk dördüncü sınıf. Öveç Sokak 14, daire 8. Ense köküne demir çubukla vurulmuş, doğalgaz hortumu kesilerek oda doldurulmuş, viski şişeleri sızma süsü için tezgâha bırakılmıştır.\n\nAsistan Mert Aksoy itiraf etti. Çağrıyı o yazdı, kapıdan o girdi, hortumu o kesti. Araç 06 HL 880 ve hattı 23:15–00:05 arasında sokağın bazındadır. Polisteki fakülte alibisi yalandır.\n\nProf. Dr. Haldun Erk, dekanlık odasında gözaltına alındı ve ifadesinde \"Ben vur demedim, susturun dedim\" dedi. Ses kaydı, yırtık disiplin dilekçesi, Kıbrıs villası ve Mert'in hesabındaki 400 bin liralık uydurma fon, soru satışı ve taciz zincirini gösteriyor. Selin flaş belleği rektörlüğe götüremedi.\n\nUnvan notu: akademik çetelerin kabusu.\nİki isim nezarettedir. Dosya kapanmıştır.",
   "replies": {
-    "Behzat": [
+    "Ferit": [
       {
         "text": "Hortum kesik mi?",
         "reply": "Kesik, enine. Kaza değil. Çöpü de boş geçme."
       },
       {
         "text": "Ekip yolda mı?",
-        "reply": "Akbaba hortumda. Hayalet Audi'nin plakasında."
+        "reply": "Baykuş hortumda. Gölge Audi'nin plakasında."
       }
     ],
-    "Akbaba": [
+    "Baykuş": [
       {
         "text": "Hortumdan ne çıktı?",
         "reply": "Düz kesik, kaza lafı çöker. Dilekçe masada, yırtık."
@@ -1024,7 +1024,7 @@
         "reply": "Yastığın altındaydı. Ekran sönmeden mesajlara bak."
       }
     ],
-    "Hayalet": [
+    "Gölge": [
       {
         "text": "Plakayı sorguladım.",
         "reply": "06 HL 880 hocanın Audi'si. Yetkili sürücü asistan Mert."

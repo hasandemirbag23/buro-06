@@ -11,10 +11,10 @@
   "phoneClueId": "clue_hidden_phone",
   "contradiction": "clue_vip_card|clue_idris_threat",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Gonca Demir, sahnede Sevda. 31 yaş. Şakağından tek el, 9mm, uzaktan. Küpe kulağında, nakit çantada. Gasp değil. Torpido altında ikinci bir telefon, şifreli. Sağ arka tekerde boş kovan ve kopmuş mor bir takma tırnak. Tırnak onda durmuyormuş gibi duruyor. Aynada rujla dört hane var, ters yazılmış gibi duruyor. Vestiyerde tek fiş, iki askı izi. Fişi al, aynayı silme."
   },
-  "briefing": "Saat 02:45. Maltepe, pavyonlar sokağı, Geceler Gazinosu'nun arka otoparkı. Alman plakalı sedan, sol kapı açık, direksiyonda Sevda. Akbaba gasp dedi, ben inanmadım: para duruyor, pırlanta küpe duruyor. Biri çantada defter aramış. İdris 'benim mekânımda kan akmaz' diye havlıyor ama kız elinde muhasebe defteriyle geziyormuş, devlete kafa tutan adamların ipliğini pazara çıkaracakmış. Gizli telefonu al. Şifre kulis aynasında. Bu işin altından kasa ve rüşvet çıkmazsa ben de şaşarım. Çay bende, sokak sende. Kulisteki aynaya ve vestiyer askısına bak. Rujla yazılan numara şifre olabilir ama ayna yalan da söyler; yazının yönüne bak, ayna ters yazar. Vestiyer fişi iki palto diyorsa biri sahneden çıkmamış, arabada kalmıştır.",
+  "briefing": "Saat 02:45. Maltepe, pavyonlar sokağı, Geceler Gazinosu'nun arka otoparkı. Alman plakalı sedan, sol kapı açık, direksiyonda Sevda. Baykuş gasp dedi, ben inanmadım: para duruyor, pırlanta küpe duruyor. Biri çantada defter aramış. İdris 'benim mekânımda kan akmaz' diye havlıyor ama kız elinde muhasebe defteriyle geziyormuş, devlete kafa tutan adamların ipliğini pazara çıkaracakmış. Gizli telefonu al. Şifre kulis aynasında. Bu işin altından kasa ve rüşvet çıkmazsa ben de şaşarım. Çay bende, sokak sende. Kulisteki aynaya ve vestiyer askısına bak. Rujla yazılan numara şifre olabilir ama ayna yalan da söyler; yazının yönüne bak, ayna ters yazar. Vestiyer fişi iki palto diyorsa biri sahneden çıkmamış, arabada kalmıştır.",
   "victim": {
     "name": "Gonca Demir",
     "age": 31,
@@ -26,7 +26,7 @@
     "clue_kuyumcu_receipt"
   ],
   "call": {
-    "from": "Başkomiser Behzat",
+    "from": "Başkomiser Ferit Tunç",
     "text": "Maltepe'ye in. Pavyonun arkasında solist vurulmuş. Gasp diyorlar, küpe duruyor. Gizli telefonu ve çantayı boş geçme. İdris kapıda havlıyor, sen içeri bak. Ayna ve vestiyer fişi. İkisi de saati tutmazsa İdris'in 'ben erkenden çıktım'ı düşer."
   },
   "characters": {
@@ -37,22 +37,22 @@
       "accessory": "BADGE",
       "model": "POLICE"
     },
-    "behzat": {
-      "name": "Başkomiser Behzat",
+    "ferit": {
+      "name": "Başkomiser Ferit Tunç",
       "primary": "#6e2430",
       "secondary": "#2a2420",
       "accessory": "TEA_GLASS",
       "model": "POLICE"
     },
-    "akbaba": {
-      "name": "Akbaba",
+    "baykus": {
+      "name": "Baykuş",
       "primary": "#c4552a",
       "secondary": "#242424",
       "accessory": "CAMERA",
       "model": "FORENSIC"
     },
-    "hayalet": {
-      "name": "Hayalet",
+    "golge": {
+      "name": "Gölge",
       "primary": "#243044",
       "secondary": "#8a939c",
       "accessory": "BADGE",
@@ -78,28 +78,28 @@
       "id": "hotspot_phone",
       "title": "Torpido altı, gizli telefon",
       "unlocksClueId": "clue_hidden_phone",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Torpido gözünün altında ikinci bir panel. Vida gevşek, parmak izi silinmeye çalışılmış, ortası kalmış. Arkada tuşlu akıllı telefon, ekran kilitli, batarya sıcak. Bu gece açılmış. Asıl telefon çantada değil. Bunu poşete koy. Şifre dört hane. Çantadaki kulis fotoğrafına bakmadan deneme. Işık kırmızı diye acele etme. Kırmızı ışık kanı siyaha çeker, yarayı olduğundan derin gösterir."
     },
     {
       "id": "hotspot_column",
       "title": "Kovan ve mor tırnak",
       "unlocksClueId": "clue_bullet_and_nail",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Sağ arka tekerin dibi, çamur. 9mm boş kovan, atış araçtan değil, araçtan bir adım geriden. Yanında mor akrilik takma tırnak, kökünden kopmuş. İç yüzde deri kalıntısı var. Maktulün ellerindeki tırnaklar duruyor, bu eksik değil, başkasından kopmuş. İkisi de torbaya. Işık kırmızı diye acele etme. Kırmızı ışık kanı siyaha çeker, yarayı olduğundan derin gösterir."
     },
     {
       "id": "hotspot_desk",
       "title": "Arka koltuk, çanta",
       "unlocksClueId": "clue_vip_card",
-      "speaker": "Başkomiser Behzat",
+      "speaker": "Başkomiser Ferit Tunç",
       "text": "Lüks çanta, pudra ve ruj dökülmüş, fermuar yarı zorlanmış. İçinde 12.400 TL nakit, sayılmış, eksilmemiş. Pırlanta küpe kulakta. Gasp bu tabloyu bozardı. VIP kart: Geceler Gazinosu, kulis anahtarı aynı halkada. Kartın arasında kulis aynasının fotoğrafı. Aynanın köşesinde rujla 06-71 yazıyor. Ankara ve Kırıkkale. Bunu şifre diye yaz. Işık kırmızı diye acele etme. Kırmızı ışık kanı siyaha çeker, yarayı olduğundan derin gösterir."
     },
     {
       "id": "hotspot_mirror",
       "title": "Kulis aynası",
       "unlocksClueId": "clue_mirror_note",
-      "speaker": "Akbaba",
+      "speaker": "Baykuş",
       "text": "Kulis aynasının sol altı. Ruj, koyu kırmızı, Sevda'nın ruju değil; onunki mat, bu yağlı. Yazı aynadan bakınca 06-71, camın üstünden bakınca 17-90. Yani yazan kişi aynaya bakarak yazmış, seyirciye değil. Harfler titriyor, son rakam tekrar basılmış. Aynanın çerçevesinde tek bir takma tırnak izi, mor oje, sahnedeki tırnakla aynı lot. Camı silme. Ruju kazı, çerçevesi tozunu al. Bu numara telefon şifresi olabilir, kulüp kasasının değil."
     },
     {
@@ -234,56 +234,56 @@
   ],
   "chat": [
     {
-      "id": "p-behzat-1",
-      "sender": "Behzat",
+      "id": "p-ferit-1",
+      "sender": "Ferit",
       "at": "02:50",
       "text": "Maltepe, Geceler'in arkası. Sevda direksiyonda. Para duruyor, küpe duruyor. Gasp cümlesini yutma. Telefonu ve çantayı aç."
     },
     {
-      "id": "p-akbaba-1",
-      "sender": "Akbaba",
+      "id": "p-baykus-1",
+      "sender": "Baykuş",
       "at": "03:05",
       "requiresClueId": "clue_bullet_and_nail",
       "text": "Kovan 9mm, atış geriden. Mor tırnak kopmuş, maktulün elleri tam. İçinde deri var. E-Sorgu'ya dna yaz, kiminle kapışmış bakalım."
     },
     {
-      "id": "p-hayalet-1",
-      "sender": "Hayalet",
+      "id": "p-golge-1",
+      "sender": "Gölge",
       "at": "03:20",
       "requiresClueId": "clue_abi_call",
       "text": "0533 606 00 11. Rehberde Abi Kasa. Bunu olduğu gibi E-Sorgu'ya yaz. Pavyon kasası gece yarısı isim kullanmaz."
     },
     {
-      "id": "p-akbaba-2",
-      "sender": "Akbaba",
+      "id": "p-baykus-2",
+      "sender": "Baykuş",
       "at": "03:40",
       "requiresClueId": "clue_dna_match",
       "text": "DNA bitti. Tırnak Ceren'in. Solist yardımcısı, Sevda'nın baş rakibi. Arbede yaşamışlar. Tırnak onda kopmuş, kovan başkasının. İkisini aynı adama bağlama, ama aynı geceye bağla."
     },
     {
-      "id": "p-behzat-2",
-      "sender": "Behzat",
+      "id": "p-ferit-2",
+      "sender": "Ferit",
       "at": "03:55",
       "requiresClueId": "clue_idris_threat",
       "text": "İdris defteri bu gece istiyor, sesin çıkmaz diyor. Kız da defteri emniyete götüreceğini yazmış. Bu bir sahne kavgası değil. Kasayı odaya al."
     },
     {
-      "id": "p-hayalet-2",
-      "sender": "Hayalet",
+      "id": "p-golge-2",
+      "sender": "Gölge",
       "at": "04:10",
       "requiresClueId": "clue_kuyumcu_receipt",
       "text": "Kolye Sevda'nın. 03:30'da, yani kurşundan sonra, Nevzat satmış. Ölüden hızla çıkan adam defteri arıyordur, altını cebe atandır."
     },
     {
-      "id": "p-behzat-3",
-      "sender": "Behzat",
+      "id": "p-ferit-3",
+      "sender": "Ferit",
       "at": "04:25",
       "requiresClueId": "clue_blackmail_ledger",
       "text": "Defterde Müdür Kemal, müteahhit Arif, örtülen bir adam. Savcı bu sayfayı görünce kaza diye kapatamaz. İdris'i de Nevzat'ı da sandalyeye oturt."
     },
     {
-      "id": "c3-hayalet-tanik",
-      "sender": "Hayalet",
+      "id": "c3-golge-tanik",
+      "sender": "Gölge",
       "at": "04:30",
       "requiresClueId": "clue_hidden_phone",
       "text": "Kapıda Yusuf Demir, barda Selim Aktaş, kuyumcuda Mehmet Usta. Üçü de bir şey görmüş. E-Sorgu'ya isimleri yaz."
@@ -413,7 +413,7 @@
               "requires": "clue_wit_kuyumcu",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Yüzü kireç gibi."
+              "ferit": "Yüzü kireç gibi."
             },
             {
               "text": "Kapı görevlisi seni 02:44'te otoparka inerken gördü.",
@@ -421,7 +421,7 @@
               "requires": "clue_wit_kapi",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Elleri titredi."
+              "ferit": "Elleri titredi."
             },
             {
               "text": "Fiş iki palto diyor. İkincisi sende.",
@@ -429,7 +429,7 @@
               "requires": "clue_cloak_ticket",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -443,7 +443,7 @@
               "requires": "clue_kuyumcu_receipt",
               "stress": 15,
               "anim": "NERVOUS_SWEAT",
-              "behzat": "Rengi gitti."
+              "ferit": "Rengi gitti."
             },
             {
               "text": "Peki. Evine dönelim.",
@@ -493,7 +493,7 @@
             {
               "text": "Tutanağa geçiyor. Kolye fişi duruyor.",
               "next": "pressure",
-              "behzat": "Bir vuruş yeter. Fişi masaya indir."
+              "ferit": "Bir vuruş yeter. Fişi masaya indir."
             },
             {
               "text": "Baştan.",
@@ -561,7 +561,7 @@
               "text": "Bu gece kimin kanı bulaştı?",
               "next": "pressure",
               "stress": 10,
-              "behzat": "Gözünü kaçırdı."
+              "ferit": "Gözünü kaçırdı."
             },
             {
               "text": "Geri.",
@@ -578,7 +578,7 @@
               "next": "cloak2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -646,7 +646,7 @@
               "requires": "clue_wit_barmen",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Sırıtış gitti."
+              "ferit": "Sırıtış gitti."
             },
             {
               "text": "Aynadaki numara senin şifren.",
@@ -654,7 +654,7 @@
               "requires": "clue_mirror_note",
               "stress": 12,
               "anim": "DEFENSIVE",
-              "behzat": "Durdu."
+              "ferit": "Durdu."
             }
           ]
         },
@@ -668,7 +668,7 @@
               "requires": "clue_idris_threat",
               "stress": 15,
               "anim": "DEFENSIVE",
-              "behzat": "Sırıtış durdu."
+              "ferit": "Sırıtış durdu."
             },
             {
               "text": "Kız seni emniyete verecekti. Neden korktun?",
@@ -729,7 +729,7 @@
               "next": "nevzat",
               "requires": "clue_kuyumcu_receipt",
               "stress": 10,
-              "behzat": "İkisi bir arada dursun."
+              "ferit": "İkisi bir arada dursun."
             },
             {
               "text": "Kanıt kalsın.",
@@ -759,7 +759,7 @@
             {
               "text": "Şarkı bitti. Kanıt sırayla.",
               "next": "pressure",
-              "behzat": "Tehdit, defter, tırnak. Üçü de masada."
+              "ferit": "Tehdit, defter, tırnak. Üçü de masada."
             },
             {
               "text": "En başa.",
@@ -784,7 +784,7 @@
               "text": "Çantayı al dedin. Hesap defteri çantada mıydı?",
               "next": "pressure",
               "stress": 10,
-              "behzat": "Kendini ele verdi."
+              "ferit": "Kendini ele verdi."
             },
             {
               "text": "Geri.",
@@ -832,7 +832,7 @@
               "next": "mirror2",
               "stress": 18,
               "anim": "ANGRY",
-              "behzat": "Sesi kısıldı."
+              "ferit": "Sesi kısıldı."
             },
             {
               "text": "Geri dön",
@@ -854,17 +854,17 @@
   ],
   "report": "T.C. ANKARA EMNİYET MÜDÜRLÜĞÜ\nDOSYA KAPANDI  ·  2026/06-414  ·  Pavyonda Hesap Gecesi\n\nMaktul Gonca Demir, sahnede Sevda, 31, Geceler Gazinosu başsolisti. Maltepe arka otoparkta, aracının içinde, şakağından 9mm ile vurulmuştur. Çantada 12.400 TL durmaktadır. Gasp değildir.\n\nMuhasebeci Nevzat Şahin, ölümden sonra çantayı karıştırmış, Sevda'nın inci kolyesini 03:30'da 85.000 TL'ye bozdurmuştur. Emrin İdris'ten geldiğini söylemiştir.\n\nPavyon sahibi İdris, kara defter emniyete gitmesin diye kurşun emrini vermiştir. Defterde Müdür Kemal'e aylık rüşvet, müteahhit Arif'in sahte faturaları ve örtülen bir adam vardır. Mor tırnak, solist yardımcısı Ceren'in arbedesine aittir. Kurşun o arbededen sonra gelmiştir.\n\nUnvan notu: Ankara gecelerinin korkulu rüyası.\nİdris ve Nevzat tutukludur. Kasa dağılmıştır.",
   "replies": {
-    "Behzat": [
+    "Ferit": [
       {
         "text": "Maltepe'ye iniyorum.",
         "reply": "Para duruyor, küpe duruyor. Gasp lafına kanma."
       },
       {
         "text": "Ekip yolda mı?",
-        "reply": "Akbaba arabada. Hayalet 'Abi (Kasa)' hattında."
+        "reply": "Baykuş arabada. Gölge 'Abi (Kasa)' hattında."
       }
     ],
-    "Akbaba": [
+    "Baykuş": [
       {
         "text": "Kovan ne diyor?",
         "reply": "9mm, araç dışından atış. Tırnak mor, DNA'ya gidiyor."
@@ -874,7 +874,7 @@
         "reply": "Torpido altı panel. PIN kulisteki aynada: 06-71."
       }
     ],
-    "Hayalet": [
+    "Gölge": [
       {
         "text": "0533 606 00 11?",
         "reply": "Nevzat Şahin. Pavyonun kasası, 'Abi' o."

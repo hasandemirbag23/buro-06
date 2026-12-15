@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://d1oqvqseg22ay"
-path="res://.godot/imported/akbaba.glb-bdd241716a7b6ea236a63c3a85162ea7.scn"
+uid="uid://dogfplj6u7fv0"
+path="res://.godot/imported/ferit.glb-582590bc971225283fdf904655add751.scn"
 
 [deps]
 
-source_file="res://assets/generated/characters/akbaba/akbaba.glb"
-dest_files=["res://.godot/imported/akbaba.glb-bdd241716a7b6ea236a63c3a85162ea7.scn"]
+source_file="res://assets/generated/characters/ferit/ferit.glb"
+dest_files=["res://.godot/imported/ferit.glb-582590bc971225283fdf904655add751.scn"]
 
 [params]
 
@@ -19,7 +19,7 @@ nodes/root_script=null
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
-nodes/root_scale=1.76
+nodes/root_scale=1.8
 nodes/import_as_skeleton_bones=false
 nodes/use_name_suffixes=true
 nodes/use_node_type_suffixes=true
@@ -41,8 +41,8 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "nodes": {
-"PATH:Armature/Skeleton3D": {
-"retarget/bone_map": Resource("res://assets/anim/bonemap_tripo.tres"),
+"PATH:Node/node_0/RootNode/Armature/Skeleton3D": {
+"retarget/bone_map": Resource("res://assets/anim/bonemap_mixamo.tres"),
 "retarget/bone_renamer/rename_bones": true,
 "retarget/bone_renamer/unique_node/make_unique": true,
 "retarget/bone_renamer/unique_node/skeleton_name": "GeneralSkeleton",

@@ -1,5 +1,5 @@
 {
-  "_doc": "Behzat Ç. evreninden esinlenen karakter tasarım şablonu. Şablon kuralları: (1) yorgun, yaşanmış yüzler; (2) az renk, koyu/toprak tonları, her karakterin tek imza detayı; (3) simetrik değil: her yüzde bir asimetri; (4) kıyafet 'aynı gömlekten 5 tane' mantığı. Alanlar headgen.py ve scenes/character_styler.gd tarafından okunur. Ölçüler metre, baş merkezi kafatası merkezidir.",
+  "_doc": "Karakter tasarım şablonu: Ankara'da geçen, yorgun ve gerçekçi bir polisiye havası. Şablon kuralları: (1) yorgun, yaşanmış yüzler; (2) az renk, koyu/toprak tonları, her karakterin tek imza detayı; (3) simetrik değil: her yüzde bir asimetri; (4) kıyafet 'aynı gömlekten 5 tane' mantığı. Alanlar headgen.py ve scenes/character_styler.gd tarafından okunur. Ölçüler metre, baş merkezi kafatası merkezidir.",
   "_rules": {
     "palette": [
       "#1b1a18 mürekkep siyahı",
@@ -9,8 +9,8 @@
       "#c6a15b eski altın"
     ],
     "light": "tek sert sarı anahtar ışık + soğuk mavi kontur; sigara dumanı, yağmur",
-    "signature": "Behzat: deri ceket + sigara + kırçıl sakal; Hayalet: aynı renk gömlekler + kara sakal; Akbaba: telsiz + kısa saç + lacivert tulum; Komiser (oyuncu): geniş alt çene, genç ten, açık bakış",
-    "originality": "Karakterler Behzat Ç. evreninden yalnız ruh hali olarak esinlenir; yüz, kostüm ve imza detaylar özgündür."
+    "signature": "Ferit: deri ceket + sigara + kırçıl sakal; Gölge: aynı renk gömlekler + kara sakal; Baykuş: telsiz + kısa saç + lacivert tulum; Komiser (oyuncu): geniş alt çene, genç ten, açık bakış",
+    "originality": "Karakterler özgündür; yüz, kostüm ve imza detaylar bu projeye özel tasarlanır."
   },
   "default": {
     "skin": "#c39a7a",
@@ -81,9 +81,9 @@
     }
   },
   "characters": {
-    "behzat": {
+    "ferit": {
       "_ref": "Özgün yüz, 47 yaş. Geniş ağır erkek yüzü, belirgin alın, şakak açıklığı, hafif yanak sarkması, koyu kahverengi göz, kırçıl dağınık saç, üç günlük sakal.",
-      "sculpt": "behzat",
+      "sculpt": "ferit",
       "age": 47,
       "skin": "#c49a72",
       "skin_shadow": "#7a5340",
@@ -150,9 +150,9 @@
         "worn": 0.75
       }
     },
-    "hayalet": {
+    "golge": {
       "_ref": "Özgün yüz, 34 yaş. İnce uzun kemikli yüz, çökük yanak, dar sivri çene, derin koyu göz, uzun dar burun, gür kara sakal, sessiz bakış.",
-      "sculpt": "hayalet",
+      "sculpt": "golge",
       "age": 34,
       "skin": "#9a6e50",
       "skin_shadow": "#6a4636",
@@ -215,9 +215,9 @@
         "worn": 0.6
       }
     },
-    "akbaba": {
+    "baykus": {
       "_ref": "Özgün yüz, 42 yaş, erkek. Dar uzun kafatası, keskin elmacık, köşeli çene, hafif çatık kaş, kemerli burun, kısa saç, hafif sakal.",
-      "sculpt": "akbaba",
+      "sculpt": "baykus",
       "age": 42,
       "female": false,
       "skin": "#b88862",

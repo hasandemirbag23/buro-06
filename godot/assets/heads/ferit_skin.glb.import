@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://l5t0fjc8gki3"
-path="res://.godot/imported/behzat_hair.glb-ec3204307dfb277dfde361359a4c6f0f.scn"
+uid="uid://eavjrhj4hhm6"
+path="res://.godot/imported/ferit_skin.glb-567e0c558320b1a858b16c99c050ef81.scn"
 
 [deps]
 
-source_file="res://assets/heads/behzat_hair.glb"
-dest_files=["res://.godot/imported/behzat_hair.glb-ec3204307dfb277dfde361359a4c6f0f.scn"]
+source_file="res://assets/heads/ferit_skin.glb"
+dest_files=["res://.godot/imported/ferit_skin.glb-567e0c558320b1a858b16c99c050ef81.scn"]
 
 [params]
 

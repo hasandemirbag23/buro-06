@@ -26,10 +26,10 @@
     },
     "legacy_overlay": {}
   },
-  "behzat": {
-    "title": "Başkomiser Behzat",
+  "ferit": {
+    "title": "Başkomiser Ferit Tunç",
     "age": "45-50",
-    "model": "res://assets/generated/characters/behzat/behzat.glb",
+    "model": "res://assets/generated/characters/ferit/ferit.glb",
     "look": "Yorgun, sert yüz; kırlaşmış dağınık saç ve kirli sakal; koyu gömlek üstüne yıpranmış kahverengi deri ceket; hafif kambur.",
     "tint": {},
     "overlay": {},
@@ -70,10 +70,10 @@
       ]
     }
   },
-  "akbaba": {
-    "title": "Akbaba — Olay Yeri Uzmanı",
+  "baykus": {
+    "title": "Baykuş — Olay Yeri Uzmanı",
     "age": "35-40",
-    "model": "res://assets/generated/characters/akbaba/akbaba.glb",
+    "model": "res://assets/generated/characters/baykus/baykus.glb",
     "look": "Kısa saç, soğukkanlı bakış; lacivert olay yeri tulumu, beyaz yansıtıcı yelek, mavi nitril eldiven; boynunda kamera.",
     "tint": {},
     "overlay": {},
@@ -87,10 +87,10 @@
     "legacy_model": "res://assets/characters/man_Worker.glb",
     "tripo": true
   },
-  "hayalet": {
-    "title": "Hayalet — İstihbarat",
+  "golge": {
+    "title": "Gölge — İstihbarat",
     "age": "30-40",
-    "model": "res://assets/generated/characters/hayalet/hayalet.glb",
+    "model": "res://assets/generated/characters/golge/golge.glb",
     "look": "Sokak kültürüne hakim, rahat; haki kapüşonlu, koyu kot, eski spor ayakkabı; dikkatli, tarayan bakış.",
     "tint": {},
     "overlay": {},
