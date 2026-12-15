@@ -4,7 +4,7 @@ extends Node3D
 ## Otomasyon: godot --path . res://scenes/CharacterShowcase.tscn -- shots [id ...]  -> /tmp/showcase_<id>_<açı>_<ışık>.png
 
 const RIG := preload("res://scenes/character_rig.tscn")
-const IDS := ["behzat", "hayalet", "akbaba", "player", "savci", "arsiv", "tarik", "zafer", "mert", "haldun", "nevzat", "idris"]
+const IDS := ["ferit", "golge", "baykus", "player", "savci", "arsiv", "tarik", "zafer", "mert", "haldun", "nevzat", "idris"]
 const EPISODE_OF := {"mert": "episode_02", "haldun": "episode_02", "nevzat": "episode_03", "idris": "episode_03"}
 const SPACING := 1.5
 const COLS := 6

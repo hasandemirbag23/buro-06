@@ -33,8 +33,8 @@ const NAV_RADIUS := 0.4
 var camera: Camera3D
 var player: Node3D
 var mover: CharacterBody3D
-var akbaba: Node3D
-var behzat: Node3D
+var baykus: Node3D
+var ferit: Node3D
 var flash: OmniLight3D
 var lamp: OmniLight3D
 var _lamp_tween: Tween
@@ -159,10 +159,10 @@ func _on_beat(id: String) -> void:
 
 
 func _refresh() -> void:
-	if akbaba:
-		akbaba.pose("talk" if GameState.speaker == "Akbaba" else "kneel")
-	if behzat:
-		behzat.pose("talk" if GameState.speaker == "Başkomiser Behzat" else "stand")
+	if baykus:
+		baykus.pose("talk" if GameState.speaker == "Baykuş" else "kneel")
+	if ferit:
+		ferit.pose("talk" if GameState.speaker == "Başkomiser Ferit Tunç" else "stand")
 	for id in spots:
 		var spot: Dictionary = spots[id]
 		var done: bool = GameState.inspected.has(id)
@@ -376,8 +376,8 @@ func _examine(id: String, cam_at: Vector3) -> void:
 		var pop := create_tween()
 		pop.tween_property(tent, "scale", Vector3(1.25, 1.25, 1.25), 0.22).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
 		pop.tween_property(tent, "scale", Vector3.ONE, 0.12)
-	if id == "hotspot_column" and akbaba:
-		akbaba.play("PHOTO")
+	if id == "hotspot_column" and baykus:
+		baykus.play("PHOTO")
 	flash.position = spot["center"] + Vector3(0, 1.6, 0.8)
 	flash.light_energy = 16.0
 	var fade := create_tween()
@@ -812,12 +812,12 @@ func _people() -> void:
 	elif _set_name() == "garaj":
 		apos = Vector3(5.4, 0, 7.2)
 		ayaw = 160.0
-	akbaba = _spawn("akbaba", apos, ayaw)
-	akbaba.pose("kneel")
+	baykus = _spawn("baykus", apos, ayaw)
+	baykus.pose("kneel")
 	_block(apos, Vector2(0.9, 0.9), 0.0, 1.8)
 	var cpos := Vector3(0.8, 0, 9.4)
-	behzat = _spawn("behzat", cpos, 180.0)
-	behzat.pose("stand")
+	ferit = _spawn("ferit", cpos, 180.0)
+	ferit.pose("stand")
 	_block(cpos, Vector2(0.8, 0.8), 0.0, 1.8)
 	mover = CharacterBody3D.new()
 	mover.motion_mode = CharacterBody3D.MOTION_MODE_FLOATING

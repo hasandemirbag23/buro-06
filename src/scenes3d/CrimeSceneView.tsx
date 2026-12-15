@@ -29,9 +29,9 @@ export function CrimeSceneView() {
     return () => clearTimeout(id);
   }, [kneel]);
 
-  const cevdetAnim: CharacterAnimState =
-    dialogue?.speaker === 'Başkomiser Cevdet' ? 'TALKING' : 'IDLE';
-  const akbabaAnim: CharacterAnimState = dialogue?.speaker === 'Akbaba' ? 'TALKING' : 'IDLE';
+  const rizaAnim: CharacterAnimState =
+    dialogue?.speaker === 'Başkomiser Rıza' ? 'TALKING' : 'IDLE';
+  const baykusAnim: CharacterAnimState = dialogue?.speaker === 'Baykuş' ? 'TALKING' : 'IDLE';
 
   function inspect(id: string) {
     setFocus(id);
@@ -64,10 +64,10 @@ export function CrimeSceneView() {
       <Light wash={colors.policeBlue} phase={1} />
       <Rain />
       <View style={[styles.actor, { left: box.w * 0.08, top: box.h * 0.4 }]}>
-        <CharacterAvatarRig config={CHARACTERS.akbaba} anim={akbabaAnim} size={84} label="Akbaba" />
+        <CharacterAvatarRig config={CHARACTERS.baykus} anim={baykusAnim} size={84} label="Baykuş" />
       </View>
       <View style={[styles.actor, { left: box.w * 0.78, top: box.h * 0.42 }]}>
-        <CharacterAvatarRig config={CHARACTERS.cevdet} anim={cevdetAnim} size={84} label="Cevdet" />
+        <CharacterAvatarRig config={CHARACTERS.riza} anim={rizaAnim} size={84} label="Rıza" />
       </View>
       <View style={[styles.actor, { left: box.w * 0.4, top: box.h * 0.62 }]}>
         <CharacterAvatarRig
@@ -128,7 +128,7 @@ function Inset({ id }: { id: string }) {
     return (
       <View style={styles.inset} pointerEvents="none">
         <Text style={styles.insetKicker}>NUMUNE</Text>
-        <Text style={styles.insetSub}>Çatlak kolon, demir eksik. Akbaba poşeti kapattı.</Text>
+        <Text style={styles.insetSub}>Çatlak kolon, demir eksik. Baykuş poşeti kapattı.</Text>
       </View>
     );
   }

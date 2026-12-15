@@ -7,15 +7,15 @@
   "pinLocked": "4 hane.",
   "pinHintClue": "clue_desk_photo",
   "phoneClueId": "clue_phone",
-  "briefing": "Behzat'in ilk cümlesi.",
+  "briefing": "Ferit'in ilk cümlesi.",
   "report": "Kapanış tutanağı.",
   "contradiction": "",
   "arrival": {
-    "speaker": "Akbaba",
+    "speaker": "Baykuş",
     "line": "Olay yerindeki ilk cümle."
   },
   "call": {
-    "from": "Başkomiser Behzat",
+    "from": "Başkomiser Ferit Tunç",
     "text": "Ofise gel."
   },
   "victim": {
@@ -42,9 +42,9 @@
   ],
   "importantClues": [],
   "replies": {
-    "Behzat": [],
-    "Akbaba": [],
-    "Hayalet": []
+    "Ferit": [],
+    "Baykuş": [],
+    "Gölge": []
   },
   "_witness_doc": "Tanıklar esorgu kaydıdır: keys normalize edilmiş (ASCII küçük harf, yalnız a-z0-9), unlocksClueId bir clue'ya bağlanır. Kanıtı şüpheli kabul ediyorsa suspects[*].acceptedClueIds içine ekle; dialogue seçeneğinde requires ile dal aç."
 }

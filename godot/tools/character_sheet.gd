@@ -4,7 +4,7 @@ const RIG := preload("res://scenes/character_rig.tscn")
 const MeshFactory := preload("res://scenes/mesh_factory.gd")
 const UiStyle := preload("res://scenes/ui_style.gd")
 
-const ORDER := ["behzat", "akbaba", "hayalet", "savci", "tarik", "player", "zafer", "arsiv"]
+const ORDER := ["ferit", "baykus", "golge", "savci", "tarik", "player", "zafer", "arsiv"]
 const CELL_W := 150
 const CELL_H := 300
 const CARD_W := 280

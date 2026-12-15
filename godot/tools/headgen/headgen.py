@@ -142,9 +142,9 @@ class Head:
     ## 27 mm önüne, İdris'te 4 mm arkasına düşüyordu; biri patlak göz, öbürü
     ## görünmeyen yarık demekti.
     EYES = {
-        "behzat": (0.03, 0.01, 0.0105),
-        "hayalet": (0.026, 0.012, 0.0104),
-        "akbaba": (0.028, 0.011, 0.0106),
+        "ferit": (0.03, 0.01, 0.0105),
+        "golge": (0.026, 0.012, 0.0104),
+        "baykus": (0.028, 0.011, 0.0106),
         "player": (0.03, 0.014, 0.0108),
         "savci": (0.026, 0.012, 0.0102),
         "arsiv": (0.028, 0.01, 0.0102),
@@ -159,7 +159,7 @@ class Head:
     EYE_BULGE = 0.0015
     ## Heykeldeki `yy = y - k * asym * sgn(x)` sapma katsayısı.
     ASYM_K = {
-        "behzat": 0.0018, "hayalet": 0.0012, "akbaba": 0.0014, "player": 0.001,
+        "ferit": 0.0018, "golge": 0.0012, "baykus": 0.0014, "player": 0.001,
         "savci": 0.0011, "arsiv": 0.0012, "tarik": 0.0014, "zafer": 0.0016,
         "mert": 0.0012, "haldun": 0.0014, "idris": 0.0022, "nevzat": 0.001,
     }
@@ -223,12 +223,12 @@ class Head:
         return self.eyelids(self._sculpt(x, y, z), x, y, z)
 
     def _sculpt(self, x, y, z):
-        if self.p.get("sculpt") == "behzat":
-            return self.skin_behzat(x, y, z)
-        if self.p.get("sculpt") == "hayalet":
-            return self.skin_hayalet(x, y, z)
-        if self.p.get("sculpt") == "akbaba":
-            return self.skin_akbaba(x, y, z)
+        if self.p.get("sculpt") == "ferit":
+            return self.skin_ferit(x, y, z)
+        if self.p.get("sculpt") == "golge":
+            return self.skin_golge(x, y, z)
+        if self.p.get("sculpt") == "baykus":
+            return self.skin_baykus(x, y, z)
         if self.p.get("sculpt") == "player":
             return self.skin_player(x, y, z)
         if self.p.get("sculpt") == "savci":
@@ -343,7 +343,7 @@ class Head:
         micro = (noise3(x, y, z, 110, 9) - 0.5) * 0.0005 * (0.3 + wr)
         return d + micro
 
-    def skin_behzat(self, x, y, z):
+    def skin_ferit(self, x, y, z):
         """47 yaş, geniş ve ağır erkek yüzü. Eski çene/dudak heykeli kullanılmaz."""
         p = self.p
         w, jw = p["head_w"], p["jaw_w"]
@@ -425,8 +425,8 @@ class Head:
         micro = (noise3(x, y, z, 140, 9) - 0.5) * 0.00045 * (0.35 + p["pores"])
         return d + micro
 
-    def skin_hayalet(self, x, y, z):
-        """34 yaş, ince uzun kemikli yüz. Behzat heykeli kullanılmaz."""
+    def skin_golge(self, x, y, z):
+        """34 yaş, ince uzun kemikli yüz. Ferit heykeli kullanılmaz."""
         p = self.p
         w, jw = p["head_w"], p["jaw_w"]
         ax = np.abs(x)
@@ -493,8 +493,8 @@ class Head:
         micro = (noise3(x, y, z, 150, 9) - 0.5) * 0.00035 * (0.3 + p["pores"])
         return d + micro
 
-    def skin_akbaba(self, x, y, z):
-        """42 yaş, kemikli ve keskin erkek yüzü. Behzat ve Hayalet heykeli kullanılmaz."""
+    def skin_baykus(self, x, y, z):
+        """42 yaş, kemikli ve keskin erkek yüzü. Ferit ve Gölge heykeli kullanılmaz."""
         p = self.p
         w, jw = p["head_w"], p["jaw_w"]
         ax = np.abs(x)
@@ -593,7 +593,7 @@ class Head:
         bag = ell(ax, yy, z, (0.03 * w, 0.002, sock_c[2] + 0.006), (0.012, 0.0022 * max(p["eye_bag"], 0.1), 0.006))
         d = smin(d, bag, 0.004)
         tip_y = -0.036 - 0.004 * p["nose_hook"]
-        # Burun ucu alından yalnız 13 mm öndeydi (Behzat'ta 17, gerçekte ~20+);
+        # Burun ucu alından yalnız 13 mm öndeydi (Ferit'te 17, gerçekte ~20+);
         # önden bakınca burun yokmuş gibi duruyordu.
         tip_z = 0.077 + 0.006 * (p["nose_len"] - 1.0)
         bridge = cap(x, y, z, (0, 0.028, 0.056), (0, tip_y + 0.01, tip_z - 0.004), 0.005 * p["nose_bridge"])
@@ -1153,7 +1153,7 @@ class Head:
         front = 0.07 + 0.03 * rec - 0.028 * h.get("front", 0.0) + 0.004 * (noise3(x, y, z, 120, 21) - 0.5) * 2
         # şakaklarda alın girintisi (M şekli)
         front = front + 0.012 * rec * (1 - ss(0.0, 0.05, np.abs(x)))
-        if p.get("sculpt") == "behzat":
+        if p.get("sculpt") == "ferit":
             temples = ss(0.02, 0.046, np.abs(x)) * (1 - ss(0.06, 0.08, np.abs(x)))
             front = front + 0.02 * max(rec, 0.2) * temples
         side = 0.004 - 0.003 * ss(0.05, 0.075, np.abs(x))
@@ -1212,12 +1212,12 @@ class Head:
                 d = smin(d, sph(x, y, z, (0, 0.0, -0.092), 0.032), 0.012)
             else:
                 d = smin(d, sph(x, y, z, (0, 0.07, -0.082), 0.04), 0.015)
-        if p.get("sculpt") == "hayalet" and st == "swept":
+        if p.get("sculpt") == "golge" and st == "swept":
             d = smin(d, ell(x, y, z, (0.014, 0.068, -0.012), (0.046, 0.026, 0.062)), 0.012)
             side = ss(0.032, 0.05, np.abs(x))
             crop = 0.04 * side + (0.002) * (1.0 - side)
             d = np.maximum(d, -(y - crop))
-        if p.get("sculpt") == "akbaba":
+        if p.get("sculpt") == "baykus":
             side = ss(0.035, 0.055, np.abs(x))
             crop = 0.05 * side + 0.018 * (1.0 - side)
             d = np.maximum(d, -(y - crop))
@@ -1291,7 +1291,7 @@ class Head:
             shell = ell(x, y, z, (0, 0.01, -0.012), (0.072 * p["head_w"] + 0.003, 0.09 * p["head_h"] + 0.003, 0.08 * p["head_d"] + 0.002))
             shell = smax(shell, -(y - (self.hairline(x, y, z) - 0.022)), 0.008)
             d = shell
-        if st in ("short", "messy", "swept", "slicked", "bun", "thinning") and p.get("sculpt") not in ("behzat", "hayalet", "akbaba", "player", "arsiv", "tarik", "zafer", "mert", "haldun", "idris", "nevzat"):
+        if st in ("short", "messy", "swept", "slicked", "bun", "thinning") and p.get("sculpt") not in ("ferit", "golge", "baykus", "player", "arsiv", "tarik", "zafer", "mert", "haldun", "idris", "nevzat"):
             # ense: kafatasının altından boyuna kadar inen saç
             rn = 0.0485 * p["neck_w"] * (0.9 if self.fem else 1.0) + 0.005 + thick * 0.4
             low = {"short": -0.098, "messy": -0.116, "swept": -0.108, "slicked": -0.1, "bun": -0.11, "thinning": -0.092}[st]
@@ -1299,7 +1299,7 @@ class Head:
             nape = smax(nape, z + 0.012, 0.012)
             nape = np.maximum(nape, -(y - (low + (noise3(x, y, z, 80, 14) - 0.5) * 0.014)))
             d = smin(d, nape, 0.01)
-        if p.get("sculpt") == "behzat":
+        if p.get("sculpt") == "ferit":
             crop = -0.008 - 0.016 * ss(0.0, -0.05, z)
             d = np.maximum(d, -(y - crop))
         # tel dokusu: baştan dışa akan şeritler
@@ -1312,9 +1312,9 @@ class Head:
     ## eğrisi hesaba katılmadığı için dış uçta 13 mm'ye varan boşluk kalıyor,
     ## kaşlar yüzün önünde duran düz çubuklar gibi görünüyordu.
     BROWS = {
-        "behzat": ((0.005, 0.030), (0.048, 0.026), 0.0036),
-        "hayalet": ((0.004, 0.030), (0.040, 0.028), 0.0032),
-        "akbaba": ((0.004, 0.032), (0.046, 0.024), 0.0038),
+        "ferit": ((0.005, 0.030), (0.048, 0.026), 0.0036),
+        "golge": ((0.004, 0.030), (0.040, 0.028), 0.0032),
+        "baykus": ((0.004, 0.032), (0.046, 0.024), 0.0038),
         "player": ((0.006, 0.036), (0.044, 0.034), 0.0030),
         "savci": ((0.005, 0.030), (0.036, 0.034), 0.0022),
         "arsiv": ((0.005, 0.032), (0.034, 0.030), 0.0016),
@@ -1363,8 +1363,8 @@ class Head:
     ## Bıyık bantları: x-y düzleminde (iç uç, dış uç, kalınlık) listesi.
     ## Kaşlarda olduğu gibi z yok; deri yüzeyine oturtulur.
     MUSTACHE = {
-        "behzat": [((0.0, -0.050), (0.020, -0.058), 0.0040)],
-        "hayalet": [((0.0, -0.054), (0.016, -0.060), 0.0028)],
+        "ferit": [((0.0, -0.050), (0.020, -0.058), 0.0040)],
+        "golge": [((0.0, -0.054), (0.016, -0.060), 0.0028)],
         "zafer": [((0.0, -0.046), (0.020, -0.057), 0.0042)],
         "haldun": [((0.0, -0.050), (0.018, -0.058), 0.0030),
                    ((0.008, -0.056), (0.004, -0.074), 0.0018)],
@@ -1404,8 +1404,8 @@ class Head:
         st = b["style"]
         if st in ("none", "stubble_beard"):
             return None
-        if self.p.get("sculpt") == "hayalet":
-            return self.beard_hayalet(x, y, z)
+        if self.p.get("sculpt") == "golge":
+            return self.beard_golge(x, y, z)
         if self.p.get("sculpt") == "haldun":
             return self.beard_haldun(x, y, z)
         ax = np.abs(x)
@@ -1429,11 +1429,11 @@ class Head:
             d = d + (noise3(x, y, z, 70, 52) - 0.5) * 0.005 
         return d
 
-    def beard_hayalet(self, x, y, z):
+    def beard_golge(self, x, y, z):
         """İnce yüze oturan tam sakal. Ağız açıklığı durur."""
         p = self.p
         ax = np.abs(x)
-        face = self.skin_hayalet(x, y, z)
+        face = self.skin_golge(x, y, z)
         shell = np.maximum(face - 0.0026, -face)
         # Üst sınır orta hatta -0.012 idi: burun (y=-0.046) ve üst dudak sakalın
         # içinde kalıyor, yüzün yarısı kara bir kütle oluyordu. Orta hatta alt
@@ -1462,7 +1462,7 @@ class Head:
         """Üç günlük sakal: yüzde ince, delikli kabuk. Düz renk lekesi değil."""
         p = self.p
         ax = np.abs(x)
-        face = self.skin_behzat(x, y, z)
+        face = self.skin_ferit(x, y, z)
         shell = np.abs(face) - 0.0015
         top = -0.028 + 0.03 * ss(0.036, 0.058, ax)
         region = smax(y - top, -(y + 0.118), 0.004)
@@ -1508,14 +1508,14 @@ def skin_colors(h, vx, vy, vz):
     dark = dark * 0.5
     col = col * (1 - dark[:, None]) + shade * dark[:, None] * 0.9
     # dudak
-    lip_c = {"hayalet": (0, -0.065, 0.058), "behzat": (0, -0.061, 0.068), "akbaba": (0, -0.062, 0.058), "player": (0, -0.058, 0.058), "savci": (0, -0.056, 0.056), "arsiv": (0, -0.057, 0.054), "tarik": (0, -0.058, 0.058), "zafer": (0, -0.058, 0.06), "mert": (0, -0.056, 0.054), "haldun": (0, -0.06, 0.052), "idris": (0, -0.06, 0.056), "nevzat": (0, -0.056, 0.054)}.get(p.get("sculpt"), (0, -0.067, 0.09))
+    lip_c = {"golge": (0, -0.065, 0.058), "ferit": (0, -0.061, 0.068), "baykus": (0, -0.062, 0.058), "player": (0, -0.058, 0.058), "savci": (0, -0.056, 0.056), "arsiv": (0, -0.057, 0.054), "tarik": (0, -0.058, 0.058), "zafer": (0, -0.058, 0.06), "mert": (0, -0.056, 0.054), "haldun": (0, -0.06, 0.052), "idris": (0, -0.06, 0.056), "nevzat": (0, -0.056, 0.054)}.get(p.get("sculpt"), (0, -0.067, 0.09))
     lip = gauss(ax, vy, vz, lip_c, (0.018, 0.008, 0.016))
     lipc = hex_lin("#8a4a43") if not h.fem else hex_lin("#9a4a50")
     col = col * (1 - lip[:, None] * 0.75) + lipc * lip[:, None] * 0.75
-    seam_c = {"hayalet": (0, -0.065, 0.06), "behzat": (0, -0.061, 0.07), "akbaba": (0, -0.061, 0.06), "player": (0, -0.057, 0.06), "savci": (0, -0.055, 0.056), "arsiv": (0, -0.057, 0.056), "tarik": (0, -0.057, 0.06), "zafer": (0, -0.057, 0.062), "mert": (0, -0.055, 0.056), "haldun": (0, -0.059, 0.054), "idris": (0, -0.059, 0.058), "nevzat": (0, -0.055, 0.056)}.get(p.get("sculpt"), (0, -0.0667, 0.092))
+    seam_c = {"golge": (0, -0.065, 0.06), "ferit": (0, -0.061, 0.07), "baykus": (0, -0.061, 0.06), "player": (0, -0.057, 0.06), "savci": (0, -0.055, 0.056), "arsiv": (0, -0.057, 0.056), "tarik": (0, -0.057, 0.06), "zafer": (0, -0.057, 0.062), "mert": (0, -0.055, 0.056), "haldun": (0, -0.059, 0.054), "idris": (0, -0.059, 0.058), "nevzat": (0, -0.055, 0.056)}.get(p.get("sculpt"), (0, -0.0667, 0.092))
     seam = gauss(ax, vy, vz, seam_c, (0.018, 0.0016, 0.01))
     col = col * (1 - seam[:, None] * 0.7) + shade * 0.5 * seam[:, None] * 0.7
-    nos_c = {"hayalet": (0.004, -0.05, 0.09), "behzat": (0.0062, -0.044, 0.092), "akbaba": (0.005, -0.042, 0.078), "player": (0.0046, -0.036, 0.072), "savci": (0.0036, -0.034, 0.066), "arsiv": (0.0044, -0.036, 0.068), "tarik": (0.005, -0.036, 0.074), "zafer": (0.0052, -0.04, 0.076), "mert": (0.0038, -0.036, 0.068), "haldun": (0.0042, -0.042, 0.072), "idris": (0.005, -0.04, 0.074), "nevzat": (0.0044, -0.034, 0.068)}.get(p.get("sculpt"), (0.0075, -0.04, 0.105))
+    nos_c = {"golge": (0.004, -0.05, 0.09), "ferit": (0.0062, -0.044, 0.092), "baykus": (0.005, -0.042, 0.078), "player": (0.0046, -0.036, 0.072), "savci": (0.0036, -0.034, 0.066), "arsiv": (0.0044, -0.036, 0.068), "tarik": (0.005, -0.036, 0.074), "zafer": (0.0052, -0.04, 0.076), "mert": (0.0038, -0.036, 0.068), "haldun": (0.0042, -0.042, 0.072), "idris": (0.005, -0.04, 0.074), "nevzat": (0.0044, -0.034, 0.068)}.get(p.get("sculpt"), (0.0075, -0.04, 0.105))
     nos = gauss(ax, vy, vz, nos_c, (0.004, 0.0035, 0.006))
     col = col * (1 - nos[:, None] * 0.8)
     # sakal gölgesi: renk (mavimsi gölge) + alfa = shader'da kıllanma maskesi
@@ -1539,7 +1539,7 @@ def skin_colors(h, vx, vy, vz):
             reg = np.clip(np.maximum(chin, lip * 0.55) + (noise3(vx, vy, vz, 90, 72) - 0.5) * 0.15, 0, 1)
             grain = np.clip((noise3(vx, vy, vz, 260, 77) - 0.55) * 1.4, 0, 1)
             alpha = reg * amt * 0.4 * grain
-        elif p.get("sculpt") in ("behzat", "akbaba", "zafer"):
+        elif p.get("sculpt") in ("ferit", "baykus", "zafer"):
             grain = np.clip((noise3(vx, vy, vz, 260, 77) - 0.35) * 1.4, 0, 1)
             alpha = reg * amt * (0.35 + 0.65 * grain)
             spots = gauss(ax, vy, vz, (0.02, 0.04, 0.05), (0.008, 0.006, 0.006))
@@ -1728,7 +1728,7 @@ def build(cid, res):
     export(OUT / f"{cid}_hair.glb", hv, hf, hn, hcol)
     print(f"  hair verts {len(hv)} faces {len(hf)}", flush=True)
     w = p["head_w"]
-    if p.get("sculpt") == "behzat":
+    if p.get("sculpt") == "ferit":
         meta = {
             "eye_l": [0.03 * w, 0.01, 0.056],
             "eye_r": [-0.03 * w, 0.01 - 0.0018 * p["asym"], 0.056],
@@ -1736,7 +1736,7 @@ def build(cid, res):
             "nose_tip": [0.0016 * p["asym"], -0.04 - 0.01 * p["nose_hook"], 0.078 + 0.01 * (p["nose_len"] - 1.0)],
             "mouth": [0.0, -0.061, 0.072],
         }
-    elif p.get("sculpt") == "hayalet":
+    elif p.get("sculpt") == "golge":
         meta = {
             "eye_l": [0.026 * w, 0.012, 0.06],
             "eye_r": [-0.026 * w, 0.012 - 0.0012 * p["asym"], 0.06],
@@ -1744,7 +1744,7 @@ def build(cid, res):
             "nose_tip": [-0.0011 * p["asym"], -0.046 - 0.008 * p["nose_hook"], 0.074 + 0.01 * (p["nose_len"] - 1.0)],
             "mouth": [0.0, -0.065, 0.062],
         }
-    elif p.get("sculpt") == "akbaba":
+    elif p.get("sculpt") == "baykus":
         meta = {
             "eye_l": [0.028 * w, 0.011, 0.064],
             "eye_r": [-0.028 * w, 0.011 - 0.0014 * p["asym"], 0.064],

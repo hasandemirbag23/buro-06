@@ -29,9 +29,9 @@ const CARPET := preload("res://assets/interior/Carpet_1.glb")
 
 var camera: Camera3D
 var aim_target := Vector3.ZERO
-var behzat: Node3D
-var akbaba: Node3D
-var hayalet: Node3D
+var ferit: Node3D
+var baykus: Node3D
+var golge: Node3D
 var arsiv: Node3D
 var tubes: Array[OmniLight3D] = []
 var _shot: Tween
@@ -59,7 +59,7 @@ func _ready() -> void:
 	Cinematic.skipped.connect(_on_skip)
 	Cinematic.finished.connect(_on_beat_end)
 	_refresh()
-	_enter(hayalet, Vector3(-1.3, 0, 0), "stand")
+	_enter(golge, Vector3(-1.3, 0, 0), "stand")
 	if komiser:
 		_enter(komiser, Vector3(0, 0, 1.5), "breathe")
 	_establish()
@@ -107,10 +107,10 @@ func _establish() -> void:
 func _on_beat(id: String) -> void:
 	if id == "call_savci":
 		_dolly(shots["brief"][0], shots["brief"][1])
-		if behzat and hub["brains"].has("behzat"):
-			hub["brains"]["behzat"].react("Talking", 6.0)
-	elif id == "radio" and hayalet and hub["brains"].has("hayalet"):
-		hub["brains"]["hayalet"].react("UseRadio", 5.0)
+		if ferit and hub["brains"].has("ferit"):
+			hub["brains"]["ferit"].react("Talking", 6.0)
+	elif id == "radio" and golge and hub["brains"].has("golge"):
+		hub["brains"]["golge"].react("UseRadio", 5.0)
 
 
 func _on_beat_end(id: String) -> void:
@@ -540,9 +540,9 @@ func _door() -> void:
 
 
 func _people() -> void:
-	behzat = _person("behzat", Vector3(1.7, FEET, -1.48), 0, "sit")
-	akbaba = _person("akbaba", Vector3(-2.6, FEET, -0.5), 90, "breathe")
-	hayalet = _person("hayalet", Vector3(-4.75, FEET, 2.05), 90, "stand")
+	ferit = _person("ferit", Vector3(1.7, FEET, -1.48), 0, "sit")
+	baykus = _person("baykus", Vector3(-2.6, FEET, -0.5), 90, "breathe")
+	golge = _person("golge", Vector3(-4.75, FEET, 2.05), 90, "stand")
 	arsiv = _person("arsiv", Vector3(-5.85, FEET, -0.6), -90, "stand")
 	komiser = _person("player", Vector3(1.4, FEET, 2.6), 180, "breathe")
 	komiser.name = "PlayerRig"
@@ -552,18 +552,18 @@ func _people() -> void:
 
 func _brains() -> void:
 	var read := {"action": "ReviewDocuments"}
-	_brain(behzat, "behzat", {"seated": true, "slot": Vector3(1.7, FEET, 0.25), "work": [
+	_brain(ferit, "ferit", {"seated": true, "slot": Vector3(1.7, FEET, 0.25), "work": [
 		{"action": "ReviewDocuments", "min": 9, "max": 15, "w": 3.0},
 		{"action": "DrinkingTea", "min": 4, "max": 6, "w": 1.5},
 		{"action": "UseRadio", "min": 5, "max": 8, "w": 1.0}]})
-	_brain(akbaba, "akbaba", {"slot": Vector3(-3.5, FEET, -0.5), "work": [
+	_brain(baykus, "baykus", {"slot": Vector3(-3.5, FEET, -0.5), "work": [
 		{"action": "ReviewDocuments", "min": 8, "max": 14, "w": 3.0},
 		{"action": "Thinking", "min": 4, "max": 6, "w": 1.0}], "tasks": [
-		{"kind": "visit", "partner": "hayalet", "min": 8, "max": 12, "w": 2.0},
-		{"kind": "visit", "partner": "behzat", "min": 6, "max": 9, "w": 1.5},
+		{"kind": "visit", "partner": "golge", "min": 8, "max": 12, "w": 2.0},
+		{"kind": "visit", "partner": "ferit", "min": 6, "max": 9, "w": 1.5},
 		{"kind": "visit", "partner": "arsiv", "min": 6, "max": 9, "w": 1.0},
 		{"kind": "spot", "spot": Vector3(3.5, FEET, -4.1), "yaw": 180, "action": "Thinking", "min": 6, "max": 10, "w": 1.5}]})
-	_brain(hayalet, "hayalet", {"slot": Vector3(-4.7, FEET, 3.1), "delay": 2.0, "work": [
+	_brain(golge, "golge", {"slot": Vector3(-4.7, FEET, 3.1), "delay": 2.0, "work": [
 		{"action": "UseRadio", "min": 5, "max": 9, "w": 1.5},
 		{"action": "Standing", "min": 5, "max": 9, "w": 1.5},
 		{"action": "LookingAround", "min": 3, "max": 5, "w": 1.0}], "tasks": [
@@ -572,7 +572,7 @@ func _brains() -> void:
 		{"action": "ReviewDocuments", "min": 8, "max": 14, "w": 3.0},
 		{"action": "Thinking", "min": 3, "max": 5, "w": 1.0}], "tasks": [
 		{"kind": "spot", "spot": Vector3(-5.6, FEET, 3.1), "yaw": -90, "action": "ReviewDocuments", "min": 7, "max": 11, "w": 1.5},
-		{"kind": "visit", "partner": "hayalet", "min": 6, "max": 10, "w": 1.0}]})
+		{"kind": "visit", "partner": "golge", "min": 6, "max": 10, "w": 1.0}]})
 
 
 func _brain(rig: Node3D, id: String, cfg: Dictionary) -> void:

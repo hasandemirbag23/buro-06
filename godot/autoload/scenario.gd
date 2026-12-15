@@ -193,15 +193,15 @@ func resolve_slam(suspect_id: String, clue_id: String, stress: int, already: boo
 		line = lines["hit"]
 	else:
 		line = lines["miss"]
-	var behzat := ""
+	var ferit := ""
 	if already:
-		behzat = "Aynı kanıt ikinci kez işlemez."
+		ferit = "Aynı kanıt ikinci kez işlemez."
 	elif confessed:
-		behzat = "İşte bu. Tutanağa geç."
+		ferit = "İşte bu. Tutanağa geç."
 	elif accepted:
-		behzat = "Sıkıştır. Elini masadan çekmesin."
+		ferit = "Sıkıştır. Elini masadan çekmesin."
 	else:
-		behzat = "La bebe, yanlış dosya!"
+		ferit = "La bebe, yanlış dosya!"
 	var kind := "hit"
 	if not accepted and not already:
 		kind = "other" if not clue_owners(clue_id).is_empty() else "unrelated"
@@ -213,5 +213,5 @@ func resolve_slam(suspect_id: String, clue_id: String, stress: int, already: boo
 		"anim": anim,
 		"confessed": confessed,
 		"line": line,
-		"behzatLine": behzat,
+		"feritLine": ferit,
 	}

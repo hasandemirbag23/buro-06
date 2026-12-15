@@ -1,8 +1,8 @@
 tarih,id,kategori,tahmin,gercek,bakiye_once,bakiye_sonra,task,durum
-2026-11-10_22:53,hayalet,characters,70,65,1000,935,5ae21818-2615-471d-a8cf-23c51dbc0b20,ok
+2026-11-10_22:53,golge,characters,70,65,1000,935,5ae21818-2615-471d-a8cf-23c51dbc0b20,ok
 2026-11-10_22:56,savci,characters,70,65,935,870,ae3b7f0d-b964-429c-a59d-78539a6ac3d7,ok
-2026-11-10_22:59,akbaba,characters,70,65,870,805,6deb0ba5-a323-46f1-9f8c-2b3fb8567270,ok
-2026-11-10_23:05,cevdet,characters,70,65,805,740,bca9ffaa-53cb-4f88-a06f-5b9366cef6ff,ok
+2026-11-10_22:59,baykus,characters,70,65,870,805,6deb0ba5-a323-46f1-9f8c-2b3fb8567270,ok
+2026-11-10_23:05,riza,characters,70,65,805,740,bca9ffaa-53cb-4f88-a06f-5b9366cef6ff,ok
 2026-11-10_23:50,B1,props,30,30,740,710,7fad3128-9255-42ce-bd35-3b0ea961c6a0,ok
 2026-11-10_23:52,B2,props,20,20,710,690,e376cfca-0018-4244-95af-8834bca0da21,ok
 2026-11-10_23:54,B3,props,20,20,690,670,f39b560b-f6e5-4c65-af43-f90713e6149f,ok
@@ -22,3 +22,4 @@ tarih,id,kategori,tahmin,gercek,bakiye_once,bakiye_sonra,task,durum
 2026-11-11_02:11,S5,props,30,30,390,360,6a93f170-7334-46cd-ba12-a22acb89228a,ok
 2026-11-11_02:13,S6,props,30,30,360,330,28feccb3-bd64-437b-aa2f-fd11b3d0ac8d,ok
 2026-11-11_09:28,T2,props,20,20,330,310,3c1b2eec-92fe-4e2a-bfd3-3344ca6cf426,ok
+2026-11-11_09:58,C1B,props,30,30,310,280,77cc4115-2095-48ab-91ed-e476ecf95bcb,ok

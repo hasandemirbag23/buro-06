@@ -3,4 +3,4 @@
 [ext_resource type="PackedScene" path="res://characters/base/character_base.tscn" id="1"]
 
 [node name="ChiefDetective" instance=ExtResource("1")]
-character_id = "behzat"
+character_id = "ferit"

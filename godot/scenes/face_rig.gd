@@ -97,11 +97,11 @@ func _on_state() -> void:
 		_last_line = GameState.line
 		if GameState.line != "":
 			talk_for(clampf(float(GameState.line.length()) / 46.0, 0.7, 9.0))
-	# Behzat'ın araya girdiği replik ayrı alanda tutuluyor (GameState.behzat_line).
-	if speaker_name.contains("Behzat") and GameState.behzat_line != _last_aside:
-		_last_aside = GameState.behzat_line
-		if GameState.behzat_line != "":
-			talk_for(clampf(float(GameState.behzat_line.length()) / 46.0, 0.6, 5.0))
+	# Ferit'in araya girdiği replik ayrı alanda tutuluyor (GameState.ferit_line).
+	if speaker_name.contains("Ferit") and GameState.ferit_line != _last_aside:
+		_last_aside = GameState.ferit_line
+		if GameState.ferit_line != "":
+			talk_for(clampf(float(GameState.ferit_line.length()) / 46.0, 0.6, 5.0))
 
 
 func _stress() -> float:

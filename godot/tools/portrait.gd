@@ -1,10 +1,10 @@
 extends Node3D
 ## Karakter portre aracı: her karakterin yüzünü yakın çeker. /tmp/portrait_<id>.png
-## Çalıştır: godot --path . res://tools/portrait.tscn -- behzat hayalet ...
+## Çalıştır: godot --path . res://tools/portrait.tscn -- ferit golge ...
 
 const RIG := preload("res://scenes/character_rig.tscn")
 const MeshFactory := preload("res://scenes/mesh_factory.gd")
-const ALL := ["behzat", "akbaba", "hayalet", "savci", "tarik", "player", "zafer", "mert", "haldun", "nevzat", "idris", "arsiv"]
+const ALL := ["ferit", "baykus", "golge", "savci", "tarik", "player", "zafer", "mert", "haldun", "nevzat", "idris", "arsiv"]
 
 
 func _ready() -> void:

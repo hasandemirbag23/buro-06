@@ -41,7 +41,7 @@
       "duration": 2.5, "xfade": 0.3, "expression": "neutral", "sweat": false,
       "start": "Dizler kilitli, omuzlar düşük değil.",
       "end": "Idle ile aynı döngü, daha dik omurga.",
-      "trigger": "Ayakta bekleme. Behzat şantiyede, Hayalet ofiste."
+      "trigger": "Ayakta bekleme. Ferit şantiyede, Gölge ofiste."
     },
     "Talking": {
       "group": "general", "clip": "talk", "seated_clip": "sit_talk", "pose": "", "loop": true,
@@ -56,7 +56,7 @@
       "sway": {"Head": [[0, 38, 0], 0.9], "Chest": [[0, 10, 0], 0.9]},
       "start": "Baş karşıya.",
       "end": "Baş sağa-sola tarar, ortaya döner.",
-      "trigger": "Hayalet boşta. act(\"LookingAround\")."
+      "trigger": "Gölge boşta. act(\"LookingAround\")."
     },
     "Thinking": {
       "group": "general", "clip": "breathe", "seated_clip": "sit", "pose": "chin", "loop": true,
@@ -64,7 +64,7 @@
       "extra": {"Head": [8, -12, 6]},
       "start": "El çeneye gider.",
       "end": "El iner, Idle.",
-      "trigger": "Dosya düşünülürken. Behzat, savcı."
+      "trigger": "Dosya düşünülürken. Ferit, savcı."
     },
     "Angry": {
       "group": "general", "clip": "talk", "seated_clip": "sit_talk", "pose": "", "loop": true,
@@ -89,7 +89,7 @@
       "extra": {"Spine": [-6, 0, 0], "Head": [-5, 0, 0]},
       "start": "Kollar kavuşur, çene yukarı.",
       "end": "Kollar iner.",
-      "trigger": "Polis boşta. Behzat sorgu odasında kenarda."
+      "trigger": "Polis boşta. Ferit sorgu odasında kenarda."
     },
     "Sit_Arrogant": {
       "group": "suspect", "clip": "sit", "pose": "crossed", "loop": true,
@@ -165,7 +165,7 @@
       "duration": 2.92, "xfade": 0.25, "expression": "focused", "sweat": false,
       "start": "Diz çöker, bakış yere.",
       "end": "Ayağa kalkınca Standing.",
-      "trigger": "Akbaba delile bakarken. Olay yeri ve ofis."
+      "trigger": "Baykuş delile bakarken. Olay yeri ve ofis."
     },
     "PhotographEvidence": {
       "group": "police", "clip": "inspect", "pose": "camera", "loop": false,
@@ -181,7 +181,7 @@
       "extra": {"Head": [-6, 0, 0]},
       "start": "Fincan ağza yaklaşır.",
       "end": "Fincan iner, Idle.",
-      "trigger": "Behzat ofiste, konuşmuyorsa."
+      "trigger": "Ferit ofiste, konuşmuyorsa."
     },
     "ReviewDocuments": {
       "group": "police", "clip": "breathe", "seated_clip": "sit", "pose": "hold", "loop": true,
@@ -196,7 +196,7 @@
       "duration": 2.5, "xfade": 0.22, "expression": "focused", "sweat": false,
       "start": "El kulağa gider.",
       "end": "El iner, LookingAround.",
-      "trigger": "Hayalet telsiz. act(\"UseRadio\")."
+      "trigger": "Gölge telsiz. act(\"UseRadio\")."
     },
     "PointAtEvidence": {
       "group": "police", "clip": "talk", "seated_clip": "sit_talk", "pose": "point", "loop": true,
@@ -211,7 +211,7 @@
       "extra": {"Spine": [4, 0, 0], "Head": [2, 0, 0]},
       "start": "Komiser şüpheliye döner.",
       "end": "Soru bitince Confident.",
-      "trigger": "Sorgu odasında Behzat konuşunca."
+      "trigger": "Sorgu odasında Ferit konuşunca."
     },
     "Arrogant": {
       "group": "suspect", "clip": "talk", "pose": "", "loop": true,

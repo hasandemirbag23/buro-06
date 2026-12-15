@@ -20,8 +20,8 @@
       "pitch": 0.95
     }
   },
-  "behzat": {
-    "first_name": "Behzat",
+  "ferit": {
+    "first_name": "Ferit",
     "last_name": "",
     "role": "chief_detective",
     "traits": [
@@ -41,8 +41,8 @@
       "pitch": 0.8
     }
   },
-  "akbaba": {
-    "first_name": "Akbaba",
+  "baykus": {
+    "first_name": "Baykuş",
     "last_name": "",
     "role": "forensic_expert",
     "traits": [
@@ -61,8 +61,8 @@
       "pitch": 0.85
     }
   },
-  "hayalet": {
-    "first_name": "Hayalet",
+  "golge": {
+    "first_name": "Gölge",
     "last_name": "",
     "role": "intelligence_officer",
     "traits": [

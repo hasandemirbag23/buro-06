@@ -30,10 +30,10 @@ Kayıt kuralı: Tripo çıktıları `godot/assets/generated/<kategori>/<ad>/` al
 
 | Ad | Kategori | task_id | Kredi | Durum | Sahne |
 |---|---|---|---:|---|---|
-| hayalet | characters | `5ae21818` | 65 | ok | büro, olay yerleri (tripo: true) |
+| golge | characters | `5ae21818` | 65 | ok | büro, olay yerleri (tripo: true) |
 | savci | characters | `ae3b7f0d` | 65 | ok | sorgu/büro (tripo: true) |
-| akbaba | characters | `6deb0ba5` | 65 | ok | büro, olay yerleri (tripo: true) |
-| cevdet | characters | `bca9ffaa` | 65 | ok | kullanılmıyor (senaryoda yok) |
+| baykus | characters | `6deb0ba5` | 65 | ok | büro, olay yerleri (tripo: true) |
+| riza | characters | `bca9ffaa` | 65 | ok | kullanılmıyor (senaryoda yok) |
 | B1 | props | `7fad3128` | 30 | ok | büro masaları ×4 |
 | B2 | props | `e376cfca` | 20 | ok | büro arşiv dolabı |
 | B3 | props | `f39b560b` | 20 | ok | büro ×2 |
@@ -54,4 +54,4 @@ Kayıt kuralı: Tripo çıktıları `godot/assets/generated/<kategori>/<ad>/` al
 | S6 | props | `28feccb3` | 30 | ok | olay yeri ekip araçları, park |
 | **Toplam** | | | **670** | | API sınırı 950 |
 
-Behzat stüdyo hattıyla üretildi (stüdyo bütçesi, bkz. TRIPO_CREDIT_TRACKER). Ölçek ve yön: `PROP_SCALES.md`, kod: `scenes/props_lib.gd`.
+Ferit stüdyo hattıyla üretildi (stüdyo bütçesi, bkz. TRIPO_CREDIT_TRACKER). Ölçek ve yön: `PROP_SCALES.md`, kod: `scenes/props_lib.gd`.

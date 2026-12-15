@@ -40,8 +40,8 @@ interface GameData {
   tableClueIds: string[];
   impactNonce: number;
   dialogue: DialogueLine | null;
-  cevdetLine: string | null;
-  cevdetAnim: CharacterAnimState;
+  rizaLine: string | null;
+  rizaAnim: CharacterAnimState;
   clueModal: ClueDef | null;
   notification: string | null;
   incomingCall: IncomingCall | null;
@@ -94,12 +94,12 @@ function fresh(): GameData {
     tableClueIds: [],
     impactNonce: 0,
     dialogue: null,
-    cevdetLine: null,
-    cevdetAnim: 'IDLE',
+    rizaLine: null,
+    rizaAnim: 'IDLE',
     clueModal: null,
     notification: null,
     incomingCall: {
-      from: 'Başkomiser Cevdet',
+      from: 'Başkomiser Rıza',
       text: 'Ofise gel. Vadi Kule dosyası masanda, çay demlendi.',
     },
     esorguHistory: [],
@@ -121,14 +121,14 @@ export const useGameStore = create<GameStore>((set, get) => ({
   answerCall: () =>
     set({
       incomingCall: null,
-      notification: 'Brifing Cevdet’in masasında.',
+      notification: 'Brifing Rıza’nın masasında.',
       scene: 'office',
       layer: 'world',
     }),
   declineCall: () =>
     set({
       incomingCall: null,
-      notification: 'Cevdet ofiste. Masasına uğra.',
+      notification: 'Rıza ofiste. Masasına uğra.',
     }),
   travel: (scene) => {
     if (scene === 'interrogation' && !arrestUnlocked(get().unlockedClueIds)) {
@@ -141,15 +141,15 @@ export const useGameStore = create<GameStore>((set, get) => ({
       scene,
       layer: 'world',
       dialogue: null,
-      cevdetLine: null,
-      cevdetAnim: 'IDLE',
+      rizaLine: null,
+      rizaAnim: 'IDLE',
     });
   },
   brief: () =>
     set({
       briefingDone: true,
-      cevdetAnim: 'TALKING',
-      dialogue: { speaker: 'Başkomiser Cevdet', text: EPISODE.briefing },
+      rizaAnim: 'TALKING',
+      dialogue: { speaker: 'Başkomiser Rıza', text: EPISODE.briefing },
     }),
   inspectHotspot: (id) => {
     const spot = EPISODE.hotspots.find((item) => item.id === id);
@@ -239,8 +239,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
       activeSuspect: id,
       camera: 'wide',
       dialogue: { speaker: suspect.character.name, text: suspect.lines.idle },
-      cevdetLine: null,
-      cevdetAnim: 'IDLE',
+      rizaLine: null,
+      rizaAnim: 'IDLE',
       slamClueId: null,
     });
   },
@@ -273,8 +273,8 @@ export const useGameStore = create<GameStore>((set, get) => ({
           : snap.usedBySuspect[suspectId],
       },
       dialogue: { speaker: suspectById(suspectId).character.name, text: result.line },
-      cevdetLine: result.cevdetLine,
-      cevdetAnim: result.accepted ? 'IDLE' : 'TALKING',
+      rizaLine: result.rizaLine,
+      rizaAnim: result.accepted ? 'IDLE' : 'TALKING',
       slamClueId: clueId,
       tableClueIds: snap.tableClueIds.includes(clueId)
         ? snap.tableClueIds

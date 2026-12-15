@@ -16,7 +16,7 @@ var cam_shake: Node3D
 var look_target: Node3D
 var cam_anim: AnimationPlayer
 var suspect: Node3D
-var behzat: Node3D
+var ferit: Node3D
 var player: Node3D
 var lamp_pivot: Node3D
 var tube_mat: StandardMaterial3D
@@ -110,11 +110,11 @@ func _refresh() -> void:
 	if GameState.shot != shown_shot and not sequence_lock:
 		shown_shot = GameState.shot
 		set_shot(GameState.shot)
-	if behzat:
-		if GameState.behzat_line != "":
-			behzat.act("TalkToSuspect")
+	if ferit:
+		if GameState.ferit_line != "":
+			ferit.act("TalkToSuspect")
 		else:
-			behzat.act("Confident")
+			ferit.act("Confident")
 	_place_suspect()
 	_face()
 	_lay_files()
@@ -166,7 +166,7 @@ func _place_suspect() -> void:
 	_escort.position = outside + trail
 	_escort.rotation_degrees.y = -90
 	add_child(_escort)
-	_escort.setup("hayalet")
+	_escort.setup("golge")
 	_escort.pose("walk")
 	_hide_tag(_escort)
 	_pace(suspect, 0.45)
@@ -268,7 +268,7 @@ func _start_confession() -> void:
 		_escort = RIG.instantiate()
 		_escort.position = suspect.position + Vector3(0.7, 0.0, 0.3)
 		add_child(_escort)
-		_escort.setup("hayalet")
+		_escort.setup("golge")
 	_escort.pose("walk")
 	_go_marker("wall")
 	var turn := create_tween()
@@ -500,12 +500,12 @@ func _people() -> void:
 	add_child(player)
 	player.setup("player")
 	_hide_tag(player)
-	behzat = RIG.instantiate()
-	behzat.position = Vector3(-1.9, 0, 1.6)
-	behzat.rotation_degrees.y = 135
-	add_child(behzat)
-	behzat.setup("behzat")
-	behzat.act("Confident")
+	ferit = RIG.instantiate()
+	ferit.position = Vector3(-1.9, 0, 1.6)
+	ferit.rotation_degrees.y = 135
+	add_child(ferit)
+	ferit.setup("ferit")
+	ferit.act("Confident")
 	var face := SpotLight3D.new()
 	face.name = "FaceKey"
 	face.position = Vector3(0.35, 1.55, 0.15)

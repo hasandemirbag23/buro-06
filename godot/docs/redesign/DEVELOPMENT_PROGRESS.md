@@ -16,10 +16,10 @@ Son güncelleme: 11 Kasım 2026
 ## Kullanıcıdan beklenen kararlar
 
 1. **Kredi:** API bakiyesi 0. 950 kredi web stüdyodaysa API platformuna (developers.tripo3d.ai → Billing) aktarılması/yüklenmesi gerekiyor. Satın alma işlemini ben yapamam.
-2. **Akbaba'nın cinsiyeti:** Oyunda kadın; tasarım promptu erkek diyor. Varsayılan: oyundaki gibi kadın.
-3. **Cevdet:** Oyunda yok. Model üretilsin mi, yoksa kredi başka ana karaktere/çevreye mi aktarılsın? Üretilirse senaryoya eklenmesi ayrı iş.
+2. **Baykuş'un cinsiyeti:** Oyunda kadın; tasarım promptu erkek diyor. Varsayılan: oyundaki gibi kadın.
+3. **Rıza:** Oyunda yok. Model üretilsin mi, yoksa kredi başka ana karaktere/çevreye mi aktarılsın? Üretilirse senaryoya eklenmesi ayrı iş.
 4. **Bütçe sapması:** "Diğer karakterler" %5 → %0, çevreye aktarıldı (gerekçe kredi takibinde).
-5. **Behzat testinden sonra:** A (tam Tripo, kırpmasız) mı B (Tripo gövde + prosedürel animasyonlu kafa) mı — test görselleriyle karar.
+5. **Ferit testinden sonra:** A (tam Tripo, kırpmasız) mı B (Tripo gövde + prosedürel animasyonlu kafa) mı — test görselleriyle karar.
 
 ## Test sonrası yapılacaklar (onay geldiğinde, sırayla)
 
@@ -58,7 +58,9 @@ Son güncelleme: 11 Kasım 2026
 - Testler: `characters_test` TAMAM, `episodes_test` OK, `scene_test` OK, `playthrough` OK.
 - Render araçları: `tools/scene_shot.tscn -- <office|interrogation|episode_0N>`, `tools/prop_sheet.tscn`.
 
-**Çözüldü — Tripo karakterlerinde baş yana/yukarı dönüktü:** Tripo API rig'li GLB'ler +X'e bakıyor (glTF +Z bekler). `fix_silhouette` gövdeyi kollara göre +Z'ye çeviriyor, baş eski yönde kalıyordu. Çözüm: GLB kökü `Armature`'a −90° Y dönüşü (`tools/tripo/face_z.py`); Hayalet, Savcı, Akbaba, Cevdet düzeltildi, `.import` ayarları değişmedi. Yeni Tripo API karakterlerinde içe aktarmadan önce aynı betik çalıştırılmalı.
+**Çözüldü — Tripo karakterlerinde baş yana/yukarı dönüktü:** Tripo API rig'li GLB'ler +X'e bakıyor (glTF +Z bekler). `fix_silhouette` gövdeyi kollara göre +Z'ye çeviriyor, baş eski yönde kalıyordu. Çözüm: GLB kökü `Armature`'a −90° Y dönüşü (`tools/tripo/face_z.py`); Gölge, Savcı, Baykuş, Rıza düzeltildi, `.import` ayarları değişmedi. Yeni Tripo API karakterlerinde içe aktarmadan önce aynı betik çalıştırılmalı.
+
+**11.11.2026 (devam):** El lekeleri `smooth_mesh` normal hatasıydı, düzeltildi. C1B ceseti (30 kr, API 720/950) 01, 04 ve 05 sahnelerinde. Tarık, Komiser ve Ayşe stüdyodan fotogerçekçi Tripo modeline geçti (345 stüdyo kredisi). Prosedürel kafalı ikincil karakter olarak Zafer ve diğer şüpheliler kaldı.
 
 **Sıradaki işler:**
 1. N1/N3/S4 yerleştirme (delil torbası, telefon, durak).
